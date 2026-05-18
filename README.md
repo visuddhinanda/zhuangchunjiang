@@ -52,7 +52,7 @@ python -m dahlia -dl milinda          下载 HTML 页面
 python -m dahlia -sp milinda   扫描巴利文，生成 HTML↔段落对照表
 python -m dahlia -a milinda             LLM 对齐，输出 JSONL
 
-cp -r ./jsonl ../clove/corpus/zhuangchunjiang  复制成果
+cp -r ./jsonl/* ../clove/corpus/zhuangchunjiang  复制成果
 ```
 
 
