@@ -1,6 +1,11 @@
-{"text": "01.txt", "para_start": 1, "para_end": 216}
-{"text": "02.txt", "para_start": 217, "para_end": 368}
-{"text": "03.txt", "para_start": 369, "para_end": 468}
+{"text": "01_1.txt", "para_start": 1, "para_end": 78}
+{"text": "01_2.txt", "para_start": 79, "para_end": 126}
+{"text": "01_3.txt", "para_start": 127, "para_end": 216}
+{"text": "02_1.txt", "para_start": 217, "para_end": 261}
+{"text": "02_2.txt", "para_start": 262, "para_end": 326}
+{"text": "02_3.txt", "para_start": 327, "para_end": 368}
+{"text": "03_1.txt", "para_start": 369, "para_end": 421}
+{"text": "03_2.txt", "para_start": 422, "para_end": 468}
 {"text": "04.txt", "para_start": 469, "para_end": 543}
 {"text": "05.txt", "para_start": 544, "para_end": 660}
 {"text": "06.txt", "para_start": 661, "para_end": 691}
