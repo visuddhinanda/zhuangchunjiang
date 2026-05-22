@@ -55,6 +55,12 @@ python -m dahlia -a milinda             LLM 对齐，输出 JSONL
 cp -r ./jsonl/* ../clove/corpus/zhuangchunjiang  复制成果
 ```
 
+## claude code align
+
+```bash
+bash align.sh dn2 dn3 mn1
+```
+
 
 ### 第一步：下载 HTML
 
