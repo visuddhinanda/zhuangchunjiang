@@ -58,6 +58,10 @@ cp -r ./jsonl/* ../clove/corpus/zhuangchunjiang  复制成果
 ## claude code align
 
 ```bash
+/align dn2/14_1
+```
+
+```bash
 bash align.sh dn2 dn3 mn1
 ```
 
