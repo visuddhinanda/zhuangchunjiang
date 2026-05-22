@@ -3,6 +3,7 @@ extract.py
 ==========
 第一步：从 html/{corpus}/*.html 提取中文译文，
 写入 chunk/{corpus}/*.txt，并将 para_map.jsonl 复制到同一目录。
+同时为每个 txt 文件输出对应的巴利文句子 chunk/{corpus}/*.jsonl。
 
 运行后，可手工切分 chunk/{corpus}/*.txt，
 再由 align.py 第二步读取并对齐。
@@ -12,10 +13,13 @@ import csv
 import json
 import logging
 import re
-import shutil
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+
+# ── 新增 ──────────────────────────────────────────────────────────────────
+from sqlalchemy import text
+# ─────────────────────────────────────────────────────────────────────────
 
 logger = logging.getLogger(__name__)
 
@@ -200,15 +204,60 @@ def extract_text(
     return p.text
 
 
+# ═════════════════════════════════════════════════════════════════════════════
+# ── 新增：从 DB 读取巴利文句子（与 align.py 逻辑相同，独立内联，不跨模块 import）
+# ═════════════════════════════════════════════════════════════════════════════
 
+def load_para_map(map_path: Path) -> dict[str, list[int]]:
+    """读取 chunk/{corpus}/para_map.jsonl，返回 {txt_name: [para_id, ...]}。"""
+    if not map_path.exists():
+        return {}
+    result: dict[str, list[int]] = {}
+    with map_path.open(encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                rec = json.loads(line)
+                result[rec["text"]] = list(range(rec["para_start"], rec["para_end"] + 1))
+    return result
+
+
+def _load_pali_sentences(conn, book_id: int, paragraphs: list[int]) -> list[dict]:
+    """查询指定段落的巴利文句子，按 paragraph、word_begin 排序。"""
+    result = conn.execute(
+        text("""
+            SELECT id, paragraph, word_begin, word_end, text
+            FROM pali_sentences
+            WHERE book = :book AND paragraph = ANY(:paras)
+            ORDER BY paragraph, word_begin
+        """),
+        {"book": book_id, "paras": paragraphs},
+    )
+    return [dict(r._mapping) for r in result.fetchall()]
+
+
+def _write_pali_jsonl(
+    out_path:  Path,
+    book_id:   int,
+    sentences: list[dict],
+) -> None:
+    """将巴利文句子列表写成 JSONL，每行含 id 和 content 两个字段。"""
+    with out_path.open("w", encoding="utf-8") as f:
+        for sent in sentences:
+            record = {
+                "id":      f"{book_id}-{sent['paragraph']}-{sent['word_begin']}-{sent['word_end']}",
+                "content": sent["text"],
+            }
+            f.write(json.dumps(record, ensure_ascii=False) + "\n")
+    logger.info("  巴利文 chunk 已写入 → %s（%d 句）", out_path.name, len(sentences))
 
 
 # ═════════════════════════════════════════════════════════════════════════════
 # 入口
 # ═════════════════════════════════════════════════════════════════════════════
 
-def launch(corpus: str, start: int | None, end: int | None) -> None:
-    """提取译文入口（无需 db）。"""
+def launch(db, corpus: str, start: int | None, end: int | None) -> None:  # ← 新增 db 参数
+    """提取译文入口。"""
     logger.info("extract: corpus=%s start=%s end=%s", corpus, start, end)
 
     html_dir  = ROOT / "html"  / corpus
@@ -241,6 +290,16 @@ def launch(corpus: str, start: int | None, end: int | None) -> None:
     # ── 加载术语表 ─────────────────────────────────────────────────────────
     glossary = load_glossary(ROOT)
 
+    # ── 读取 meta（取 book_id）及 para_map ────────────────────────────────
+    # ── 新增 ──────────────────────────────────────────────────────────────
+    with meta_path.open(encoding="utf-8") as f:
+        meta = json.load(f)
+    book_id = meta["book_id"]
+
+    para_map = load_para_map(dest_map)   # 读刚写好的 chunk 版 para_map
+    logger.info("para_map 已加载，共 %d 条", len(para_map))
+    # ─────────────────────────────────────────────────────────────────────
+
     # ── 筛选文件 ───────────────────────────────────────────────────────────
     html_files = sorted(html_dir.glob("*.html"))
     if not html_files:
@@ -261,29 +320,50 @@ def launch(corpus: str, start: int | None, end: int | None) -> None:
 
     # ── 逐文件提取 ─────────────────────────────────────────────────────────
     total_written = 0
-    for html_path in html_files:
-        chapter_label = f"{corpus}/{html_path.name}"
-        logger.info("══════ 提取 %s ══════", chapter_label)
+    with db.connect() as conn:                           # ← 新增：打开 DB 连接
+        for html_path in html_files:
+            chapter_label = f"{corpus}/{html_path.name}"
+            logger.info("══════ 提取 %s ══════", chapter_label)
 
-        try:
-            html        = html_path.read_text(encoding="utf-8")
-            local_notes = extract_local_notes(html)
-            chinese     = extract_text(
-                html, "center",
-                glossary=glossary,
-                local_notes=local_notes,
-            )
-        except Exception:
-            logger.exception("%s 提取失败，跳过", chapter_label)
-            continue
+            try:
+                html        = html_path.read_text(encoding="utf-8")
+                local_notes = extract_local_notes(html)
+                chinese     = extract_text(
+                    html, "center",
+                    glossary=glossary,
+                    local_notes=local_notes,
+                )
+            except Exception:
+                logger.exception("%s 提取失败，跳过", chapter_label)
+                continue
 
-        if not chinese.strip():
-            logger.warning("%s: #center 为空，跳过", chapter_label)
-            continue
+            if not chinese.strip():
+                logger.warning("%s: #center 为空，跳过", chapter_label)
+                continue
 
-        out_path = chunk_dir / html_path.with_suffix(".txt").name
-        out_path.write_text(chinese, encoding="utf-8")
-        total_written += 1
-        logger.info("  已写入 → %s（%d 字符）", out_path.name, len(chinese))
+            # ── 写中文 txt ────────────────────────────────────────────────
+            out_path = chunk_dir / html_path.with_suffix(".txt").name
+            out_path.write_text(chinese, encoding="utf-8")
+            total_written += 1
+            logger.info("  已写入 → %s（%d 字符）", out_path.name, len(chinese))
+
+            # ── 新增：写巴利文 JSONL ───────────────────────────────────────
+            txt_name   = out_path.name
+            paragraphs = para_map.get(txt_name)
+            if not paragraphs:
+                logger.warning("  para_map 中找不到 %s，跳过巴利文输出", txt_name)
+                continue
+
+            sentences = _load_pali_sentences(conn, book_id, paragraphs)
+            if not sentences:
+                logger.warning(
+                    "  pali_sentences 为空（book=%d paras=%s），跳过",
+                    book_id, paragraphs,
+                )
+                continue
+
+            pali_jsonl_path = chunk_dir / html_path.with_suffix(".jsonl").name
+            _write_pali_jsonl(pali_jsonl_path, book_id, sentences)
+            # ─────────────────────────────────────────────────────────────
 
     logger.info("完成，共写入 %d 个 txt 文件", total_written)
