@@ -11,6 +11,6 @@
 4. 汉文内容不要重复出现在多个序号中
 5. 不要输出任何其他文字，只输出 JSONL
 
-巴利文文件：$ARGUMENTS 对应的 .jsonl 文件
-汉文文件：$ARGUMENTS 对应的 .txt 文件
-输出到：json/$ARGUMENTS.jsonl
+巴利文文件：chunk/$ARGUMENTS.jsonl
+汉文文件：chunk/$ARGUMENTS.txt
+输出到：jsonl/$ARGUMENTS.jsonl
