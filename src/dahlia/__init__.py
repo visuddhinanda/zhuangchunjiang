@@ -54,7 +54,7 @@ def main():
         if args.align is not None:
             align.launch(db, args.align,args.start,args.end)
         if args.extract is not None:
-            extract.launch(args.extract,args.start,args.end)
+            extract.launch(db,args.extract,args.start,args.end)
         if args.glossary:
             glossary.launch()
         logging.info('done.')
