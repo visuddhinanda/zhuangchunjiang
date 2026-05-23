@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=$(python3 -c \"import json,sys; d=json.loads(sys.stdin.read()); print(d.get('tool_response',{}).get('filePath') or d['tool_input']['file_path'])\" 2>/dev/null); case \"$f\" in *.py) black -q \"$f\" 2>/dev/null || true ;; esac"
+          }
+        ]
+      }
+    ]
+  }
+}
