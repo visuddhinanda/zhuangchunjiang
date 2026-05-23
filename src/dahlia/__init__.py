@@ -8,7 +8,7 @@ from time import sleep
 
 from sqlalchemy import create_engine
 
-from . import download,align, scan_paragraphs,glossary,extract,scan_content
+from . import download,align, scan_paragraphs,glossary,extract,scan_content,merge
 from .align import llm_align
 
 
@@ -25,6 +25,7 @@ def main():
     parser.add_argument('-sp', '--scan_paragraphs', help="scan_paragraphs's data folder")
     parser.add_argument('-ex', '--extract', help="extract's data folder")
     parser.add_argument('-a', '--align', help="align's data folder")
+    parser.add_argument('-m', '--merge', help="merge's data folder")
     parser.add_argument('-g', '--glossary', action='store_true', help="glossary ")
     parser.add_argument('-sc', '--scan_content', help="scan_paragraphs's data folder")
 
@@ -53,6 +54,8 @@ def main():
             scan_content.launch(args.scan_content)
         if args.align is not None:
             align.launch(db, args.align,args.start,args.end)
+        if args.merge is not None:
+            merge.launch(args.merge,args.start,args.end)
         if args.extract is not None:
             extract.launch(db,args.extract,args.start,args.end)
         if args.glossary:

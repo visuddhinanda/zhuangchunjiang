@@ -5,12 +5,12 @@
 对齐时必须原样保留在对应句子的译文中，不得修改、拆分或省略。
 
 输出规则：
-1. 每行输出一条 JSON，格式为 {"id": <id>, "chinese": "<对应汉文>"}
+1. 每行输出一条 JSON，格式为 {"id": <id>, "content": "<对应汉文>"}
 2. 序号必须连续覆盖所有巴利文句子，不得遗漏
-3. 如果某条巴利文句子无法找到对应汉文，输出 {"id": <id>, "chinese": null}
+3. 如果某条巴利文句子无法找到对应汉文，输出 {"id": <id>, "content": null}
 4. 汉文内容不要重复出现在多个序号中
 5. 不要输出任何其他文字，只输出 JSONL
 
 巴利文文件：chunk/$ARGUMENTS.jsonl
 汉文文件：chunk/$ARGUMENTS.txt
-输出到：jsonl/$ARGUMENTS.jsonl
+输出到：align/$ARGUMENTS.jsonl
