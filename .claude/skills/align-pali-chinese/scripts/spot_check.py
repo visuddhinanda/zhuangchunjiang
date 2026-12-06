@@ -58,7 +58,7 @@ def main():
             if not l.strip():
                 continue
             o = json.loads(l)
-            out[o["id"]] = o.get("chinese") or ""
+            out[o["id"]] = o.get("content") or ""
             order.append(o["id"])
 
     pali = {}

@@ -40,7 +40,7 @@ def main():
             o = json.loads(l)
         except Exception:
             continue
-        c = o.get("chinese", "") or ""
+        c = o.get("content", "") or ""
         ch = re.sub(r"\s+", "", c)
         boundaries.append((cum, cum + len(ch), o["id"], c))
         all_parts.append(ch)

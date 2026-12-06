@@ -1,0 +1,1825 @@
+[
+ {
+  "page": "1.html",
+  "han": 312,
+  "zh_lines": 28,
+  "pa_lines": 28,
+  "pa_latin": 814,
+  "head": [
+   "對那位世尊、阿羅漢、遍正覺者禮敬",
+   "小部",
+   "天宮事經典",
+   "1.女子天宮"
+  ],
+  "br": 28,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "2.html",
+  "han": 284,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 681,
+  "head": [
+   "2.椅子天宮事第二",
+   "8.",
+   "「你的椅子是琉璃作的、出色的，如心意般快速地去想要的地方，",
+   "裝飾者！戴花還者！善衣服者！你如閃電照耀黑雲頂。"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "3.html",
+  "han": 317,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 778,
+  "head": [
+   "3.椅子天宮事第三",
+   "15.",
+   "「你的椅子是黃金作的、出色的，如心意般快速地去想要的地方，",
+   "裝飾者！戴花還者！善衣服者！你如閃電照耀黑雲頂。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "4.html",
+  "han": 317,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 767,
+  "head": [
+   "4.椅子天宮事第四",
+   "23.",
+   "「你的椅子是琉璃作的、出色的，如心意般快速地去想要的地方，",
+   "裝飾者！戴花還者！善衣服者！你如閃電照耀黑雲頂。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "5.html",
+  "han": 354,
+  "zh_lines": 38,
+  "pa_lines": 38,
+  "pa_latin": 1035,
+  "head": [
+   "5.象天宮事",
+   "31.",
+   "「你的象有殊勝的高度，種種寶物裝備，",
+   "亮麗地、強力地、快速具足地，在空中移動。"
+  ],
+  "br": 38,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 0,
+  "issues": {
+   "number": [
+    "编号缺点号 1 处：['35']"
+   ]
+  }
+ },
+ {
+  "page": "6.html",
+  "han": 394,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 1014,
+  "head": [
+   "6.船天宮事第一",
+   "43.",
+   "「對黃金屋頂船，女人！登上後你站立，",
+   "你進入蓮花池，以手摘蓮花。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "7.html",
+  "han": 391,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 961,
+  "head": [
+   "7.船天宮事第二",
+   "53.",
+   "「對黃金屋頂船，女人！登上後你站立，",
+   "你進入蓮花池，以手摘蓮花。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "8.html",
+  "han": 457,
+  "zh_lines": 39,
+  "pa_lines": 39,
+  "pa_latin": 1178,
+  "head": [
+   "8.船天宮事第三",
+   "63.",
+   "「對黃金屋頂船，女人！登上後你站立，",
+   "你進入蓮花池，以手摘蓮花。"
+  ],
+  "br": 39,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "9.html",
+  "han": 370,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 932,
+  "head": [
+   "9.燈天宮事",
+   "75.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "10.html",
+  "han": 297,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 717,
+  "head": [
+   "10.胡麻供養物天宮事",
+   "85.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "11.html",
+  "han": 355,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 869,
+  "head": [
+   "11.對丈夫忠貞者第一",
+   "93.",
+   "「諸白鷺鷥、諸孔雀與諸天鵝，諸悅耳聲音者、諸杜鵑鳥繞著到處飛，",
+   "花撒布的、能被喜樂的這個天宮，有種種美麗的、男女侍奉者。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "12.html",
+  "han": 304,
+  "zh_lines": 24,
+  "pa_lines": 24,
+  "pa_latin": 800,
+  "head": [
+   "12.對丈夫忠貞者第二",
+   "101.",
+   "「對有琉璃柱、亮麗的、輝煌的，種種美麗的天宮登上後，",
+   "天女！大威力者！你坐在那裡：種種(高的低的)神通做神變者，"
+  ],
+  "br": 24,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "13.html",
+  "han": 301,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 731,
+  "head": [
+   "13.媳婦天宮事第一",
+   "108.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "14.html",
+  "han": 287,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 719,
+  "head": [
+   "14.媳婦天宮事第二",
+   "116.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "15.html",
+  "han": 489,
+  "zh_lines": 41,
+  "pa_lines": 39,
+  "pa_latin": 1365,
+  "head": [
+   "15.鬱多羅天宮事",
+   "124.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 41,
+  "unused_defs": 1,
+  "terms": 12,
+  "locals": 0,
+  "zh_nums": 14,
+  "pa_nums": 14,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "16.html",
+  "han": 651,
+  "zh_lines": 41,
+  "pa_lines": 45,
+  "pa_latin": 1651,
+  "head": [
+   "16.吉瑞天宮事",
+   "137.",
+   "「你的上軛的最高裝飾諸馬：口向下的、強力的、快速的、在空中行走的，",
+   "以及你的化作的五百車，御車手督促的諸馬跟隨你。"
+  ],
+  "br": 41,
+  "unused_defs": 1,
+  "terms": 8,
+  "locals": 0,
+  "zh_nums": 14,
+  "pa_nums": 14,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "17.html",
+  "han": 381,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 1090,
+  "head": [
+   "17.美髮師天宮事",
+   "150.",
+   "「這個亮麗的、輝煌的天宮，琉璃柱常善化作的，",
+   "以諸黃金樹完全遍佈的，是我的處所、業果報的發生。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "18.html",
+  "han": 536,
+  "zh_lines": 56,
+  "pa_lines": 51,
+  "pa_latin": 1376,
+  "head": [
+   "2.雜蔓品",
+   "1.婢女天宮事(18.)",
+   "157.",
+   "「也如天帝釋，在能被喜樂的雜蔓林，"
+  ],
+  "br": 51,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 18,
+  "pa_nums": 18,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "19.html",
+  "han": 401,
+  "zh_lines": 36,
+  "pa_lines": 35,
+  "pa_latin": 1079,
+  "head": [
+   "2.勒枯麼天宮事(19.)",
+   "173.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 12,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "20.html",
+  "han": 363,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 924,
+  "head": [
+   "3.飯汁女施與者天宮事(20.)",
+   "185.[天帝釋問尊者大迦葉：-㊟]",
+   "「當你為了托鉢行走，沈默地站立時，",
+   "貧窮的、貧困的女人：倚靠他人家者，"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "21.html",
+  "han": 375,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 1062,
+  "head": [
+   "4.旃陀羅女天宮事(21.)",
+   "195.",
+   "「旃陀羅女！請你禮拜，有名聲喬達摩的足，",
+   "只為了對你的憐愍，第七仙站立。"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "22.html",
+  "han": 405,
+  "zh_lines": 36,
+  "pa_lines": 37,
+  "pa_latin": 1128,
+  "head": [
+   "5.賢女天宮事(22.)",
+   "206.",
+   "「青的、黃的與黑的，深紅的還有紅色的，",
+   "種種容色的，花糸圍繞的："
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 8,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "23.html",
+  "han": 342,
+  "zh_lines": 34,
+  "pa_lines": 35,
+  "pa_latin": 856,
+  "head": [
+   "6.受那地那天宮事(23.)",
+   "217.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 34,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "24.html",
+  "han": 425,
+  "zh_lines": 45,
+  "pa_lines": 47,
+  "pa_latin": 1148,
+  "head": [
+   "7.布薩女天宮事(24.)",
+   "229.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 45,
+  "unused_defs": 1,
+  "terms": 12,
+  "locals": 0,
+  "zh_nums": 16,
+  "pa_nums": 16,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "25.html",
+  "han": 269,
+  "zh_lines": 29,
+  "pa_lines": 30,
+  "pa_latin": 709,
+  "head": [
+   "8.尼達天宮事(25.)",
+   "246.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "26.html",
+  "han": 168,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 408,
+  "head": [
+   "9.蘇尼達天宮事(26.)",
+   "258.",
+   "「以絕佳的容色……（中略）如太白星。",
+   "259."
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "27.html",
+  "han": 155,
+  "zh_lines": 16,
+  "pa_lines": 17,
+  "pa_latin": 404,
+  "head": [
+   "10.施食女天宮事第一(27.)",
+   "270.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 16,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "28.html",
+  "han": 223,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 637,
+  "head": [
+   "11.施食女天宮事第二(28.)",
+   "278.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "29.html",
+  "han": 344,
+  "zh_lines": 33,
+  "pa_lines": 33,
+  "pa_latin": 837,
+  "head": [
+   "3.晝度樹品",
+   "1.出色的天宮事(29.)",
+   "286.[尊者大目揵連：-㊟]",
+   "「你的名聲容貌是出色的，照耀一切方向，"
+  ],
+  "br": 33,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "30.html",
+  "han": 486,
+  "zh_lines": 36,
+  "pa_lines": 36,
+  "pa_latin": 1377,
+  "head": [
+   "2.甘蔗女施與者天宮事(30.)",
+   "296.[那位上座：-㊟]",
+   "「照耀包括天的大地後，你如日月極照耀，",
+   "以吉祥與以容色、以名聲，以光輝如梵天對與帝釋一起的三十三天天神們。"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "31.html",
+  "han": 405,
+  "zh_lines": 31,
+  "pa_lines": 31,
+  "pa_latin": 1109,
+  "head": [
+   "3.床座天宮事(31.)",
+   "307.[尊者大目揵連：-㊟]",
+   "「在種種寶珠黃金最勝的床座上，在撒布花的出色床上，",
+   "天女！大威力者！你坐在那裡：種種(高的低的)神通做神變者。"
+  ],
+  "br": 31,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "32.html",
+  "han": 496,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 1325,
+  "head": [
+   "4.勒大天宮事(32.)",
+   "316.[世尊的告知-㊟]",
+   "勒大、色遮、帕哇臘，阿基麼低是王殊勝的、吉祥的天神，",
+   "以及蘇大是毘沙門天王的輝耀女兒：以諸法功德輝耀。"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "33.html",
+  "han": 3024,
+  "zh_lines": 283,
+  "pa_lines": 285,
+  "pa_latin": 7622,
+  "head": [
+   "5.估低勒天宮事(33.)",
+   "1.最上衣服女施與者天宮事",
+   "327.[(估低勒)摩訶薩：-㊟]",
+   "「我教導極甜美的，能令人喜樂的七弦，"
+  ],
+  "br": 318,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 141,
+  "pa_nums": 138,
+  "paren_lines": 39,
+  "issues": {
+   "number": [
+    "只在汉文 [371, 378, 379]",
+    "只在巴利 []"
+   ],
+   "punct": [
+    "2 行 {'?': 2}",
+    "25.芝麻粉(?)女施與者天宮事(14)"
+   ]
+  }
+ },
+ {
+  "page": "34.html",
+  "han": 931,
+  "zh_lines": 82,
+  "pa_lines": 82,
+  "pa_latin": 2459,
+  "head": [
+   "6.閃耀天宮事(34.)",
+   "619.",
+   "「以容色閃耀者，與以名聲有名聲者，",
+   "你以容色極照耀，一切三十三天天神。"
+  ],
+  "br": 82,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 27,
+  "pa_nums": 27,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "35.html",
+  "han": 555,
+  "zh_lines": 38,
+  "pa_lines": 38,
+  "pa_latin": 1518,
+  "head": [
+   "7.貝色哇低天宮事(35.)",
+   "646.[尊者婆耆舍：㊟]",
+   "「我看見水晶、銀、金網覆蓋的，種種多彩平地的、極能被喜樂的，",
+   "善化作的、具足樓門的宮殿，這個金色砂散佈的淨美天宮。"
+  ],
+  "br": 38,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "36.html",
+  "han": 304,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 910,
+  "head": [
+   "8.麼里葛威天宮事(36.)",
+   "658.[尊者那羅陀：-㊟]",
+   "「黃色衣服者！黃色旗幟者！黃色飾物裝飾者！",
+   "以美麗的黃色內在[容色-㊟]，裝飾的你非常輝耀。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "37.html",
+  "han": 455,
+  "zh_lines": 45,
+  "pa_lines": 44,
+  "pa_latin": 1145,
+  "head": [
+   "9.大眼睛天宮事(37.)*",
+   "666.",
+   "「大眼睛！你的名字是什麼？在能被喜樂的雜蔓林，",
+   "你各處地到處走動：女眾置於前面者。"
+  ],
+  "br": 45,
+  "unused_defs": 1,
+  "terms": 9,
+  "locals": 0,
+  "zh_nums": 15,
+  "pa_nums": 15,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "编号缺点号 2 处：['672', '673']"
+   ]
+  }
+ },
+ {
+  "page": "38.html",
+  "han": 324,
+  "zh_lines": 34,
+  "pa_lines": 34,
+  "pa_latin": 919,
+  "head": [
+   "10.晝度樹天宮事(38.)",
+   "680.[尊者大目揵連：-㊟]",
+   "「對諸晝度樹、黑檀樹：能被喜樂的、悅意的，",
+   "天的花環編織的，唱歌的你大喜。"
+  ],
+  "br": 34,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "39.html",
+  "han": 253,
+  "zh_lines": 27,
+  "pa_lines": 27,
+  "pa_latin": 778,
+  "head": [
+   "4.深紅品",
+   "1.深紅天宮事(39.)",
+   "689.[尊者大目揵連：-㊟]",
+   "「在金砂鋪設的，深紅的天宮處，"
+  ],
+  "br": 27,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "40.html",
+  "han": 289,
+  "zh_lines": 26,
+  "pa_lines": 27,
+  "pa_latin": 783,
+  "head": [
+   "2.輝煌天宮事(40.)*",
+   "697.[尊者大目揵連：-㊟]",
+   "「輝煌殊勝容色輝耀者！善染布衣著者！",
+   "大神通者！[如塗-㊟]檀香亮麗肢體者！淨美的天神！你是誰對我禮拜？"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "41.html",
+  "han": 259,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 718,
+  "head": [
+   "3.龍象天宮事(41.)",
+   "705.[尊者婆耆舍：-㊟]",
+   "「寶珠、黃金裝飾聚集的，大黃金網堆積的，",
+   "登上殊勝、善作的象後，你在空中來到這裡的天空。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "42.html",
+  "han": 162,
+  "zh_lines": 17,
+  "pa_lines": 18,
+  "pa_latin": 406,
+  "head": [
+   "4.阿羅麼天宮事(42.)",
+   "711.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "43.html",
+  "han": 281,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 763,
+  "head": [
+   "5.施酸粥女天宮事(43.)",
+   "719.",
+   "「以絕佳的容色……（中略）如太白星。",
+   "720."
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "44.html",
+  "han": 930,
+  "zh_lines": 80,
+  "pa_lines": 80,
+  "pa_latin": 2467,
+  "head": [
+   "6.住處天宮事(44.)",
+   "729.[尊者阿那律：㊟]",
+   "「以絕佳的容色……（中略）如太白星。",
+   "730."
+  ],
+  "br": 80,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 27,
+  "pa_nums": 27,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "45.html",
+  "han": 438,
+  "zh_lines": 40,
+  "pa_lines": 40,
+  "pa_latin": 1037,
+  "head": [
+   "7.四女子天宮事(45.)",
+   "755.",
+   "「以絕佳的容色……（中略）以及你的容色輝耀一切方向？」",
+   "758."
+  ],
+  "br": 43,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 17,
+  "pa_nums": 17,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "46.html",
+  "han": 299,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 765,
+  "head": [
+   "8.芒果樹天宮事(46.)",
+   "783.",
+   "「你有能被喜樂的芒果樹林，在這裡宮殿是大的，",
+   "有種種鳴響的樂器，喊叫的仙女眾。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "47.html",
+  "han": 415,
+  "zh_lines": 41,
+  "pa_lines": 41,
+  "pa_latin": 1155,
+  "head": [
+   "9.黃色天宮事(47.)",
+   "795.",
+   "「黃色衣服者！黃色旗幟者！黃色飾物裝飾者！",
+   "黃色檀香塗抹肢體者！黃色青蓮花環者！"
+  ],
+  "br": 41,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 14,
+  "pa_nums": 14,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "48.html",
+  "han": 474,
+  "zh_lines": 36,
+  "pa_lines": 36,
+  "pa_latin": 1288,
+  "head": [
+   "10.甘蔗天宮事(48.)[=Vv.30]",
+   "808.",
+   "「照耀包括天的大地後，你如日月極照耀，",
+   "以吉祥與以容色、以名聲，以光輝如梵天對與帝釋一起的三十三天天神們。"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "49.html",
+  "han": 138,
+  "zh_lines": 14,
+  "pa_lines": 15,
+  "pa_latin": 352,
+  "head": [
+   "11.禮拜天宮事(49.)",
+   "819.",
+   "「以絕佳的容色，天神！凡你站立，",
+   "照耀一切方向地，如太白星。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "50.html",
+  "han": 1058,
+  "zh_lines": 103,
+  "pa_lines": 103,
+  "pa_latin": 2801,
+  "head": [
+   "12.樂朱馬勒天宮事(50.)",
+   "826.[尊者大目揵連：-㊟]",
+   "「以絕佳的容色，天神！凡你站立，",
+   "以及伸展手腳後，你在善奏樂的上跳舞。"
+  ],
+  "br": 103,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 32,
+  "pa_nums": 32,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "51.html",
+  "han": 148,
+  "zh_lines": 16,
+  "pa_lines": 16,
+  "pa_latin": 393,
+  "head": [
+   "2.男子天宮",
+   "5.車-大品",
+   "1.青蛙天子天宮事(51.)",
+   "857.[佛陀：-㊟]"
+  ],
+  "br": 16,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "52.html",
+  "han": 950,
+  "zh_lines": 80,
+  "pa_lines": 80,
+  "pa_latin": 2513,
+  "head": [
+   "2.奎宿天宮事(52.)*[Pv.39]",
+   "861.[大師：-㊟]",
+   "對長久不在的人，對從遠處平安回來者，",
+   "親族朋友與知己們，大歡喜回來者。"
+  ],
+  "br": 80,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 26,
+  "pa_nums": 26,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "53.html",
+  "han": 1074,
+  "zh_lines": 74,
+  "pa_lines": 77,
+  "pa_latin": 2862,
+  "head": [
+   "3.車得學生婆羅門天宮事(53.)",
+   "886.[世尊：-㊟]",
+   "「凡在人們中最頂尖的說者們中，釋迦牟尼、世尊、應該作的已作者，",
+   "到達彼岸者、強的活力具備者，對那位善逝請你來到歸依利益。"
+  ],
+  "br": 74,
+  "unused_defs": 1,
+  "terms": 9,
+  "locals": 0,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "54.html",
+  "han": 58,
+  "zh_lines": 6,
+  "pa_lines": 27,
+  "pa_latin": 937,
+  "head": [
+   "4.施蟹味者天宮事(54.)",
+   "910.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 22,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 3,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {
+   "ratio": [
+    "汉字/巴利字母 0.06，全书中位数 0.38"
+   ]
+  }
+ },
+ {
+  "page": "55.html",
+  "han": 204,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 540,
+  "head": [
+   "5.守門人天宮事(55.)*",
+   "918.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "56.html",
+  "han": 233,
+  "zh_lines": 20,
+  "pa_lines": 21,
+  "pa_latin": 564,
+  "head": [
+   "6.應該被作的天宮事第一(56.)",
+   "926.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "57.html",
+  "han": 234,
+  "zh_lines": 20,
+  "pa_lines": 21,
+  "pa_latin": 558,
+  "head": [
+   "7.應該被作的天宮事第二(57.)",
+   "935.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "58.html",
+  "han": 208,
+  "zh_lines": 17,
+  "pa_lines": 18,
+  "pa_latin": 464,
+  "head": [
+   "8.針天宮事第一(58.)",
+   "944.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "59.html",
+  "han": 200,
+  "zh_lines": 19,
+  "pa_lines": 19,
+  "pa_latin": 522,
+  "head": [
+   "9.針天宮事第二(59.)",
+   "952.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 19,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "60.html",
+  "han": 224,
+  "zh_lines": 19,
+  "pa_lines": 19,
+  "pa_latin": 602,
+  "head": [
+   "10.龍象天宮事第一(60.)",
+   "961.",
+   "「登上極白肩的，無污的、有牙的、強力的、大快速的龍象後，",
+   "登上殊勝、善作的象後，你在空中來到這裡的天空。"
+  ],
+  "br": 19,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "61.html",
+  "han": 207,
+  "zh_lines": 19,
+  "pa_lines": 19,
+  "pa_latin": 547,
+  "head": [
+   "11.龍象天宮事第二(61.)",
+   "968.",
+   "「登上大龍象：全白最上的象後，",
+   "你從林到林到處遊歷：女眾置於前面者，"
+  ],
+  "br": 19,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "62.html",
+  "han": 157,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 482,
+  "head": [
+   "12.龍象天宮事第三(62.)",
+   "976.",
+   "「誰以天的車乘：以全白的象，",
+   "敲打樂器聲音者，在空中被尊敬？"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "63.html",
+  "han": 1122,
+  "zh_lines": 104,
+  "pa_lines": 104,
+  "pa_latin": 3089,
+  "head": [
+   "13.車-小天宮事(63.)",
+   "981.[尊者大迦旃延：-㊟]",
+   "「有強弓者倚靠堅實的弓後，你站立，",
+   "你是剎帝利王族嗎？或者在林中行走者-獵人？」"
+  ],
+  "br": 104,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 35,
+  "pa_nums": 35,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "64.html",
+  "han": 1555,
+  "zh_lines": 107,
+  "pa_lines": 107,
+  "pa_latin": 4041,
+  "head": [
+   "14.車-大天宮事(64.)",
+   "1015.",
+   "「登上千上軛的、馬運載的、淨美的，種種美麗的這輛戰車後，",
+   "沿遊樂園周圍走者，如城市施與者、生物主、襪瑟哇[SN.11.12]。"
+  ],
+  "br": 107,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 34,
+  "pa_nums": 34,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "65.html",
+  "han": 195,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 523,
+  "head": [
+   "6.波亞西品",
+   "1.在家者天宮事第一(65.)",
+   "1048.",
+   "「如雜蔓林輝耀：三十三天最勝最上的庭園，"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "编号缺点号 1 处：['1050']"
+   ]
+  }
+ },
+ {
+  "page": "66.html",
+  "han": 180,
+  "zh_lines": 15,
+  "pa_lines": 15,
+  "pa_latin": 461,
+  "head": [
+   "2.在家者天宮事第二(66.)",
+   "1054.",
+   "「如雜蔓林輝耀：三十三天最勝最上的庭園，",
+   "如像那樣你的這個天宮，在空中照耀地住立。"
+  ],
+  "br": 15,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "编号缺点号 1 处：['1056']"
+   ]
+  }
+ },
+ {
+  "page": "67.html",
+  "han": 290,
+  "zh_lines": 24,
+  "pa_lines": 25,
+  "pa_latin": 769,
+  "head": [
+   "3.施果實者天宮事(67.)",
+   "1060.",
+   "「這個高寶珠柱的天宮，周圍十六由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 24,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "68.html",
+  "han": 180,
+  "zh_lines": 15,
+  "pa_lines": 15,
+  "pa_latin": 475,
+  "head": [
+   "4.施住房者天宮事第一(68.)",
+   "1069.",
+   "「如月在無雲的天空，照耀地行走在空中，",
+   "如像那樣你的這個天宮，在空中照耀地住立。"
+  ],
+  "br": 15,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "69.html",
+  "han": 72,
+  "zh_lines": 6,
+  "pa_lines": 7,
+  "pa_latin": 184,
+  "head": [
+   "5.施住房者天宮事第二(69.)",
+   "1075.",
+   "「如太陽在無雲的天空……（中略）(應該如前面的天宮事那樣使之被細說)。",
+   "1079."
+  ],
+  "br": 6,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 3,
+  "pa_nums": 3,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "70.html",
+  "han": 177,
+  "zh_lines": 15,
+  "pa_lines": 15,
+  "pa_latin": 460,
+  "head": [
+   "6.施食物者天宮事(70.)",
+   "1081.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 15,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "71.html",
+  "han": 138,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 351,
+  "head": [
+   "7.大麥守護者天宮事(71.)",
+   "1087.",
+   "「這個高寶珠柱的天宮……（中略）以及你的容色輝耀一切方向？」",
+   "1089."
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "72.html",
+  "han": 245,
+  "zh_lines": 19,
+  "pa_lines": 19,
+  "pa_latin": 614,
+  "head": [
+   "8.戴耳環者天宮事第一(72.)",
+   "1094.",
+   "「戴花環裝飾者、善衣服者，善戴耳環者、整理髮鬚者，",
+   "戴上手飾者、有名聲者，在天的天宮中甚至如月。"
+  ],
+  "br": 19,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "73.html",
+  "han": 245,
+  "zh_lines": 19,
+  "pa_lines": 19,
+  "pa_latin": 641,
+  "head": [
+   "9.戴耳環者天宮事第二(73.)",
+   "1101.",
+   "「戴花環裝飾者、善衣服者，善戴耳環者、整理髮鬚者，",
+   "戴上手飾者、有名聲者，在天的天宮中甚至如月。"
+  ],
+  "br": 19,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {
+   "number": [
+    "只在汉文 [1099]",
+    "只在巴利 [1106]"
+   ]
+  }
+ },
+ {
+  "page": "74.html",
+  "han": 262,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 697,
+  "head": [
+   "10.(鬱多羅)波亞西天宮事(74.)",
+   "1108.",
+   "「凡天帝的善法堂，於該處和合的天眾坐，",
+   "如像那樣你的這個天宮，在空中照耀地住立。"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "75.html",
+  "han": 199,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 536,
+  "head": [
+   "7.善置品",
+   "1.雜蔓天宮事(75.)",
+   "1114.",
+   "「如雜蔓林輝耀：三十三天最勝最上的庭園，"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "76.html",
+  "han": 199,
+  "zh_lines": 16,
+  "pa_lines": 16,
+  "pa_latin": 539,
+  "head": [
+   "2.歡喜園天宮事(76.)",
+   "1120.",
+   "「如歡喜園林輝耀：三十三天最勝最上的庭園，",
+   "如像那樣你的這個天宮，在空中照耀地住立。"
+  ],
+  "br": 16,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "77.html",
+  "han": 215,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 581,
+  "head": [
+   "3.寶石柱天宮事(77.)",
+   "1126.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "78.html",
+  "han": 349,
+  "zh_lines": 38,
+  "pa_lines": 38,
+  "pa_latin": 1029,
+  "head": [
+   "4.黃金天宮事(78.)",
+   "1134.",
+   "「在黃金作的山上，有全面光輝的天宮：",
+   "金網覆蓋的，建造鈴網的。"
+  ],
+  "br": 38,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "79.html",
+  "han": 374,
+  "zh_lines": 36,
+  "pa_lines": 36,
+  "pa_latin": 972,
+  "head": [
+   "5.芒果樹天宮事(79.)",
+   "1146.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "80.html",
+  "han": 498,
+  "zh_lines": 37,
+  "pa_lines": 37,
+  "pa_latin": 1404,
+  "head": [
+   "6.牧牛者天宮事(80.)",
+   "1159.",
+   "看見後比丘詢問天神：在高的、久住的天宮中，",
+   "對戴上手飾者、有名聲者，在天的天宮中甚至如月。"
+  ],
+  "br": 37,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "81.html",
+  "han": 822,
+  "zh_lines": 85,
+  "pa_lines": 85,
+  "pa_latin": 2216,
+  "head": [
+   "7.坎達葛天宮事(81.)",
+   "1171.",
+   "「如在滿月時，星星圍繞的月亮，",
+   "周圍到處走動：星星君主的月亮。"
+  ],
+  "br": 85,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 29,
+  "pa_nums": 29,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "82.html",
+  "han": 356,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 999,
+  "head": [
+   "8.種種容色天宮事(82.)",
+   "1199.",
+   "「種種容色者、種種多彩者，登上恐懼、憂愁無座位的天宮後，",
+   "被仙女群圍繞，你喜悅如生物主蘇尼米德。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "83.html",
+  "han": 782,
+  "zh_lines": 65,
+  "pa_lines": 65,
+  "pa_latin": 2179,
+  "head": [
+   "9.戴擦亮耳環者天宮事(83.)[Pv.17]*",
+   "1207.[婆羅門：-㊟略]",
+   "「裝飾者、戴擦亮耳環者，戴花環者、黃栴檀充滿者，",
+   "舉起手臂後你在林中號哭，你受什麼苦？」"
+  ],
+  "br": 65,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 22,
+  "pa_nums": 22,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "编号缺点号 2 处：['1218', '1220']"
+   ]
+  }
+ },
+ {
+  "page": "84.html",
+  "han": 2343,
+  "zh_lines": 169,
+  "pa_lines": 182,
+  "pa_latin": 6221,
+  "head": [
+   "10.謝力色葛天宮事(84.)[Pv.37]",
+   "1228.",
+   "「請你們聽夜叉與商人們的會合：於該處那時存在，",
+   "還有如是以彼此的交談，以及請你們聽那一切善說的。"
+  ],
+  "br": 169,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 55,
+  "pa_nums": 55,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "85.html",
+  "han": 376,
+  "zh_lines": 33,
+  "pa_lines": 37,
+  "pa_latin": 1010,
+  "head": [
+   "11.善置天宮事(85.)",
+   "1282.",
+   "「這個高寶珠柱的天宮，周圍十二由旬",
+   "七百出色的重閣：有琉璃柱、金色砂鋪設的、淨美的。"
+  ],
+  "br": 33,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 2,
+  "issues": {}
+ }
+]

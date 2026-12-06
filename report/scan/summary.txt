@@ -1,0 +1,18 @@
+dhammapada              26 页  number=2
+udana                   80 页  tail=78  punct=2
+itivuttaka             112 页  tail=1  tags=1  note=1
+vimanavatthu            85 页  number=7  punct=1  ratio=1
+petavatthu              51 页  number=3
+theragatha             112 页  note=1  number=5  punct=3
+therigatha              73 页  number=1
+buddhavamsa             29 页  punct=3
+cariyapitaka            35 页  punct=2
+jataka                  11 页  number=3  punct=7
+apadana                603 页  leak=1  number=13  punct=40
+an                    1764 页  tail=1  tags=4  number=8  punct=6  short=20
+khuddakapatha            9 页  
+nidesa                  39 页  tail=37  note=1  punct=14
+suttanipata             73 页  note=1  number=6
+dn3                     11 页  tags=1  punct=1
+mn                     152 页  tail=1  tags=1  note=3  punct=12
+sn                    1806 页  tail=2  tags=17  leak=1  note=1  punct=10  short=7

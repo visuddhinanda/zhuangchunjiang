@@ -1,6 +1,6 @@
 {"id": "151-257-2-4", "original": "3 . Samādhibhāvanāmayañāṇaniddeso ", "content": "3.定修習所成智的說明"}
-{"id": "151-258-2-13", "original": "43. Kathaṃ saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ? ", "content": "43.怎樣是自制後在定上的慧為定修習所成智？有一種定：[[cittassa ekaggatā#心一境性]]。"}
-{"id": "151-258-14-19", "original": "Eko samādhi– cittassa ekaggatā. ", "content": null}
+{"id": "151-258-2-13", "original": "43. Kathaṃ saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ? ", "content": "43.怎樣是自制後在定上的慧為定修習所成智？"}
+{"id": "151-258-14-19", "original": "Eko samādhi– cittassa ekaggatā. ", "content": "有一種定：[[cittassa ekaggatā#心一境性]]。"}
 {"id": "151-258-20-28", "original": "Dve samādhī– lokiyo samādhi, lokuttaro samādhi. ", "content": "有二種定：世間定、出世間定。"}
 {"id": "151-258-29-41", "original": "Tayo samādhī– savitakkasavicāro samādhi, avitakkavicāramatto samādhi, avitakkaavicāro samādhi. ", "content": "有三種定：有尋有伺定、無尋唯伺定、無尋無伺定。"}
 {"id": "151-258-42-56", "original": "Cattāro samādhī– hānabhāgiyo samādhi, ṭhitibhāgiyo samādhi, visesabhāgiyo samādhi, nibbedhabhāgiyo samādhi. ", "content": "有四種定：退分定、住分定、勝進分定、洞察分定。"}
@@ -99,7 +99,7 @@
 {"id": "151-285-53-65", "original": "Rūpakkhandhassa udayaṃ passanto pañca lakkhaṇāni passati, vayaṃ passanto pañca lakkhaṇāni passati; ", "content": "當看見色蘊的生起時看見五個特相，當看見滅時看見五個特相，"}
 {"id": "151-285-66-71", "original": "udayabbayaṃ passanto dasa lakkhaṇāni passati. ", "content": "當看見生滅時看見十個特相。"}
 {"id": "151-285-72-92", "original": "Vedanākkhandhassa… pe… saññākkhandhassa… saṅkhārakkhandhassa… viññāṇakkhandhassa udayaṃ passanto pañca lakkhaṇāni passati, vayaṃ passanto pañca lakkhaṇāni passati; ", "content": "受蘊的……（中略）想蘊的……行蘊的……當看見識蘊的生起時看見五個特相，當看見滅時看見五個特相，"}
-{"id": "151-285-93-98", "original": "udayabbayaṃ passanto dasa lakkhaṇāni passati. ", "content": "當看見生滅(消散)時看見這十個特相。"}
+{"id": "151-285-93-98", "original": "udayabbayaṃ passanto dasa lakkhaṇāni passati. ", "content": "當看見生滅時看見十個特相。"}
 {"id": "151-286-2-9", "original": "Rūpakkhandhassa udayaṃ passanto katamāni pañca lakkhaṇāni passati? ", "content": "當看見色蘊的生起時看見哪五個特相？"}
 {"id": "151-286-10-18", "original": "Avijjāsamudayā rūpasamudayoti– paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati. ", "content": "「以無明集而有色集」：以緣集義看見色蘊的生起；"}
 {"id": "151-286-19-26", "original": "Taṇhāsamudayā rūpasamudayoti– paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati. ", "content": "「以渴愛集而有色集」：以緣集義看見色蘊的生起；"}
@@ -173,7 +173,7 @@
 {"id": "151-296-33-36", "original": "Paṭinissajjanto ādānaṃ pajahati. ", "content": "當他斷念時捨斷拿取。"}
 {"id": "151-297-2-20", "original": "Vedanārammaṇatā … pe… saññārammaṇatā… saṅkhārārammaṇatā… viññāṇārammaṇatā… cakkhu… pe… jarāmaraṇārammaṇatā cittaṃ uppajjitvā bhijjati. ", "content": "以受為所緣……（中略）以想為所緣……以諸行為所緣……以識為所緣……眼……（中略）以老死為所緣而心生起後被破壞，"}
 {"id": "151-297-21-28", "original": "Taṃ ārammaṇaṃ paṭisaṅkhā tassa cittassa bhaṅgaṃ anupassati. ", "content": "省察那個所緣後隨看那個心的壞滅。"}
-{"id": "151-297-29-33", "original": "Anupassatīti, kathaṃ anupassati? ", "content": "「他隨看」，他隨看為無常的，非為常的；"}
+{"id": "151-297-29-33", "original": "Anupassatīti, kathaṃ anupassati? ", "content": "「他隨看」，"}
 {"id": "151-297-34-39", "original": "Aniccato anupassati, no niccato. ", "content": "他隨看為無常的，非為常的；"}
 {"id": "151-297-40-46", "original": "Dukkhato anupassati, no sukhato. ", "content": "他隨看為苦的，非為樂的；"}
 {"id": "151-297-47-52", "original": "Anattato anupassati, no attato. ", "content": "他隨看為無我，非為真我；"}
@@ -227,10 +227,10 @@
 {"id": "151-320-8-21", "original": "Appavattaṃ nibbānanti– santipade ñāṇaṃ… pe… anupāyāso nibbānanti– santipade ñāṇaṃ. ", "content": "「不流轉起是涅槃」為寂靜境界智……（中略）「不絕望是涅槃」為寂靜境界智。"}
 {"id": "151-321-2-11", "original": "Uppādo saṅkhārā, anuppādo nibbānanti– santipade ñāṇaṃ. ", "content": "「生起是諸行，不生起是涅槃」為寂靜境界智；"}
 {"id": "151-321-12-32", "original": "Pavattaṃ saṅkhārā, appavattaṃ nibbānanti – santipade ñāṇaṃ… pe… upāyāso saṅkhārā, anupāyāso nibbānanti– santipade ñāṇaṃ. ", "content": "「流轉是諸行，不流轉是涅槃」為寂靜境界智……（中略）「絕望是諸行，不絕望是涅槃」為寂靜境界智。"}
-{"id": "151-322-2-8", "original": "Uppādañca pavattañca, nimittaṃ dukkhanti passati; ", "content": "「看見生起與流轉，相、堆積、結生，"}
-{"id": "151-323-2-8", "original": "Āyūhanaṃ paṭisandhiṃ, ñāṇaṃ ādīnave idaṃ. ", "content": "是『苦』，這是過患智。"}
-{"id": "151-324-2-8", "original": "Anuppādaṃ appavattaṃ, animittaṃ sukhanti ca; ", "content": "不生起、不流轉，無相、不堆積、不結生，"}
-{"id": "151-325-2-8", "original": "Anāyūhanaṃ appaṭisandhiṃ, ñāṇaṃ santipade idaṃ. ", "content": "是『樂』，這是寂靜境界智。"}
+{"id": "151-322-2-8", "original": "Uppādañca pavattañca, nimittaṃ dukkhanti passati; ", "content": "「看見生起與流轉，相、"}
+{"id": "151-323-2-8", "original": "Āyūhanaṃ paṭisandhiṃ, ñāṇaṃ ādīnave idaṃ. ", "content": "堆積、結生，\n是『苦』，這是過患智。"}
+{"id": "151-324-2-8", "original": "Anuppādaṃ appavattaṃ, animittaṃ sukhanti ca; ", "content": "不生起、不流轉，無相、"}
+{"id": "151-325-2-8", "original": "Anāyūhanaṃ appaṭisandhiṃ, ñāṇaṃ santipade idaṃ. ", "content": "不堆積、不結生，\n是『樂』，這是寂靜境界智。"}
 {"id": "151-326-2-8", "original": "Idaṃ ādīnave ñāṇaṃ, pañcaṭhānesu jāyati; ", "content": "這過患智，在五處上被產生，"}
 {"id": "151-327-2-8", "original": "Pañcaṭhāne santipade, dasa ñāṇe pajānāti; ", "content": "在五處上則是寂靜境界智，他知道十智，"}
 {"id": "151-328-2-9", "original": "Dvinnaṃ ñāṇānaṃ kusalatā, nānādiṭṭhīsu na kampatīti. ", "content": "對兩種智熟練，在種種見上他不會被搖動。」"}

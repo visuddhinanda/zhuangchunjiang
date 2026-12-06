@@ -1,0 +1,758 @@
+{"id": "151-1133-2-4", "content": "5 . Vimokkhakathā"}
+{"id": "151-1134-2-4", "content": "1 . Uddeso "}
+{"id": "151-1135-2-8", "content": "209. Purimanidānaṃ ."}
+{"id": "151-1135-9-18", "content": "‘‘ Tayome , bhikkhave, vimokkhā. "}
+{"id": "151-1135-19-21", "content": "Katame tayo? "}
+{"id": "151-1135-22-38", "content": "Suññato vimokkho, animitto vimokkho, appaṇihito vimokkho– ime kho, bhikkhave, tayo vimokkhā."}
+{"id": "151-1136-2-19", "content": "‘ ‘ Api ca, aṭṭhasaṭṭhi vimokkhā– suññato vimokkho, animitto vimokkho, appaṇihito vimokkho; "}
+{"id": "151-1136-20-29", "content": "ajjhattavuṭṭhāno vimokkho, bahiddhāvuṭṭhāno vimokkho, dubhato vuṭṭhāno vimokkho; "}
+{"id": "151-1136-30-42", "content": "ajjhattavuṭṭhānā cattāro vimokkhā, bahiddhāvuṭṭhānā cattāro vimokkhā, dubhato vuṭṭhānā cattāro vimokkhā; "}
+{"id": "151-1136-43-58", "content": "ajjhattavuṭṭhānānaṃ anulomā cattāro vimokkhā, bahiddhāvuṭṭhānānaṃ anulomā cattāro vimokkhā, dubhato vuṭṭhānānaṃ anulomā cattāro vimokkhā; "}
+{"id": "151-1136-59-79", "content": "ajjhattavuṭṭhānapaṭippassaddhī[ ajjhattavuṭṭhānā paṭippassddhī( syā.)] cattāro vimokkhā, bahiddhāvuṭṭhānapaṭippassaddhī cattāro vimokkhā, dubhato vuṭṭhānapaṭippassaddhī cattāro vimokkhā; "}
+{"id": "151-1136-80-97", "content": "rūpī rūpāni passatīti vimokkho, ajjhattaṃ arūpasaññī bahiddhā rūpāni passatīti vimokkho, subhaṃ teva adhimutto hotīti vimokkho; "}
+{"id": "151-1136-98-106", "content": "ākāsānañcāyatanasamāpatti vimokkho, viññāṇañcāyatanasamāpatti vimokkho, ākiñcaññāyatanasamāpatti vimokkho; "}
+{"id": "151-1136-107-113", "content": "nevasaññānāsaññāyatanasamāpatti vimokkho, saññāvedayitanirodhasamāpatti vimokkho; "}
+{"id": "151-1136-114-117", "content": "samayavimokkho, asamayavimokkho; "}
+{"id": "151-1136-118-123", "content": "sāmayiko vimokkho, asāmayiko vimokkho; "}
+{"id": "151-1136-124-129", "content": "kuppo vimokkho, akuppo vimokkho; "}
+{"id": "151-1136-130-135", "content": "lokiyo vimokkho, lokuttaro vimokkho; "}
+{"id": "151-1136-136-141", "content": "sāsavo vimokkho, anāsavo vimokkho; "}
+{"id": "151-1136-142-147", "content": "sāmiso vimokkho, nirāmiso vimokkho; "}
+{"id": "151-1136-148-159", "content": "nirāmisānirāmisataro vimokkho, paṇihito vimokkho, appaṇihito vimokkho, paṇihitappaṭippassaddhi vimokkho; "}
+{"id": "151-1136-160-166", "content": "saññutto vimokkho, visaññutto vimokkho; "}
+{"id": "151-1136-167-175", "content": "ekattavimokkho, nānattavimokkho , saññāvimokkho, ñāṇavimokkho; "}
+{"id": "151-1136-176-193", "content": "sītisiyāvimokkho[ sītīsiyāvimokkho( sī. aṭṭha.)], jhānavimokkho, anupādācittassa vimokkho’’."}
+{"id": "151-1137-2-4", "content": "2 . Niddeso "}
+{"id": "151-1138-2-9", "content": "210. Katamo suññato vimokkho? "}
+{"id": "151-1138-10-20", "content": "Idha bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati–"}
+{"id": "151-1138-21-31", "content": "‘‘ suññamidaṃ attena vā attaniyena vā’’ ti. "}
+{"id": "151-1138-32-40", "content": "So tattha abhinivesaṃ na karotīti– suññato vimokkho. "}
+{"id": "151-1138-41-44", "content": "Ayaṃ suññato vimokkho. "}
+{"id": "151-1139-2-6", "content": "Katamo animitto vimokkho? "}
+{"id": "151-1139-7-17", "content": "Idha bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati–"}
+{"id": "151-1139-18-28", "content": "‘‘ suññamidaṃ attena vā attaniyena vā’’ ti. "}
+{"id": "151-1139-29-37", "content": "So tattha nimittaṃ na karotīti– animitto vimokkho. "}
+{"id": "151-1139-38-41", "content": "Ayaṃ animitto vimokkho. "}
+{"id": "151-1140-2-5", "content": "Katamo appaṇihito vimokkho? "}
+{"id": "151-1140-6-16", "content": "Idha bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati–"}
+{"id": "151-1140-17-27", "content": "‘‘ suññamidaṃ attena vā attaniyena vā’’ ti. "}
+{"id": "151-1140-28-37", "content": "So tattha paṇidhiṃ na karotīti– appaṇihito vimokkho. "}
+{"id": "151-1140-38-41", "content": "Ayaṃ appaṇihito vimokkho. "}
+{"id": "151-1141-2-5", "content": "Katamo ajjhattavuṭṭhāno vimokkho? "}
+{"id": "151-1141-6-12", "content": "Cattāri jhānāni– ayaṃ ajjhattavuṭṭhāno vimokkho. "}
+{"id": "151-1141-13-16", "content": "Katamo bahiddhāvuṭṭhāno vimokkho? "}
+{"id": "151-1141-17-23", "content": "Catasso arūpasamāpattiyo– ayaṃ bahiddhāvuṭṭhāno vimokkho. "}
+{"id": "151-1141-24-28", "content": "Katamo dubhato vuṭṭhāno vimokkho? "}
+{"id": "151-1141-29-36", "content": "Cattāro ariyamaggā– ayaṃ dubhato vuṭṭhāno vimokkho. "}
+{"id": "151-1142-2-6", "content": "Katame ajjhattavuṭṭhānā cattāro vimokkhā? "}
+{"id": "151-1142-7-11", "content": "Paṭhamaṃ jhānaṃ nīvaraṇehi vuṭṭhāti. "}
+{"id": "151-1142-12-16", "content": "Dutiyaṃ jhānaṃ vitakkavicārehi vuṭṭhāti. "}
+{"id": "151-1142-17-21", "content": "Tatiyaṃ jhānaṃ pītiyā vuṭṭhāti. "}
+{"id": "151-1142-22-26", "content": "Catutthaṃ jhānaṃ sukhadukkhehi vuṭṭhāti. "}
+{"id": "151-1142-27-31", "content": "Ime ajjhattavuṭṭhānā cattāro vimokkhā. "}
+{"id": "151-1143-2-6", "content": "Katame bahiddhāvuṭṭhānā cattāro vimokkhā? "}
+{"id": "151-1143-7-12", "content": "Ākāsānañcāyatanasamāpatti rūpasaññāya paṭighasaññāya nānattasaññāya vuṭṭhāti. "}
+{"id": "151-1143-13-16", "content": "Viññāṇañcāyatanasamāpatti ākāsānañcāyatanasaññāya vuṭṭhāti. "}
+{"id": "151-1143-17-20", "content": "Ākiñcaññāyatanasamāpatti viññāṇañcāyatanasaññāya vuṭṭhāti. "}
+{"id": "151-1143-21-25", "content": "Nevasaññānāsaññāyatanasamāpatti ākiñcaññāyatanasaññāya vuṭṭhāti. "}
+{"id": "151-1143-26-30", "content": "Ime bahiddhāvuṭṭhānā cattāro vimokkhā. "}
+{"id": "151-1144-2-7", "content": "Katame dubhato vuṭṭhānā cattāro vimokkhā? "}
+{"id": "151-1144-8-26", "content": "Sotāpattimaggo sakkāyadiṭṭhivicikicchāsīlabbataparāmāsā diṭṭhānusayā vicikicchānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. "}
+{"id": "151-1144-27-47", "content": "Sakadāgāmimaggo oḷārikā kāmarāgasaññojanā paṭighasaññojanā oḷārikā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti . "}
+{"id": "151-1144-48-67", "content": "Anāgāmimaggo anusahagatā kāmarāgasaññojanā paṭighasaññojanā anusahagatā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. "}
+{"id": "151-1144-68-89", "content": "Arahattamaggo rūparāgā arūparāgā mānā uddhaccā avijjāya mānānusayā bhavarāgānusayā avijjānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. "}
+{"id": "151-1144-90-95", "content": "Ime dubhato vuṭṭhānā cattāro vimokkhā. "}
+{"id": "151-1145-2-11", "content": "211. Katame ajjhattavuṭṭhānānaṃ anulomā cattāro vimokkhā? "}
+{"id": "151-1145-12-55", "content": "Paṭhamaṃ jhānaṃ paṭilābhatthāya vitakko ca vicāro ca pīti ca sukhañca cittekaggatā ca, dutiyaṃ jhānaṃ paṭilābhatthāya… pe… tatiyaṃ jhānaṃ paṭilābhatthāya… pe… catutthaṃ jhānaṃ paṭilābhatthāya vitakko ca vicāro ca pīti ca sukhañca cittekaggatā ca– ime ajjhattavuṭṭhānānaṃ anulomā cattāro vimokkhā. "}
+{"id": "151-1146-2-7", "content": "Katame bahiddhāvuṭṭhānānaṃ anulomā cattāro vimokkhā? "}
+{"id": "151-1146-8-46", "content": "Ākāsānañcāyatanasamāpattiṃ paṭilābhatthāya vitakko ca vicāro ca pīti ca sukhañca cittekaggatā ca, viññāṇañcāyatanasamāpattiṃ… pe… ākiñcaññāyatanasamāpattiṃ … pe… nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya vitakko ca vicāro ca pīti ca sukhañca cittekaggatā ca– ime bahiddhāvuṭṭhānānaṃ anulomā cattāro vimokkhā. "}
+{"id": "151-1147-2-8", "content": "Katame dubhato vuṭṭhānānaṃ anulomā cattāro vimokkhā? "}
+{"id": "151-1147-9-16", "content": "Sotāpattimaggaṃ paṭilābhatthāya aniccānupassanā, dukkhānupassanā, anattānupassanā. "}
+{"id": "151-1147-17-42", "content": "Sakadāgāmimaggaṃ paṭilābhatthāya… pe… anāgāmimaggaṃ paṭilābhatthāya… pe… arahattamaggaṃ paṭilābhatthāya aniccānupassanā, dukkhānupassanā, anattānupassanā– ime dubhato vuṭṭhānānaṃ anulomā cattāro vimokkhā. "}
+{"id": "151-1148-2-6", "content": "Katame ajjhattavuṭṭhānapaṭippassaddhī cattāro vimokkhā? "}
+{"id": "151-1148-7-36", "content": "Paṭhamassa jhānassa paṭilābho vā vipāko vā, dutiyassa jhānassa… pe… tatiyassa jhānassa… pe… catutthassa jhānassa paṭilābho vā vipāko vā– ime ajjhattavuṭṭhānapaṭippassaddhī cattāro vimokkhā. "}
+{"id": "151-1149-2-7", "content": "Katame bahiddhāvuṭṭhānapaṭippassaddhī cattāro vimokkhā? "}
+{"id": "151-1149-8-32", "content": "Ākāsānañcāyatanasamāpattiyā paṭilābho vā vipāko vā, viññāṇañcāyatanasamāpattiyā… pe… ākiñcaññāyatanasamāpattiyā… pe… nevasaññānāsaññāyatanasamāpattiyā paṭilābho vā vipāko vā– ime bahiddhāvuṭṭhānapaṭippassaddhī cattāro vimokkhā. "}
+{"id": "151-1150-2-7", "content": "Katame dubhato vuṭṭhānapaṭippassaddhī cattāro vimokkhā? "}
+{"id": "151-1150-8-26", "content": "Sotāpattimaggassa sotāpattiphalaṃ, sakadāgāmimaggassa sakadāgāmiphalaṃ , anāgāmimaggassa anāgāmiphalaṃ, arahattamaggassa arahattaphalaṃ– ime dubhato vuṭṭhānapaṭippassaddhī cattāro vimokkhā. "}
+{"id": "151-1151-2-12", "content": "212. Kathaṃ rūpī rūpāni passatīti– vimokkho? "}
+{"id": "151-1151-13-21", "content": "Idhekacco ajjhattaṃ paccattaṃ nīlanimittaṃ manasikaroti, nīlasaññaṃ paṭilabhati. "}
+{"id": "151-1151-22-33", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1151-34-57", "content": "So taṃ nimittaṃ suggahitaṃ katvā sūpadhāritaṃ[ supadhāritaṃ( ka.)] upadhāretvā svāvatthitaṃ avatthāpetvā bahiddhā nīlanimitte cittaṃ upasaṃharati, nīlasaññaṃ paṭilabhati. "}
+{"id": "151-1151-58-69", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1151-70-81", "content": "So taṃ nimittaṃ suggahitaṃ katvā upadhāretvā svāvatthitaṃ avatthāpetvā āsevati bhāveti bahulīkaroti. "}
+{"id": "151-1151-82-85", "content": "Tassa evaṃ hoti–"}
+{"id": "151-1151-86-99", "content": "‘‘ ajjhattañca bahiddhā ca ubhayamidaṃ rūpan’’ ti, rūpasaññī hoti. "}
+{"id": "151-1151-100-116", "content": "Idhekacco ajjhattaṃ paccattaṃ pītanimittaṃ… pe… lohitanimittaṃ… pe… odātanimittaṃ manasikaroti, odātasaññaṃ paṭilabhati. "}
+{"id": "151-1151-117-128", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1151-129-145", "content": "So taṃ nimittaṃ suggahitaṃ katvā sūpadhāritaṃ upadhāretvā svāvatthitaṃ avatthāpetvā bahiddhā odātanimitte cittaṃ upasaṃharati, odātasaññaṃ paṭilabhati. "}
+{"id": "151-1151-146-157", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1151-158-171", "content": "So taṃ nimittaṃ suggahitaṃ katvā sūpadhāritaṃ upadhāretvā svāvatthitaṃ avatthāpetvā āsevati bhāveti bahulīkaroti. "}
+{"id": "151-1151-172-176", "content": "Tassa evaṃ hoti–"}
+{"id": "151-1151-177-190", "content": "‘‘ ajjhattañca bahiddhā ca ubhayamidaṃ rūpan’’ ti, rūpasaññī hoti. "}
+{"id": "151-1151-191-197", "content": "Evaṃ rūpī rūpāni passatīti– vimokkho. "}
+{"id": "151-1152-2-11", "content": "Kathaṃ ajjhattaṃ arūpasaññī bahiddhā rūpāni passatīti– vimokkho? "}
+{"id": "151-1152-12-23", "content": "Idhekacco ajjhattaṃ paccattaṃ nīlanimittaṃ na manasikaroti, nīlasaññaṃ na paṭilabhati; "}
+{"id": "151-1152-24-31", "content": "bahiddhā nīlanimitte cittaṃ upasaṃharati, nīlasaññaṃ paṭilabhati. "}
+{"id": "151-1152-32-43", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1152-44-56", "content": "So taṃ nimittaṃ suggahitaṃ katvā sūpadhāritaṃ upadhāretvā svāvatthitaṃ avatthāpetvā āsevati bhāveti bahulīkaroti. "}
+{"id": "151-1152-57-60", "content": "Tassa evaṃ hoti–"}
+{"id": "151-1152-61-74", "content": "‘‘ ajjhattaṃ arūpaṃ, bahiddhā rūpamidan’’ ti, rūpasaññī hoti. "}
+{"id": "151-1152-75-93", "content": "Idhekacco ajjhattaṃ paccattaṃ pītanimittaṃ… pe… lohitanimittaṃ… pe… odātanimittaṃ na manasikaroti, odātasaññaṃ na paṭilabhati; "}
+{"id": "151-1152-94-101", "content": "bahiddhā odātanimitte cittaṃ upasaṃharati, odātasaññaṃ paṭilabhati. "}
+{"id": "151-1152-102-113", "content": "So taṃ nimittaṃ suggahitaṃ karoti, sūpadhāritaṃ upadhāreti, svāvatthitaṃ avatthāpeti. "}
+{"id": "151-1152-114-126", "content": "So taṃ nimittaṃ suggahitaṃ katvā sūpadhāritaṃ upadhāretvā svāvatthitaṃ avatthāpetvā āsevati bhāveti bahulīkaroti. "}
+{"id": "151-1152-127-130", "content": "Tassa evaṃ hoti–"}
+{"id": "151-1152-131-143", "content": "‘‘ ajjhattaṃ arūpaṃ bahiddhā rūpamidan’’ ti, rūpasaññī hoti. "}
+{"id": "151-1152-144-152", "content": "Evaṃ ajjhattaṃ arūpasaññī bahiddhā rūpāni passatīti– vimokkho. "}
+{"id": "151-1153-2-13", "content": "Kathaṃ ‘‘ subhan’’ teva adhimutto hotīti– vimokkho? "}
+{"id": "151-1153-14-32", "content": "Idha bhikkhu mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. "}
+{"id": "151-1153-33-56", "content": "Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena[ abyāpajjhena( syā.)] pharitvā viharati. "}
+{"id": "151-1153-57-62", "content": "Mettāya bhāvitattā sattā appaṭikūlā honti. "}
+{"id": "151-1153-63-73", "content": "Karuṇāsahagatena cetasā… pe… karuṇāya bhāvitattā sattā appaṭikūlā honti. "}
+{"id": "151-1153-74-84", "content": "Muditāsahagatena cetasā… pe… muditāya bhāvitattā sattā appaṭikūlā honti. "}
+{"id": "151-1153-85-99", "content": "Upekkhāsahagatena cetasā ekaṃ disaṃ pharitvā viharati… pe… upekkhāya bhāvitattā sattā appaṭikūlā honti. "}
+{"id": "151-1153-100-111", "content": "Evaṃ‘‘ subhaṃ’’ teva adhimutto hotīti– vimokkho. "}
+{"id": "151-1154-2-9", "content": "213. Katamo ākāsānañcāyatanasamāpatti vimokkho? "}
+{"id": "151-1154-10-34", "content": "Idha bhikkhu sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā‘‘ ananto ākāso’’ ti ākāsānañcāyatanaṃ upasampajja viharati– ayaṃ ākāsānañcāyatanasamāpatti vimokkho. "}
+{"id": "151-1155-2-6", "content": "Katamo viññāṇañcāyatanasamāpatti vimokkho? "}
+{"id": "151-1155-7-27", "content": "Idha bhikkhu sabbaso ākāsānañcāyatanaṃ samatikkamma ‘‘ anantaṃ viññāṇan’’ ti viññāṇañcāyatanaṃ upasampajja viharati– ayaṃ viññāṇañcāyatanasamāpatti vimokkho. "}
+{"id": "151-1156-2-5", "content": "Katamo ākiñcaññāyatanasamāpatti vimokkho? "}
+{"id": "151-1156-6-26", "content": "Idha bhikkhu sabbaso viññāṇañcāyatanaṃ samatikkamma‘‘ natthi kiñcī’’ ti ākiñcaññāyatanaṃ upasampajja viharati– ayaṃ ākiñcaññāyatanasamāpatti vimokkho . "}
+{"id": "151-1157-2-5", "content": "Katamo nevasaññānāsaññāyatanasamāpatti vimokkho? "}
+{"id": "151-1157-6-18", "content": "Idha bhikkhu sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharati– ayaṃ nevasaññānāsaññāyatanasamāpatti vimokkho. "}
+{"id": "151-1158-2-5", "content": "Katamo saññāvedayitanirodhasamāpatti vimokkho? "}
+{"id": "151-1158-6-18", "content": "Idha bhikkhu sabbaso nevasaññānāsaññāyatanaṃ samatikkamma saññāvedayitanirodhaṃ upasampajja viharati– ayaṃ saññāvedayitanirodhasamāpatti vimokkho. "}
+{"id": "151-1159-2-4", "content": "Katamo samayavimokkho? "}
+{"id": "151-1159-5-14", "content": "Cattāri ca jhānāni catasso ca arūpasamāpattiyo– ayaṃ samayavimokkho. "}
+{"id": "151-1160-2-4", "content": "Katamo asamayavimokkho? "}
+{"id": "151-1160-5-17", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ asamayavimokkho. "}
+{"id": "151-1161-2-5", "content": "Katamo sāmayiko vimokkho? "}
+{"id": "151-1161-6-17", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ sāmayiko vimokkho. "}
+{"id": "151-1162-2-5", "content": "Katamo asāmayiko vimokkho? "}
+{"id": "151-1162-6-19", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ asāmayiko vimokkho. "}
+{"id": "151-1163-2-5", "content": "Katamo kuppo vimokkho? "}
+{"id": "151-1163-6-17", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ kuppo vimokkho. "}
+{"id": "151-1164-2-7", "content": "Katamo akuppo vimokkho? "}
+{"id": "151-1164-8-21", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ akuppo vimokkho. "}
+{"id": "151-1165-2-6", "content": "Katamo lokiyo vimokkho? "}
+{"id": "151-1165-7-18", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ lokiyo vimokkho. "}
+{"id": "151-1166-2-5", "content": "Katamo lokuttaro vimokkho? "}
+{"id": "151-1166-6-19", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ lokuttaro vimokkho. "}
+{"id": "151-1167-2-5", "content": "Katamo sāsavo vimokkho? "}
+{"id": "151-1167-6-17", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ sāsavo vimokkho. "}
+{"id": "151-1168-2-5", "content": "Katamo anāsavo vimokkho? "}
+{"id": "151-1168-6-20", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ anāsavo vimokkho. "}
+{"id": "151-1169-2-5", "content": "Katamo sāmiso vimokkho? "}
+{"id": "151-1169-6-12", "content": "Rūpappaṭisaññutto vimokkho– ayaṃ sāmiso vimokkho. "}
+{"id": "151-1170-2-5", "content": "Katamo nirāmiso vimokkho? "}
+{"id": "151-1170-6-12", "content": "Arūpappaṭisaññutto vimokkho– ayaṃ nirāmiso vimokkho. "}
+{"id": "151-1171-2-6", "content": "Katamo nirāmisā nirāmisataro vimokkho? "}
+{"id": "151-1171-7-20", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ nirāmisānirāmisataro vimokkho. "}
+{"id": "151-1172-2-5", "content": "Katamo paṇihito vimokkho? "}
+{"id": "151-1172-6-17", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ paṇihito vimokkho. "}
+{"id": "151-1172-18-21", "content": "Katamo appaṇihito vimokkho? "}
+{"id": "151-1172-22-35", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ appaṇihito vimokkho. "}
+{"id": "151-1173-2-5", "content": "Katamo paṇihitappaṭippassaddhi vimokkho? "}
+{"id": "151-1173-6-26", "content": "Paṭhamassa jhānassa paṭilābho vā vipāko vā … pe… nevasaññānāsaññāyatanasamāpattiyā paṭilābho vā vipāko vā– ayaṃ paṇihitappaṭippassaddhi vimokkho. "}
+{"id": "151-1174-2-5", "content": "Katamo saññutto vimokkho? "}
+{"id": "151-1174-6-17", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ saññutto vimokkho. "}
+{"id": "151-1175-2-5", "content": "Katamo visaññutto vimokkho? "}
+{"id": "151-1175-6-19", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ visaññutto vimokkho. "}
+{"id": "151-1176-2-5", "content": "Katamo ekattavimokkho? "}
+{"id": "151-1176-6-18", "content": "Cattāro ca ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca– ayaṃ ekattavimokkho. "}
+{"id": "151-1177-2-4", "content": "Katamo nānattavimokkho? "}
+{"id": "151-1177-5-15", "content": "Cattāri ca jhānāni, catasso ca arūpasamāpattiyo– ayaṃ nānattavimokkho. "}
+{"id": "151-1178-2-8", "content": "214. Katamo saññāvimokkho? "}
+{"id": "151-1178-9-24", "content": "Siyā eko saññāvimokkho dasa saññāvimokkhā honti, dasa saññāvimokkhā eko saññāvimokkho hoti, vatthuvasena pariyāyena. "}
+{"id": "151-1178-25-27", "content": "Kathañca siyā? "}
+{"id": "151-1178-28-35", "content": "Aniccānupassanāñāṃ niccato saññāya muccatīti– saññāvimokkho . "}
+{"id": "151-1178-36-42", "content": "Dukkhānupassanāñāṃ sukhato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-43-49", "content": "Anattānupassanāñāṇaṃ attato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-50-56", "content": "Nibbidānupassanāñāṇaṃ nandiyā saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-57-63", "content": "Virāgānupassanāñāṇaṃ rāgato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-64-70", "content": "Nirodhānupassanāñāṇaṃ samudayato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-71-77", "content": "Paṭinissaggānupassanāñāṇaṃ ādānato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-78-85", "content": "Animittānupassanāñāṇaṃ nimittato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-86-92", "content": "Appaṇihitānupassanāñāṇaṃ paṇidhiyā saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-93-99", "content": "Suññatānupassanāñāṇaṃ abhinivesato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1178-100-115", "content": "Evaṃ siyā eko saññāvimokkho dasa saññāvimokkhā honti, dasa saññāvimokkhā eko saññāvimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1179-2-20", "content": "Rūpe aniccānupassanāñāṇaṃ niccato saññāya muccatīti– saññāvimokkho… pe… rūpe suññatānupassanāñāṇaṃ abhinivesato saññāya muccatīti– saññāvimokkho. "}
+{"id": "151-1179-21-36", "content": "Evaṃ siyā eko saññāvimokkho dasa saññāvimokkhā honti, dasa saññāvimokkhā eko saññāvimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1180-2-34", "content": "Vedanāya … pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanāñāṇaṃ niccato saññāya muccatīti– saññāvimokkho… pe… jarāmaraṇe suññatānupassanāñāṇaṃ abhinivesato saññāya muccatīti– saññāvimokkho . "}
+{"id": "151-1180-35-54", "content": "Evaṃ siyā, eko saññāvimokkho dasa saññāvimokkhā honti, dasa saññāvimokkhā eko saññāvimokkho hoti vatthuvasena pariyāyena– ayaṃ saññāvimokkho. "}
+{"id": "151-1181-2-8", "content": "215. Katamo ñāṇavimokkho? "}
+{"id": "151-1181-9-26", "content": "Siyā eko ñāṇavimokkho dasa ñāṇavimokkhā honti, dasa ñāṇavimokkhā eko ñāṇavimokkho hoti vatthuvasena pariyāyena {siyā}ti . "}
+{"id": "151-1181-27-29", "content": "Kathañca siyā? "}
+{"id": "151-1181-30-39", "content": "Aniccānupassanā yathābhūtaṃ ñāṇaṃ niccato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-40-49", "content": "Dukkhānupassanā yathābhūtaṃ ñāṇaṃ sukhato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-50-59", "content": "Anattānupassanā yathābhūtaṃ ñāṇaṃ attato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-60-69", "content": "Nibbidānupassanā yathābhūtaṃ ñāṇaṃ nandiyā sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-70-80", "content": "Virāgānupassanā yathābhūtaṃ ñāṇaṃ rāgato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-81-90", "content": "Nirodhānupassanā yathābhūtaṃ ñāṇaṃ samudayato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-91-100", "content": "Paṭinissaggānupassanā yathābhūtaṃ ñāṇaṃ ādānato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-101-110", "content": "Animittānupassanā yathābhūtaṃ ñāṇaṃ nimittato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-111-120", "content": "Appaṇihitānupassanā thābhūtaṃ ñāṇaṃ paṇidhiyā sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-121-130", "content": "Suññatānupassanā yathābhūtaṃ ñāṇaṃ abhinivesato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1181-131-146", "content": "Evaṃ siyā eko ñāṇavimokkho dasa ñāṇavimokkhā honti, dasa ñāṇavimokkhā eko ñāṇavimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1182-2-25", "content": "Rūpe aniccānupassanā yathābhūtaṃ ñāṇaṃ niccato sammohā aññāṇā muccatīti– ñāṇavimokkho… pe… rūpe suññatānupassanā yathābhūtaṃ ñāṇaṃ abhinivesato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1182-26-43", "content": "Evaṃ siyā eko ñāṇavimokkho dasa ñāṇavimokkhā honti, dasa ñāṇavimokkhā eko ñāṇavimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1183-2-40", "content": "Vedanāya … pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanā yathābhūtaṃ ñāṇaṃ niccato sammohā aññāṇā muccatīti– ñāṇavimokkho… pe… jarāmaraṇe suññatānupassanā yathābhūtaṃ ñāṇaṃ abhinivesato sammohā aññāṇā muccatīti– ñāṇavimokkho. "}
+{"id": "151-1183-41-59", "content": "Evaṃ siyā eko ñāṇavimokkho dasa ñāṇavimokkhā honti, dasa ñāṇavimokkhā eko ñāṇavimokkho hoti vatthuvasena pariyāyena– ayaṃ ñāṇavimokkho. "}
+{"id": "151-1184-2-8", "content": "216. Katamo sītisiyāvimokkho? "}
+{"id": "151-1184-9-25", "content": "Siyā eko sītisiyāvimokkho dasa sītisiyāvimokkhā honti, dasa sītisiyāvimokkhā eko sītisiyāvimokkho hoti vatthuvasena pariyāyena {siyā}ti. "}
+{"id": "151-1184-26-28", "content": "Kathañca siyā? "}
+{"id": "151-1184-29-38", "content": "Aniccānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ niccato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-39-48", "content": "Dukkhānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ sukhato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-49-58", "content": "Anattānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ attato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-59-69", "content": "Nibbidānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ nandiyā santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-70-80", "content": "Virāgānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ rāgato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho . "}
+{"id": "151-1184-81-90", "content": "Nirodhānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ samudayato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-91-100", "content": "Paṭinissaggānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ ādānato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-101-110", "content": "Animittānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ nimittato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-111-120", "content": "Appaṇihitānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ paṇidhiyā santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-121-130", "content": "Suññatānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ abhinivesato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1184-131-146", "content": "Evaṃ siyā eko sītisiyāvimokkho dasa sītisiyāvimokkhā honti, dasa sītisiyāvimokkhā eko sītisiyāvimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1185-2-27", "content": "Rūpe aniccānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ niccato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho… pe… rūpe suññatānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ abhinivesato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1185-28-43", "content": "Evaṃ siyā eko sītisiyāvimokkho dasa sītisiyāvimokkhā honti, dasa sītisiyāvimokkhā eko sītisiyāvimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1186-2-39", "content": "Vedanāya … pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ niccato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho… pe… jarāmaraṇe suññatānupassanā anuttaraṃ sītibhāvaṃ ñāṇaṃ abhinivesato santāpapariḷāhadarathā muccatīti– sītisiyāvimokkho. "}
+{"id": "151-1186-40-58", "content": "Evaṃ siyā eko sītisiyāvimokkho dasa sītisiyāvimokkhā honti, dasa sītisiyāvimokkhā eko sītisiyāvimokkho hoti vatthuvasena pariyāyena– ayaṃ sītisiyāvimokkho. "}
+{"id": "151-1187-2-8", "content": "217. Katamo jhānavimokkho? "}
+{"id": "151-1187-9-19", "content": "Nekkhammaṃ jhāyatīti[ jāyatīti( syā.)] jhānaṃ. "}
+{"id": "151-1187-20-25", "content": "Kāmacchandaṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-26-37", "content": "Jhāyanto[ jāyanto( syā.)] muccatīti– jhānavimokkho. "}
+{"id": "151-1187-38-42", "content": "Jhāpento muccatīti– jhānavimokkho. "}
+{"id": "151-1187-43-46", "content": "Jhāyantīti– dhammā. "}
+{"id": "151-1187-47-50", "content": "Jhāpetīti– kilese. "}
+{"id": "151-1187-51-58", "content": "Jhāte ca jhāpe ca jānātīti– jhānavimokkho. "}
+{"id": "151-1187-59-64", "content": "Abyāpādo jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-65-69", "content": "Byāpādaṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-70-74", "content": "Jhāyanto muccatīti– jhānavimokkho. "}
+{"id": "151-1187-75-79", "content": "Jhāpento muccatīti– jhānavimokkho. "}
+{"id": "151-1187-80-83", "content": "Jhāyantīti– dhammā. "}
+{"id": "151-1187-84-87", "content": "Jhāpetīti– kilese. "}
+{"id": "151-1187-88-95", "content": "Jhāte ca jhāpe ca jānātīti– jhānavimokkho. "}
+{"id": "151-1187-96-100", "content": "Ālokasaññā jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-101-112", "content": "Thinamiddhaṃ jhāpetīti– jhānaṃ… pe… avikkhepo jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-113-117", "content": "Uddhaccaṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-118-122", "content": "Dhammavavatthānaṃ jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-123-127", "content": "Vicikicchaṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-128-132", "content": "Ñāṇaṃ jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-133-137", "content": "Avijjaṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-138-142", "content": "Pāmojjaṃ jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-143-147", "content": "Aratiṃ jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-148-153", "content": "Paṭhamaṃ jhānaṃ jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-154-165", "content": "Nīvaraṇe jhāpetīti– jhānaṃ… pe… arahattamaggo jhāyatīti– jhānaṃ. "}
+{"id": "151-1187-166-170", "content": "Sabbakilese jhāpetīti– jhānaṃ. "}
+{"id": "151-1187-171-175", "content": "Jhāyanto muccatīti– jhānavimokkho. "}
+{"id": "151-1187-176-180", "content": "Jhāpento muccatīti– jhānavimokkho. "}
+{"id": "151-1187-181-184", "content": "Jhāyantīti– dhammā. "}
+{"id": "151-1187-185-188", "content": "Jhāpetīti– kilese. "}
+{"id": "151-1187-189-199", "content": "Jhāte ca jhāpe ca jānātīti– jhānavimokkho– ayaṃ jhānavimokkho. "}
+{"id": "151-1188-2-11", "content": "218. Katamo anupādā cittassa vimokkho? "}
+{"id": "151-1188-12-33", "content": "Siyā eko anupādācittassa vimokkho dasa anupādācittassa vimokkhā honti, dasa anupādācittassa vimokkhā eko anupādācittassa vimokkho hoti vatthuvasena pariyāyena {siyā}ti . "}
+{"id": "151-1188-34-36", "content": "Kathañca siyā? "}
+{"id": "151-1188-37-44", "content": "Aniccānupassanāñāṇaṃ niccato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-45-53", "content": "Dukkhānupassanāñāṇaṃ sukhato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-54-61", "content": "Anattānupassanāñāṇaṃ attato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-62-69", "content": "Nibbidānupassanāñāṇaṃ nandiyā upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-70-77", "content": "Virāgānupassanāñāṇaṃ rāgato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-78-85", "content": "Nirodhānupassanāñāṇaṃ samudayato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-86-93", "content": "Paṭinissaggānupassanāñāṇaṃ ādānato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-94-101", "content": "Animittānupassanāñāṇaṃ nimittato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-102-110", "content": "Appaṇihitānupassanāñāṇaṃ paṇidhiyā upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-111-118", "content": "Suññatānupassanāñāṇaṃ abhinivesato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1188-119-138", "content": "Evaṃ siyā eko anupādācittassa vimokkho dasa anupādācittassa vimokkhā honti, dasa anupādācittassa vimokkhā eko anupādācittassa vimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1189-2-21", "content": "Rūpe aniccānupassanāñāṇaṃ niccato upādānā muccatīti– anupādācittassa vimokkho… pe… rūpe suññatānupassanāñāṇaṃ abhinivesato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1189-22-42", "content": "Evaṃ siyā eko anupādācittassa vimokkho dasa anupādācittassa vimokkhā honti, dasa anupādācittassa vimokkhā eko anupādācittassa vimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1190-2-35", "content": "Vedanāya … pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanāñāṇaṃ niccato upādānā muccatīti– anupādācittassa vimokkho… pe… jarāmaraṇe suññatānupassanāñāṇaṃ abhinivesato upādānā muccatīti– anupādācittassa vimokkho. "}
+{"id": "151-1190-36-56", "content": "Evaṃ siyā eko anupādācittassa vimokkho dasa anupādācittassa vimokkhā honti , dasa anupādācittassa vimokkhā eko anupādācittassa vimokkho hoti vatthuvasena pariyāyena. "}
+{"id": "151-1191-2-5", "content": "Aniccānupassanāñāṇaṃ katihupādānehi muccati? "}
+{"id": "151-1191-6-9", "content": "Dukkhānupassanāñāṇaṃ katihupādānehi muccati? "}
+{"id": "151-1191-10-13", "content": "Anattānupassanāñāṇaṃ katihupādānehi muccati? "}
+{"id": "151-1191-14-31", "content": "Nibbidānupassanāñāṇaṃ… pe… virāgānupassanāñāṇaṃ… nirodhānupassanāñāṇaṃ… paṭinissaggānupassanāñāṇaṃ… animittānupassanāñāṇaṃ… appaṇihitānupassanāñāṇaṃ… suññatānupassanāñāṇaṃ katihupādānehi muccatīti? "}
+{"id": "151-1192-2-6", "content": "Aniccānupassanāñāṇaṃ tīhupādānehi muccati. "}
+{"id": "151-1192-7-10", "content": "Dukkhānupassanāñāṇaṃ ekupādānā muccati. "}
+{"id": "151-1192-11-14", "content": "Anattānupassanāñāṇaṃ tīhupādānehi muccati. "}
+{"id": "151-1192-15-18", "content": "Nibbidānupassanāñāṇaṃ ekupādānā muccati. "}
+{"id": "151-1192-19-22", "content": "Virāgānupassanāñāṇaṃ ekupādānā muccati. "}
+{"id": "151-1192-23-26", "content": "Nirodhānupassanāñāṇaṃ catūhupādānehi muccati. "}
+{"id": "151-1192-27-30", "content": "Paṭinissaggānupassanāñāṇaṃ catūhupādānehi muccati. "}
+{"id": "151-1192-31-35", "content": "Animittānupassanāñāṇaṃ tīhupādānehi muccati. "}
+{"id": "151-1192-36-39", "content": "Appaṇihitānupassanāñāṇaṃ ekupādānā muccati. "}
+{"id": "151-1192-40-43", "content": "Suññatānupassanāñāṇaṃ tīhupādānehi muccati. "}
+{"id": "151-1193-2-6", "content": "Aniccānupassanāñāṇaṃ katamehi tīhupādānehi muccati? "}
+{"id": "151-1193-7-17", "content": "Diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– aniccānupassanāñāṇaṃ imehi tīhupādānehi muccati. "}
+{"id": "151-1193-18-31", "content": "Dukkhānupassanāñāṇaṃ katamā ekupādānā[ ekūpādānā( sī. aṭṭha.)] muccati? "}
+{"id": "151-1193-32-52", "content": "Kāmupādānā – dukkhānupassanāñāṇaṃ idaṃ ekupādānā muccati.[ imā ekupādānā( syā.)] Anattānupassanāñāṇaṃ katamehi tīhupādānehi muccati? "}
+{"id": "151-1193-53-63", "content": "Diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– anattānupassanāñāṇaṃ imehi tīhupādānehi muccati. "}
+{"id": "151-1193-64-68", "content": "Nibbidānupassanāñāṇaṃ katamā ekupādānā muccati? "}
+{"id": "151-1193-69-75", "content": "Kāmupādānā– nibbidānupassanāñāṇaṃ idaṃ ekupādānā muccati. "}
+{"id": "151-1193-76-80", "content": "Virāgānupassanāñāṇaṃ katamā ekupādānā muccati? "}
+{"id": "151-1193-81-87", "content": "Kāmupādānā– virāgānupassanāñāṇaṃ idaṃ ekupādānā muccati. "}
+{"id": "151-1193-88-92", "content": "Nirodhānupassanāñāṇaṃ katamehi catūhupādānehi muccati? "}
+{"id": "151-1193-93-105", "content": "Kāmupādānā, diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– nirodhānupassanāñāṇaṃ imehi catūhupādānehi muccati. "}
+{"id": "151-1193-106-110", "content": "Paṭinissaggānupassanāñāṇaṃ katamehi catūhupādānehi muccati? "}
+{"id": "151-1193-111-124", "content": "Kāmupādānā, diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– paṭinissaggānupassanāñāṇaṃ imehi catūhupādānehi muccati. "}
+{"id": "151-1193-125-129", "content": "Animittānupassanāñāṇaṃ katamehi tīhupādānehi muccati? "}
+{"id": "151-1193-130-141", "content": "Diṭṭhupādānā, sīlabbatupādānā, attavādupādānā – animittānupassanāñāṇaṃ imehi tīhupādānehi muccati. "}
+{"id": "151-1193-142-146", "content": "Appaṇihitānupassanāñāṇaṃ katamā ekupādānā muccati? "}
+{"id": "151-1193-147-153", "content": "Kāmupādānā– appaṇihitānupassanāñāṇaṃ idaṃ ekupādānā muccati. "}
+{"id": "151-1193-154-158", "content": "Suññatānupassanāñāṇaṃ katamehi tīhupādānehi muccati? "}
+{"id": "151-1193-159-169", "content": "Diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– suññatānupassanāñāṇaṃ imehi tīhupādānehi muccati. "}
+{"id": "151-1194-2-25", "content": "Yañca aniccānupassanāñāṇaṃ, yañca anattānupassanāñāṇaṃ, yañca animittānupassanāñāṇaṃ, yañca suññatānupassanāñāṇaṃ– imāni cattāri ñāṇāni tīhupādānehi muccanti– diṭṭhupādānā, sīlabbatupādānā, attavādupādānā. "}
+{"id": "151-1194-26-48", "content": "Yañca dukkhānupassanāñāṇaṃ, yaṃ ca nibbidānupassanāñāṇaṃ, yañca virāgānupassanāñāṇaṃ, yañca appaṇihitānupassanāñāṇaṃ – imāni cattāri ñāṇāni ekupādānā muccanti– kāmupādānā. "}
+{"id": "151-1194-49-72", "content": "Yañca nirodhānupassanāñāṇaṃ, yañca paṭinissaggānupassanāñāṇaṃ– imāni dve ñāṇāni catūhupādānehi muccanti– kāmupādānā, diṭṭhupādānā, sīlabbatupādānā, attavādupādānā– ayaṃ anupādācittassa vimokkho. "}
+{"id": "151-1195-2-4", "content": "Vimokkhakathāya paṭhamabhāṇavāro. "}
+{"id": "151-1196-2-13", "content": "219. Tīṇi kho panimāni vimokkhamukhāni lokaniyyānāya saṃvattanti. "}
+{"id": "151-1196-14-49", "content": "Sabbasaṅkhāre paricchedaparivaṭumato[ paricchedaparivaṭṭumato( syā.)] samanupassanatāya animittāya ca dhātuyā cittasampakkhandanatāya, sabbasaṅkhāresu manosamuttejanatāya appaṇihitāya ca dhātuyā cittasampakkhandanatāya, sabbadhamme parato samanupassanatāya suññatāya ca dhātuyā cittasampakkhandanatāya– imāni tīṇi vimokkhamukhāni lokaniyyānāya saṃvattanti. "}
+{"id": "151-1197-2-7", "content": "Aniccato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1197-8-13", "content": "Dukkhato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1197-14-19", "content": "Anattato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1197-20-37", "content": "Aniccato manasikaroto khayato saṅkhārā upaṭṭhanti, dukkhato manasikaroto bhayato saṅkhārā upaṭṭhanti, anattato manasikaroto suññato saṅkhārā upaṭṭhanti. "}
+{"id": "151-1198-2-9", "content": "Aniccato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1198-10-16", "content": "Dukkhato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1198-17-23", "content": "Anattato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1198-24-30", "content": "Aniccato manasikaroto adhimokkhabahulaṃ cittaṃ hoti . "}
+{"id": "151-1198-31-36", "content": "Dukkhato manasikaroto passaddhibahulaṃ cittaṃ hoti. "}
+{"id": "151-1198-37-42", "content": "Anattato manasikaroto vedabahulaṃ cittaṃ hoti. "}
+{"id": "151-1199-2-7", "content": "Aniccato manasikaronto adhimokkhabahulo katamindriyaṃ paṭilabhati? "}
+{"id": "151-1199-8-13", "content": "Dukkhato manasikaronto passaddhibahulo katamindriyaṃ paṭilabhati? "}
+{"id": "151-1199-14-20", "content": "Anattato manasikaronto vedabahulo katamindriyaṃ paṭilabhati? "}
+{"id": "151-1199-21-26", "content": "Aniccato manasikaronto adhimokkhabahulo saddhindriyaṃ paṭilabhati. "}
+{"id": "151-1199-27-32", "content": "Dukkhato manasikaronto passaddhibahulo samādhindriyaṃ paṭilabhati. "}
+{"id": "151-1199-33-38", "content": "Anattato manasikaronto vedabahulo paññindriyaṃ paṭilabhati. "}
+{"id": "151-1200-2-42", "content": "Aniccato manasikaroto adhimokkhabahulassa katamindriyaṃ ādhipateyyaṃ hoti, bhāvanāya katindriyāni tadanvayā[ tadanvayāni( syā.)] honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1200-43-75", "content": "Dukkhato manasikaroto passaddhibahulassa katamindriyaṃ ādhipateyyaṃ hoti, bhāvanāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1200-76-108", "content": "Anattato manasikaroto vedabahulassa katamindriyaṃ ādhipateyyaṃ hoti, bhāvanāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1200-109-115", "content": "Aniccato manasikaroto adhimokkhabahulassa saddhindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1200-116-135", "content": "Bhāvanāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1200-136-138", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1200-139-143", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1200-144-147", "content": "natthi micchāpaṭipannassa indriyabhāvanā. "}
+{"id": "151-1200-148-154", "content": "Dukkhato manasikaroto passaddhibahulassa samādhindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1200-155-177", "content": "Bhāvanāya cattārindriyāni tadanvayā honti , sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti , ekarasā honti. "}
+{"id": "151-1200-178-180", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1200-181-185", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1200-186-189", "content": "natthi micchāpaṭipannassa indriyabhāvanā. "}
+{"id": "151-1200-190-196", "content": "Anattato manasikaroto vedabahulassa paññindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1200-197-216", "content": "Bhāvanāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1200-217-219", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1200-220-224", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1200-225-228", "content": "natthi micchāpaṭipannassa indriyabhāvanā. "}
+{"id": "151-1201-2-12", "content": "220. Aniccato manasikaroto adhimokkhabahulassa katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-13-29", "content": "Bhāvanāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti? "}
+{"id": "151-1201-30-34", "content": "Paṭivedhakāle katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-35-54", "content": "Paṭivedhāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti? "}
+{"id": "151-1201-55-57", "content": "Kenaṭṭhena bhāvanā? "}
+{"id": "151-1201-58-61", "content": "Kenaṭṭhena paṭivedho? "}
+{"id": "151-1201-62-68", "content": "Dukkhato manasikaroto passaddhibahulassa katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-69-86", "content": "Bhāvanāya katindriyāni tadanvayā honti, sahajātapaccayā honti , aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti? "}
+{"id": "151-1201-87-91", "content": "Paṭivedhakāle katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-92-111", "content": "Paṭivedhāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti? "}
+{"id": "151-1201-112-114", "content": "Kenaṭṭhena bhāvanā? "}
+{"id": "151-1201-115-117", "content": "Kenaṭṭhena paṭivedho? "}
+{"id": "151-1201-118-124", "content": "Anattato manasikaroto vedabahulassa katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-125-141", "content": "Bhāvanāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti? "}
+{"id": "151-1201-142-146", "content": "Paṭivedhakāle katamindriyaṃ ādhipateyyaṃ hoti? "}
+{"id": "151-1201-147-166", "content": "Paṭivedhāya katindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti? "}
+{"id": "151-1201-167-169", "content": "Kenaṭṭhena bhāvanā? "}
+{"id": "151-1201-170-172", "content": "Kenaṭṭhena paṭivedho? "}
+{"id": "151-1202-2-10", "content": "Aniccato manasikaroto adhimokkhabahulassa saddhindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-11-28", "content": "Bhāvanāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti , sampayuttapaccayā honti. "}
+{"id": "151-1202-29-33", "content": "Paṭivedhakāle paññindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-34-53", "content": "Paṭivedhāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1202-54-56", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1202-57-59", "content": "Dassanaṭṭhena paṭivedho. "}
+{"id": "151-1202-60-66", "content": "Evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1202-67-73", "content": "Dukkhato manasikaroto passaddhibahulassa samādhindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-74-90", "content": "Bhāvanāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1202-91-95", "content": "Paṭivedhakāle paññindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-96-115", "content": "Paṭivedhāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1202-116-118", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1202-119-121", "content": "Dassanaṭṭhena paṭivedho. "}
+{"id": "151-1202-122-128", "content": "Evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1202-129-135", "content": "Anattato manasikaroto vedabahulassa paññindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-136-152", "content": "Bhāvanāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1202-153-157", "content": "Paṭivedhakālepi paññindriyaṃ ādhipateyyaṃ hoti. "}
+{"id": "151-1202-158-178", "content": "Paṭivedhāya cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1202-179-181", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1202-182-184", "content": "Dassanaṭṭhena paṭivedho. "}
+{"id": "151-1202-185-191", "content": "Evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1203-2-11", "content": "221. Aniccato manasikaroto katamindriyaṃ adhimattaṃ hoti? "}
+{"id": "151-1203-12-23", "content": "Katamindriyassa adhimattattā saddhāvimutto[ saddhādhimutto( syā.)] hoti? "}
+{"id": "151-1203-24-29", "content": "Dukkhato manasikaroto katamindriyaṃ adhimattaṃ hoti? "}
+{"id": "151-1203-30-52", "content": "Katamindriyassa adhimattattā kāyasakkhī[ kāyasakkhi( syā. ka.) abhi. pu. pa.95 passitabbā] hoti? "}
+{"id": "151-1203-53-58", "content": "Anattato manasikaroto katamindriyaṃ adhimattaṃ hoti? "}
+{"id": "151-1203-59-63", "content": "Katamindriyassa adhimattattā diṭṭhippatto hoti? "}
+{"id": "151-1204-2-9", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1204-10-14", "content": "Saddhindriyassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1204-15-20", "content": "Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1204-21-25", "content": "Samādhindriyassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1204-26-31", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1204-32-36", "content": "Paññindriyassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1205-2-6", "content": "Saddahanto vimuttoti– saddhāvimutto. "}
+{"id": "151-1205-7-20", "content": "Phuṭṭhattā sacchikatoti[ sacchikarotīti( syā. pī.)]– kāyasakkhī. "}
+{"id": "151-1205-21-25", "content": "Diṭṭhattā pattoti– diṭṭhippatto. "}
+{"id": "151-1205-26-30", "content": "Saddahanto vimuccatīti– saddhāvimutto. "}
+{"id": "151-1205-31-41", "content": "Jhānaphassaṃ paṭhamaṃ phusati, pacchā nirodhaṃ nibbānaṃ sacchikarotīti– kāyasakkhī."}
+{"id": "151-1205-42-61", "content": "‘‘ Dukkhā saṅkhārā, sukho nirodho’’ ti ñātaṃ hoti diṭṭhaṃ viditaṃ sacchikataṃ phassitaṃ paññāyāti– diṭṭhippatto. "}
+{"id": "151-1205-62-87", "content": "Yo cāyaṃ puggalo saddhāvimutto, yo ca kāyasakkhī, yo ca diṭṭhippatto, siyā ime tayo puggalā saddhāvimuttāpi kāyasakkhīpi diṭṭhippattāpi vatthuvasena pariyāyena {siyā}ti. "}
+{"id": "151-1205-88-90", "content": "Kathañca siyā? "}
+{"id": "151-1205-91-96", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1205-97-101", "content": "Saddhindriyassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1205-102-107", "content": "Dukkhato manasikaroto saddhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1205-108-112", "content": "Saddhindriyassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1205-113-118", "content": "Anattato manasikaroto saddhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1205-119-123", "content": "Saddhindriyassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1205-124-131", "content": "Evaṃ ime tayo puggalā saddhindriyassa vasena saddhāvimuttā. "}
+{"id": "151-1206-2-7", "content": "Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1206-8-12", "content": "Samādhindriyassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1206-13-18", "content": "Anattato manasikaroto samādhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1206-19-23", "content": "Samādhindriyassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1206-24-29", "content": "Aniccato manasikaroto samādhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1206-30-34", "content": "Samādhindriyassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1206-35-42", "content": "Evaṃ ime tayo puggalā samādhindriyassa vasena kāyasakkhī. "}
+{"id": "151-1207-2-7", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1207-8-12", "content": "Paññindriyassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1207-13-19", "content": "Aniccato manasikaroto paññindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1207-20-24", "content": "Paññindriyassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1207-25-30", "content": "Dukkhato manasikaroto paññindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1207-31-36", "content": "Paññindriyassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1207-37-45", "content": "Evaṃ ime tayo puggalā paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1208-2-26", "content": "Yo cāyaṃ puggalo saddhāvimutto, yo ca kāyasakkhī, yo ca diṭṭhippatto, evaṃ siyā ime tayo puggalā saddhāvimuttāpi kāyasakkhīpi diṭṭhippattāpi vatthuvasena pariyāyena. "}
+{"id": "151-1208-27-57", "content": "Yo cāyaṃ puggalo saddhāvimutto, yo ca kāyasakkhī, yo ca diṭṭhippatto, siyā ime tayo puggalā… pe… aññoyeva saddhāvimutto, añño kāyasakkhī, añño diṭṭhippatto {siyā}ti. "}
+{"id": "151-1208-58-60", "content": "Kathañca siyā? "}
+{"id": "151-1208-61-66", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1208-67-71", "content": "Saddhindriyassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1208-72-77", "content": "Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1208-78-82", "content": "Samādhindriyassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1208-83-88", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti. "}
+{"id": "151-1208-89-93", "content": "Paññindriyassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1208-94-117", "content": "Yo cāyaṃ puggalo saddhāvimutto, yo ca kāyasakkhī, yo ca diṭṭhippatto, evaṃ siyā ime tayo puggalā saddhāvimuttāpi kāyasakkhīpi diṭṭhippattāpi vatthuvasena pariyāyena. "}
+{"id": "151-1208-118-126", "content": "Aññoyeva saddhāvimutto, añño kāyasakkhī, añño diṭṭhippatto. "}
+{"id": "151-1209-2-12", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti, saddhindriyassa adhimattattā sotāpattimaggaṃ paṭilabhati; "}
+{"id": "151-1209-13-15", "content": "tena vuccati–"}
+{"id": "151-1209-16-21", "content": "‘‘ saddhānusārī’’. "}
+{"id": "151-1209-22-37", "content": "Cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1209-38-44", "content": "Saddhindriyassa vasena catunnaṃ indriyānaṃ bhāvanā hoti. "}
+{"id": "151-1209-45-57", "content": "Ye hi keci saddhindriyassa vasena sotāpattimaggaṃ paṭilabhanti , sabbe te saddhānusārino. "}
+{"id": "151-1210-2-13", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti, saddhindriyassa adhimattattā sotāpattiphalaṃ sacchikataṃ hoti; "}
+{"id": "151-1210-14-16", "content": "tena vuccati–"}
+{"id": "151-1210-17-22", "content": "‘‘ saddhāvimutto’’. "}
+{"id": "151-1210-23-38", "content": "Cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1210-39-47", "content": "Saddhindriyassa vasena cattārindriyāni bhāvitāni honti subhāvitāni . "}
+{"id": "151-1210-48-58", "content": "Yehi keci saddhindriyassa vasena sotāpattiphalaṃ sacchikatā, sabbe te saddhāvimuttā. "}
+{"id": "151-1211-2-47", "content": "Aniccato manasikaroto saddhindriyaṃ adhimattaṃ hoti, saddhindriyassa adhimattattā sakadāgāmimaggaṃ paṭilabhati… pe… sakadāgāmiphalaṃ sacchikataṃ hoti… pe… anāgāmimaggaṃ paṭilabhati… anāgāmiphalaṃ sacchikataṃ hoti… pe… arahattamaggaṃ paṭilabhati… arahattaṃ[ arahattaphalaṃ( syā. ka.) aṭṭhakathā oloketabbā] sacchikataṃ hoti; "}
+{"id": "151-1211-48-50", "content": "tena vuccati–"}
+{"id": "151-1211-51-56", "content": "‘‘ saddhāvimutto’’. "}
+{"id": "151-1211-57-65", "content": "Cattārindriyāni tadanvayā honti… pe… sampayuttapaccayā honti. "}
+{"id": "151-1211-66-73", "content": "Saddhindriyassa vasena cattārindriyāni bhāvitāni honti subhāvitāni. "}
+{"id": "151-1211-74-84", "content": "Yehi keci saddhindriyassa vasena arahattaṃ sacchikatā, sabbe te saddhāvimuttā. "}
+{"id": "151-1212-2-12", "content": "Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti, samādhindriyassa adhimattattā sotāpattimaggaṃ paṭilabhati; "}
+{"id": "151-1212-13-15", "content": "tena vuccati–"}
+{"id": "151-1212-16-21", "content": "‘‘ kāyasakkhī’’. "}
+{"id": "151-1212-22-38", "content": "Cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti , sampayuttapaccayā honti. "}
+{"id": "151-1212-39-45", "content": "Samādhindriyassa vasena catunnaṃ indriyānaṃ bhāvanā hoti. "}
+{"id": "151-1212-46-57", "content": "Ye hi keci samādhindriyassa vasena sotāpattimaggaṃ paṭilabhanti, sabbe te kāyasakkhī. "}
+{"id": "151-1213-2-46", "content": "Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti, samādhindriyassa adhimattattā sotāpattiphalaṃ sacchikataṃ hoti… pe… sakadāgāmimaggaṃ paṭilabhati… pe… sakadāgāmiphalaṃ sacchikataṃ hoti… pe… anāgāmimaggaṃ paṭilabhati… pe… anāgāmiphalaṃ sacchikataṃ hoti… pe… arahattamaggaṃ paṭilabhati… pe… arahattaṃ sacchikataṃ hoti; "}
+{"id": "151-1213-47-49", "content": "tena vuccati–"}
+{"id": "151-1213-50-55", "content": "‘‘ kāyasakkhī’’. "}
+{"id": "151-1213-56-71", "content": "Cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1213-72-78", "content": "Samādhindriyassa vasena cattārindriyāni bhāvitāni honti subhāvitāni. "}
+{"id": "151-1213-79-89", "content": "Yehi keci samādhindriyassa vasena arahattaṃ sacchikatā, sabbe te kāyasakkhī. "}
+{"id": "151-1214-2-12", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti, paññindriyassa adhimattattā sotāpattimaggaṃ paṭilabhati; "}
+{"id": "151-1214-13-15", "content": "tena vuccati–"}
+{"id": "151-1214-16-21", "content": "‘‘ dhammānusārī’’. "}
+{"id": "151-1214-22-30", "content": "Cattārindriyāni tadanvayā honti… pe… sampayuttapaccayā honti. "}
+{"id": "151-1214-31-39", "content": "Paññindriyassa vasena catunnaṃ indriyānaṃ bhāvanā hoti. "}
+{"id": "151-1214-40-51", "content": "Ye hi keci paññindriyassa vasena sotāpattimaggaṃ paṭilabhanti, sabbe te dhammānusārino. "}
+{"id": "151-1215-2-13", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti, paññindriyassa adhimattattā sotāpattiphalaṃ sacchikataṃ hoti; "}
+{"id": "151-1215-14-16", "content": "tena vuccati–"}
+{"id": "151-1215-17-22", "content": "‘‘ diṭṭhippatto’’. "}
+{"id": "151-1215-23-32", "content": "Cattārindriyāni tadanvayā honti… pe… sampayuttapaccayā honti. "}
+{"id": "151-1215-33-39", "content": "Paññindriyassa vasena cattārindriyāni bhāvitāni honti subhāvitāni. "}
+{"id": "151-1215-40-50", "content": "Yehi keci paññindriyassa vasena sotāpattiphalaṃ sacchikatā, sabbe te diṭṭhippattā. "}
+{"id": "151-1216-2-41", "content": "Anattato manasikaroto paññindriyaṃ adhimattaṃ hoti, paññindriyassa adhimattattā sakadāgāmimaggaṃ paṭilabhati… pe… sakadāgāmiphalaṃ sacchikataṃ hoti… pe… anāgāmimaggaṃ paṭilabhati… pe… anāgāmiphalaṃ sacchikataṃ hoti… pe… arahattamaggaṃ paṭilabhati… pe… arahattaṃ sacchikataṃ hoti; "}
+{"id": "151-1216-42-44", "content": "tena vuccati–"}
+{"id": "151-1216-45-50", "content": "‘‘ diṭṭhippatto’’. "}
+{"id": "151-1216-51-66", "content": "Cattārindriyāni tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti. "}
+{"id": "151-1216-67-73", "content": "Paññindriyassa vasena cattārindriyāni bhāvitāni honti subhāvitāni. "}
+{"id": "151-1216-74-84", "content": "Yehi keci paññindriyassa vasena arahattaṃ sacchikatā, sabbe te diṭṭhippattā. "}
+{"id": "151-1217-2-94", "content": "222. Ye hi keci nekkhammaṃ bhāvitā vā bhāventi vā bhāvissanti vā, adhigatā vā adhigacchanti vā adhigamissanti vā, pattā vā pāpuṇanti vā pāpuṇissanti vā, paṭiladdhā vā paṭilabhanti vā paṭilabhissanti vā, paṭividdhā vā paṭivijjhanti vā paṭivijjhissanti vā, sacchikatā vā sacchikaronti vā sacchikarissanti vā, phassitā vā phassanti vā phassissanti vā, vasippattā vā pāpuṇanti vā pāpuṇissanti vā, pāramippattā vā pāpuṇanti vā pāpuṇissanti vā, vesārajjappattā vā pāpuṇanti vā pāpuṇissanti vā, sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1218-2-85", "content": "Ye hi keci abyāpādaṃ… pe… ālokasaññaṃ… avikkhepaṃ… dhammavavatthānaṃ… ñāṇaṃ… pāmojjaṃ… paṭhamaṃ jhānaṃ… dutiyaṃ jhānaṃ… tatiyaṃ jhānaṃ… catutthaṃ jhānaṃ… ākāsānañcāyatanasamāpattiṃ… viññāṇañcāyatanasamāpattiṃ … ākiñcaññāyatanasamāpattiṃ… nevasaññānāsaññāyatanasamāpattiṃ… aniccānupassanaṃ… dukkhānupassanaṃ… anattānupassanaṃ… nibbidānupassanaṃ… virāgānupassanaṃ … nirodhānupassanaṃ… paṭinissaggānupassanaṃ… khayānupassanaṃ… vayānupassanaṃ… vipariṇāmānupassanaṃ… animittānupassanaṃ… appaṇihitānupassanaṃ… suññatānupassanaṃ… adhipaññādhammavipassanaṃ… yathābhūtañāṇadassanaṃ… ādīnavānupassanaṃ… paṭisaṅkhānupassanaṃ… vivaṭṭanānupassanaṃ… sotāpattimaggaṃ… sakadāgāmimaggaṃ… anāgāmimaggaṃ… arahattamaggaṃ…. "}
+{"id": "151-1219-2-115", "content": "Ye hi keci cattāro satipaṭṭhāne… cattāro sammappadhāne… cattāro iddhipāde… pañcindriyāni… pañca balāni… satta bojjhaṅge… ariyaṃ aṭṭhaṅgikaṃ maggaṃ… ye hi keci aṭṭha vimokkhe bhāvitā vā bhāventi vā bhāvissanti vā, adhigatā vā adhigacchanti vā adhigamissanti vā, pattā vā pāpuṇanti vā pāpuṇissanti vā, paṭiladdhā vā paṭilabhanti vā paṭilabhissanti vā, paṭividdhā vā paṭivijjhanti vā paṭivijjhissanti vā, sacchikatā vā sacchikaronti vā sacchikarissanti vā, phassitā vā phassanti vā phassissanti vā, vasippattā vā pāpuṇanti vā pāpuṇissanti vā pāramippattā vā pāpuṇanti vā pāpuṇissanti vā, vesārajjappattā vā pāpuṇanti vā pāpuṇissanti vā, sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1220-2-29", "content": "Ye hi keci catasso paṭisambhidā pattā vā pāpuṇanti vā pāpuṇissanti vā… pe… sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1221-2-29", "content": "Ye hi keci tisso vijjā paṭividdhā vā paṭivijjhanti vā paṭivijjhissanti vā… pe… sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1222-2-63", "content": "Ye hi keci tisso sikkhā sikkhitā vā sikkhanti vā sikkhissanti vā, sacchikatā vā sacchikaronti vā sacchikarissanti vā, phassitā vā phassanti vā phassissanti vā, vasippattā vā pāpuṇanti vā pāpuṇissanti vā, pāramippattā vā pāpuṇanti vā pāpuṇissanti vā, vesārajjappattā vā pāpuṇanti vā pāpuṇissanti vā, sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1223-2-29", "content": "Ye hi keci dukkhaṃ parijānanti samudayaṃ pajahanti nirodhaṃ sacchikaronti maggaṃ bhāventi, sabbe te saddhindriyassa vasena saddhāvimuttā, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippattā. "}
+{"id": "151-1224-2-5", "content": "Katihākārehi saccappaṭivedho hoti? "}
+{"id": "151-1224-6-9", "content": "Katihākārehi saccāni paṭivijjhati? "}
+{"id": "151-1224-10-13", "content": "Catūhākārehi saccappaṭivedho hoti. "}
+{"id": "151-1224-14-17", "content": "Catūhākārehi saccāni paṭivijjhati. "}
+{"id": "151-1224-18-34", "content": "Dukkhasaccaṃ pariññāpaṭivedhaṃ paṭivijjhati, samudayasaccaṃ pahānappaṭivedhaṃ paṭivijjhati, nirodhasaccaṃ sacchikiriyāpaṭivedhaṃ paṭivijjhati, maggasaccaṃ bhāvanāpaṭivedhaṃ paṭivijjhati. "}
+{"id": "151-1224-35-39", "content": "Imehi catūhākārehi saccappaṭivedho hoti. "}
+{"id": "151-1224-40-55", "content": "Imehi catūhākārehi saccāni paṭivijjhanto saddhindriyassa vasena saddhāvimutto, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippatto. "}
+{"id": "151-1225-2-5", "content": "Katihākārehi saccappaṭivedho hoti? "}
+{"id": "151-1225-6-10", "content": "Katihākārehi saccāni paṭivijjhati ? "}
+{"id": "151-1225-11-18", "content": "Navahākārehi saccappaṭivedho hoti, navahākārehi saccāni paṭivijjhati. "}
+{"id": "151-1225-19-34", "content": "Dukkhasaccaṃ pariññāpaṭivedhaṃ paṭivijjhati, samudayasaccaṃ pahānappaṭivedhaṃ paṭivijjhati, nirodhasaccaṃ sacchikiriyāpaṭivedhaṃ paṭivijjhati, maggasaccaṃ bhāvanāpaṭivedhaṃ paṭivijjhati. "}
+{"id": "151-1225-35-55", "content": "Abhiññāpaṭivedho ca sabbadhammānaṃ, pariññāpaṭivedho ca sabbasaṅkhārānaṃ, pahānappaṭivedho ca sabbākusalānaṃ, bhāvanāpaṭivedho ca catunnaṃ maggānaṃ, sacchikiriyāpaṭivedho ca nirodhassa. "}
+{"id": "151-1225-56-60", "content": "Imehi navahākārehi saccappaṭivedho hoti. "}
+{"id": "151-1225-61-76", "content": "Imehi navahākārehi saccāni paṭivijjhanto saddhindriyassa vasena saddhāvimutto, samādhindriyassa vasena kāyasakkhī, paññindriyassa vasena diṭṭhippatto. "}
+{"id": "151-1226-2-3", "content": "Dutiyabhāṇavāro . "}
+{"id": "151-1227-2-12", "content": "223. Aniccato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1227-13-18", "content": "Dukkhato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1227-19-24", "content": "Anattato manasikaroto kathaṃ saṅkhārā upaṭṭhanti? "}
+{"id": "151-1227-25-30", "content": "Aniccato manasikaroto khayato saṅkhārā upaṭṭhanti. "}
+{"id": "151-1227-31-36", "content": "Dukkhato manasikaroto bhayato saṅkhārā upaṭṭhanti. "}
+{"id": "151-1227-37-42", "content": "Anattato manasikaroto suññato saṅkhārā upaṭṭhanti. "}
+{"id": "151-1228-2-8", "content": "Aniccato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1228-9-15", "content": "Dukkhato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1228-16-23", "content": "Anattato manasikaroto kiṃ bahulaṃ cittaṃ hoti? "}
+{"id": "151-1228-24-29", "content": "Aniccato manasikaroto adhimokkhabahulaṃ cittaṃ hoti. "}
+{"id": "151-1228-30-35", "content": "Dukkhato manasikaroto passaddhibahulaṃ cittaṃ hoti. "}
+{"id": "151-1228-36-42", "content": "Anattato manasikaroto vedabahulaṃ cittaṃ hoti. "}
+{"id": "151-1229-2-8", "content": "Aniccato manasikaronto adhimokkhabahulo katamaṃ vimokkhaṃ paṭilabhati? "}
+{"id": "151-1229-9-15", "content": "Dukkhato manasikaronto passaddhibahulo katamaṃ vimokkhaṃ paṭilabhati? "}
+{"id": "151-1229-16-22", "content": "Anattato manasikaronto vedabahulo katamaṃ vimokkhaṃ paṭilabhati? "}
+{"id": "151-1229-23-30", "content": "Aniccato manasikaronto adhimokkhabahulo animittaṃ vimokkhaṃ paṭilabhati. "}
+{"id": "151-1229-31-37", "content": "Dukkhato manasikaronto passaddhibahulo appaṇihitaṃ vimokkhaṃ paṭilabhati. "}
+{"id": "151-1229-38-44", "content": "Anattato manasikaronto vedabahulo suññataṃ vimokkhaṃ paṭilabhati. "}
+{"id": "151-1230-2-40", "content": "224. Aniccato manasikaroto adhimokkhabahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1230-41-75", "content": "Dukkhato manasikaroto passaddhibahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1230-76-112", "content": "Anattato manasikaroto vedabahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti , sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, ko bhāveti? "}
+{"id": "151-1231-2-9", "content": "Aniccato manasikaroto adhimokkhabahulassa animitto vimokkho ādhipateyyo hoti. "}
+{"id": "151-1231-10-30", "content": "Bhāvanāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1231-31-33", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1231-34-38", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1231-39-42", "content": "natthi micchāpaṭipannassa vimokkhabhāvanā. "}
+{"id": "151-1231-43-50", "content": "Dukkhato manasikaroto passaddhibahulassa appaṇihito vimokkho ādhipateyyo hoti. "}
+{"id": "151-1231-51-72", "content": "Bhāvanāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1231-73-75", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1231-76-80", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1231-81-84", "content": "natthi micchāpaṭipannassa vimokkhabhāvanā. "}
+{"id": "151-1231-85-92", "content": "Anattato manasikaroto vedabahulassa suññato vimokkho ādhipateyyo hoti. "}
+{"id": "151-1231-93-113", "content": "Bhāvanāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti. "}
+{"id": "151-1231-114-116", "content": "Ekarasaṭṭhena bhāvanā. "}
+{"id": "151-1231-117-121", "content": "Yo sammāpaṭipanno so bhāveti; "}
+{"id": "151-1231-122-125", "content": "natthi micchāpaṭipannassa vimokkhabhāvanā. "}
+{"id": "151-1232-2-65", "content": "Aniccato manasikaroto adhimokkhabahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakāle katamo vimokkho ādhipateyyo hoti, paṭivedhāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, kenaṭṭhena paṭivedho? "}
+{"id": "151-1232-66-127", "content": "Dukkhato manasikaroto passaddhibahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakāle katamo vimokkho ādhipateyyo hoti, paṭivedhāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, kenaṭṭhena paṭivedho? "}
+{"id": "151-1232-128-191", "content": "Anattato manasikaroto vedabahulassa katamo vimokkho ādhipateyyo hoti, bhāvanāya kati vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakāle katamo vimokkho ādhipateyyo hoti, paṭivedhāya kativimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti , nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, kenaṭṭhena bhāvanā, kenaṭṭhena paṭivedho? "}
+{"id": "151-1233-2-74", "content": "225. Aniccato manasikaroto adhimokkhabahulassa animitto vimokkho ādhipateyyo hoti, bhāvanāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakālepi animitto vimokkho ādhipateyyo hoti, paṭivedhāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, ekarasaṭṭhena bhāvanā, dassanaṭṭhena paṭivedho, evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1233-75-144", "content": "Dukkhato manasikaroto passaddhibahulassa appaṇihito vimokkho ādhipateyyo hoti, bhāvanāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakālepi appaṇihito vimokkho ādhipateyyo hoti, paṭivedhāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, ekarasaṭṭhena bhāvanā, dassanaṭṭhena paṭivedho, evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1233-145-213", "content": "Anattato manasikaroto vedabahulassa suññato vimokkho ādhipateyyo hoti, bhāvanāya dve vimokkhā tadanvayā honti sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, paṭivedhakālepi suññato vimokkho ādhipateyyo hoti, paṭivedhāya dve vimokkhā tadanvayā honti, sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, sampayuttapaccayā honti, ekarasā honti, ekarasaṭṭhena bhāvanā, dassanaṭṭhena paṭivedho, evaṃ paṭivijjhantopi bhāveti, bhāventopi paṭivijjhati. "}
+{"id": "151-1234-2-12", "content": "226. Aniccato manasikaroto katamo vimokkho adhimatto hoti? "}
+{"id": "151-1234-13-18", "content": "Katamavimokkhassa adhimattattā saddhāvimutto hoti ? "}
+{"id": "151-1234-19-26", "content": "Dukkhato manasikaroto katamo vimokkho adhimatto hoti? "}
+{"id": "151-1234-27-31", "content": "Katamavimokkhassa adhimattattā kāyasakkhī hoti? "}
+{"id": "151-1234-32-38", "content": "Anattato manasikaroto katamo vimokkho adhimatto hoti? "}
+{"id": "151-1234-39-44", "content": "Katamavimokkhassa adhimattattā diṭṭhippatto hoti? "}
+{"id": "151-1235-2-8", "content": "Aniccato manasikaroto animitto vimokkho adhimatto hoti. "}
+{"id": "151-1235-9-13", "content": "Animittavimokkhassa adhimattattā saddhāvimutto hoti. "}
+{"id": "151-1235-14-20", "content": "Dukkhato manasikaroto appaṇihito vimokkho adhimatto hoti. "}
+{"id": "151-1235-21-25", "content": "Appaṇihitavimokkhassa adhimattattā kāyasakkhī hoti. "}
+{"id": "151-1235-26-32", "content": "Anattato manasikaroto suññato vimokkho adhimatto hoti. "}
+{"id": "151-1235-33-37", "content": "Suññatavimokkhassa adhimattattā diṭṭhippatto hoti. "}
+{"id": "151-1236-2-6", "content": "Saddahanto vimuttoti– saddhāvimutto. "}
+{"id": "151-1236-7-11", "content": "Phuṭṭhattā sacchikatoti– kāyasakkhī. "}
+{"id": "151-1236-12-16", "content": "Diṭṭhattā pattoti– diṭṭhippatto. "}
+{"id": "151-1236-17-21", "content": "Saddahanto vimuccatīti– saddhāvimutto. "}
+{"id": "151-1236-22-32", "content": "Jhānaphassaṃ paṭhamaṃ phusati, pacchā nirodhaṃ nibbānaṃ sacchikarotīti– kāyasakkhī."}
+{"id": "151-1236-33-81", "content": "‘‘ Dukkhā saṅkhārā, sukho nirodho’’ ti viññātaṃ hoti diṭṭhaṃ viditaṃ sacchikataṃ phassitaṃ paññāyāti– diṭṭhippatto… pe… ye hi keci nekkhammaṃ bhāvitā vā bhāventi vā bhāvissanti vā… pe… sabbe te animittavimokkhassa vasena saddhāvimuttā, appaṇihitavimokkhassa vasena kāyasakkhī, suññatavimokkhassa vasena diṭṭhippattā. "}
+{"id": "151-1237-2-40", "content": "Ye hi keci abyāpādaṃ… ālokasaññaṃ… avikkhepaṃ… ye hi keci dukkhaṃ parijānanti, samudayaṃ pajahanti, nirodhaṃ sacchikaronti, maggaṃ bhāventi, sabbe te animittavimokkhassa vasena saddhāvimuttā, appaṇihitavimokkhassa vasena kāyasakkhī, suññatavimokkhassa vasena diṭṭhippattā. "}
+{"id": "151-1238-2-6", "content": "Katihākārehi saccappaṭivedho hoti? "}
+{"id": "151-1238-7-10", "content": "Katihākārehi saccāni paṭivijjhati? "}
+{"id": "151-1238-11-14", "content": "Catūhākārehi saccappaṭivedho hoti. "}
+{"id": "151-1238-15-18", "content": "Catūhākārehi saccāni paṭivijjhati. "}
+{"id": "151-1238-19-26", "content": "Dukkhasaccaṃ pariññāpaṭivedhaṃ paṭivijjhati, samudayasaccaṃ pahānapaṭivedhaṃ paṭivijjhati. "}
+{"id": "151-1238-27-31", "content": "Nirodhasaccaṃ sacchikiriyāpaṭivedhaṃ paṭivijjhati. "}
+{"id": "151-1238-32-35", "content": "Maggasaccaṃ bhāvanāpaṭivedhaṃ paṭivijjhati. "}
+{"id": "151-1238-36-40", "content": "Imehi catūhākārehi saccappaṭivedho hoti. "}
+{"id": "151-1238-41-56", "content": "Imehi catūhākārehi saccāni paṭivijjhanto animittavimokkhassa vasena saddhāvimutto, appaṇihitavimokkhassa vasena kāyasakkhī, suññatavimokkhassa vasena diṭṭhippatto. "}
+{"id": "151-1239-2-6", "content": "Katihākārehi saccappaṭivedho hoti? "}
+{"id": "151-1239-7-10", "content": "Katihākārehi saccāni paṭivijjhati? "}
+{"id": "151-1239-11-14", "content": "Navahākārehi saccappaṭivedho hoti. "}
+{"id": "151-1239-15-18", "content": "Navahākārehi saccāni paṭivijjhati. "}
+{"id": "151-1239-19-28", "content": "Dukkhasaccaṃ pariññāpaṭivedhaṃ paṭivijjhati… pe… sacchikiriyāpaṭivedho ca nirodhassa. "}
+{"id": "151-1239-29-33", "content": "Imehi navahākārehi saccappaṭivedho hoti. "}
+{"id": "151-1239-34-49", "content": "Imehi navahākārehi saccāni paṭivijjhanto animittavimokkhassa vasena saddhāvimutto, appaṇihitavimokkhassa vasena kāyasakkhī, suññatavimokkhassa vasena diṭṭhippatto. "}
+{"id": "151-1240-2-13", "content": "227. Aniccato manasikaronto katame dhamme yathābhūtaṃ jānāti passati? "}
+{"id": "151-1240-14-17", "content": "Kathaṃ sammādassanaṃ hoti? "}
+{"id": "151-1240-18-26", "content": "Kathaṃ tadanvayena sabbe saṅkhārā aniccato sudiṭṭhā honti? "}
+{"id": "151-1240-27-30", "content": "Kattha kaṅkhā pahīyati? "}
+{"id": "151-1240-31-38", "content": "Dukkhato manasikaronto katame dhamme yathābhūtaṃ jānāti passati? "}
+{"id": "151-1240-39-42", "content": "Kathaṃ sammādassanaṃ hoti? "}
+{"id": "151-1240-43-50", "content": "Kathaṃ tadanvayena sabbe saṅkhārā dukkhato sudiṭṭhā honti? "}
+{"id": "151-1240-51-54", "content": "Kattha kaṅkhā pahīyati? "}
+{"id": "151-1240-55-62", "content": "Anattato manasikaronto katame dhamme yathābhūtaṃ jānāti passati? "}
+{"id": "151-1240-63-66", "content": "Kathaṃ sammādassanaṃ hoti? "}
+{"id": "151-1240-67-74", "content": "Kathaṃ tadanvayena sabbe dhammā anattato sudiṭṭhā honti? "}
+{"id": "151-1240-75-78", "content": "Kattha kaṅkhā pahīyati? "}
+{"id": "151-1241-2-8", "content": "Aniccato manasikaronto nimittaṃ yathābhūtaṃ jānāti passati; "}
+{"id": "151-1241-9-13", "content": "tena vuccati– sammādassanaṃ. "}
+{"id": "151-1241-14-21", "content": "Evaṃ tadanvayena sabbe saṅkhārā aniccato sudiṭṭhā honti. "}
+{"id": "151-1241-22-25", "content": "Ettha kaṅkhā pahīyati. "}
+{"id": "151-1241-26-32", "content": "Dukkhato manasikaronto pavattaṃ yathābhūtaṃ jānāti passati; "}
+{"id": "151-1241-33-37", "content": "tena vuccati– sammādassanaṃ. "}
+{"id": "151-1241-38-46", "content": "Evaṃ tadanvayena sabbe saṅkhārā dukkhato sudiṭṭhā honti. "}
+{"id": "151-1241-47-50", "content": "Ettha kaṅkhā pahīyati. "}
+{"id": "151-1241-51-58", "content": "Anattato manasikaronto nimittañca pavattañca yathābhūtaṃ jānāti passati; "}
+{"id": "151-1241-59-63", "content": "tena vuccati– sammādassanaṃ. "}
+{"id": "151-1241-64-71", "content": "Evaṃ tadanvayena sabbe dhammā anattato sudiṭṭhā honti. "}
+{"id": "151-1241-72-75", "content": "Ettha kaṅkhā pahīyati. "}
+{"id": "151-1242-2-24", "content": "Yañca yathābhūtaṃ ñāṇaṃ yañca sammādassanaṃ yā ca kaṅkhāvitaraṇā, ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1242-25-41", "content": "Yañca yathābhūtaṃ ñāṇaṃ yañca sammādassanaṃ yā ca kaṅkhāvitaraṇā, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1243-2-7", "content": "Aniccato manasikaroto kiṃ bhayato upaṭṭhāti? "}
+{"id": "151-1243-8-13", "content": "Dukkhato manasikaroto kiṃ bhayato upaṭṭhāti? "}
+{"id": "151-1243-14-19", "content": "Anattato manasikaroto kiṃ bhayato upaṭṭhāti? "}
+{"id": "151-1243-20-26", "content": "Aniccato manasikaroto nimittaṃ bhayato upaṭṭhāti . "}
+{"id": "151-1243-27-32", "content": "Dukkhato manasikaroto pavattaṃ bhayato upaṭṭhāti. "}
+{"id": "151-1243-33-39", "content": "Anattato manasikaroto nimittañca pavattañca bhayato upaṭṭhāti. "}
+{"id": "151-1244-2-25", "content": "Yā ca bhayatupaṭṭhāne paññā yañca ādīnave ñāṇaṃ yā ca nibbidā, ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1244-26-43", "content": "Yā ca bhayatupaṭṭhāne paññā yañca ādīnave ñāṇaṃ yā ca nibbidā, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1245-2-21", "content": "Yā ca anattānupassanā yā ca suññatānupassanā, ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1245-22-35", "content": "Yā ca anattānupassanā yā ca suññatānupassanā, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1246-2-8", "content": "Aniccato manasikaroto kiṃ paṭisaṅkhā ñāṇaṃ uppajjati? "}
+{"id": "151-1246-9-15", "content": "Dukkhato manasikaroto kiṃ paṭisaṅkhā ñāṇaṃ uppajjati? "}
+{"id": "151-1246-16-22", "content": "Anattato manasikaroto kiṃ paṭisaṅkhā ñāṇaṃ uppajjati? "}
+{"id": "151-1246-23-29", "content": "Aniccato manasikaroto nimittaṃ paṭisaṅkhā ñāṇaṃ uppajjati. "}
+{"id": "151-1246-30-38", "content": "Dukkhato manasikaroto pavattaṃ paṭisaṅkhā ñāṇaṃ uppajjati. "}
+{"id": "151-1246-39-46", "content": "Anattato manasikaroto nimittañca pavattañca paṭisaṅkhā ñāṇaṃ uppajjati. "}
+{"id": "151-1247-2-24", "content": "Yā ca muccitukamyatā yā ca paṭisaṅkhānupassanā yā ca saṅkhārupekkhā, ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1247-25-41", "content": "Yā ca muccitukamyatā yā ca paṭisaṅkhānupassanā yā ca saṅkhārupekkhā, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1248-2-11", "content": "Aniccato manasikaroto kuto cittaṃ vuṭṭhāti, kattha cittaṃ pakkhandati? "}
+{"id": "151-1248-12-21", "content": "Dukkhato manasikaroto kuto cittaṃ vuṭṭhāti, kattha cittaṃ pakkhandati? "}
+{"id": "151-1248-22-32", "content": "Anattato manasikaroto kuto cittaṃ vuṭṭhāti, kattha cittaṃ pakkhandati? "}
+{"id": "151-1248-33-42", "content": "Aniccato manasikaroto nimittā cittaṃ vuṭṭhāti, animitte cittaṃ pakkhandati. "}
+{"id": "151-1248-43-52", "content": "Dukkhato manasikaroto pavattā cittaṃ vuṭṭhāti, appavatte cittaṃ pakkhandati. "}
+{"id": "151-1248-53-75", "content": "Anattato manasikaroto nimittā ca pavattā ca cittaṃ vuṭṭhāti, animitte appavatte nirodhe nibbānadhātuyā[ nirodhanibbānadhātuyā( sī.)] cittaṃ pakkhandati. "}
+{"id": "151-1249-2-23", "content": "Yā ca bahiddhāvuṭṭhānavivaṭṭane paññā ye ca gotrabhū dhammā, ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1249-24-40", "content": "Yā ca bahiddhāvuṭṭhānavivaṭṭane paññā ye ca gotrabhū dhammā, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1250-2-8", "content": "Aniccato manasikaronto katamena vimokkhena vimuccati? "}
+{"id": "151-1250-9-14", "content": "Dukkhato manasikaronto katamena vimokkhena vimuccati? "}
+{"id": "151-1250-15-20", "content": "Anattato manasikaronto katamena vimokkhena vimuccati? "}
+{"id": "151-1250-21-25", "content": "Aniccato manasikaronto animittavimokkhena vimuccati. "}
+{"id": "151-1250-26-30", "content": "Dukkhato manasikaronto appaṇihitavimokkhena vimuccati. "}
+{"id": "151-1250-31-35", "content": "Anattato manasikaronto suññatavimokkhena vimuccati. "}
+{"id": "151-1250-36-57", "content": "Yā ca dubhatovuṭṭhānavivaṭṭane paññā yañca magge ñāṇaṃ , ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā, byañjanameva nānanti? "}
+{"id": "151-1250-58-72", "content": "Yā ca dubhatovuṭṭhānavivaṭṭane paññā yañca magge ñāṇaṃ, ime dhammā ekatthā, byañjanameva nānaṃ. "}
+{"id": "151-1251-2-20", "content": "228. Katihākārehi tayo vimokkhā nānākkhaṇe[ nānākhaṇe( syā. ka.)] honti? "}
+{"id": "151-1251-21-26", "content": "Katihākārehi tayo vimokkhā ekakkhaṇe honti? "}
+{"id": "151-1251-27-32", "content": "Catūhākārehi tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1251-33-38", "content": "Sattahākārehi tayo vimokkhā ekakkhaṇe honti. "}
+{"id": "151-1252-2-8", "content": "Katamehi catūhākārehi tayo vimokkhā nānākkhaṇe honti? "}
+{"id": "151-1252-9-16", "content": "Ādhipateyyaṭṭhena, adhiṭṭhānaṭṭhena, abhinīhāraṭṭhena, niyyānaṭṭhena. "}
+{"id": "151-1252-17-23", "content": "Kathaṃ ādhipateyyaṭṭhena tayo vimokkhā nānākkhaṇe honti? "}
+{"id": "151-1252-24-44", "content": "Aniccato manasikaroto animitto vimokkho ādhipateyyo hoti, dukkhato manasikaroto appaṇihito vimokkho ādhipateyyo hoti, anattato manasikaroto suññato vimokkho ādhipateyyo hoti. "}
+{"id": "151-1252-45-52", "content": "Evaṃ ādhipateyyaṭṭhena tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1253-2-8", "content": "Kathaṃ adhiṭṭhānaṭṭhena tayo vimokkhā nānākkhaṇe honti? "}
+{"id": "151-1253-9-30", "content": "Aniccato manasikaronto animittavimokkhassa vasena cittaṃ adhiṭṭhāti, dukkhato manasikaronto appaṇihitavimokkhassa vasena cittaṃ adhiṭṭhāti, anattato manasikaronto suññatavimokkhassa vasena cittaṃ adhiṭṭhāti. "}
+{"id": "151-1253-31-37", "content": "Evaṃ adhiṭṭhānaṭṭhena tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1254-2-9", "content": "Kathaṃ abhinīhāraṭṭhena tayo vimokkhā nānākkhaṇe honti? "}
+{"id": "151-1254-10-30", "content": "Aniccato manasikaronto animittavimokkhassa vasena cittaṃ abhinīharati, dukkhato manasikaronto appaṇihitavimokkhassa vasena cittaṃ abhinīharati, anattato manasikaronto suññatavimokkhassa vasena cittaṃ abhinīharati. "}
+{"id": "151-1254-31-37", "content": "Evaṃ abhinīhāraṭṭhena tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1255-2-8", "content": "Kathaṃ niyyānaṭṭhena tayo vimokkhā nānākkhaṇe honti? "}
+{"id": "151-1255-9-33", "content": "Aniccato manasikaronto animittavimokkhassa vasena nirodhaṃ nibbānaṃ niyyāti, dukkhato manasikaronto appaṇihitavimokkhassa vasena nirodhaṃ nibbānaṃ niyyāti, anattato manasikaronto suññatavimokkhassa vasena nirodhaṃ nibbānaṃ niyyāti. "}
+{"id": "151-1255-34-40", "content": "Evaṃ niyyānaṭṭhena tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1255-41-47", "content": "Imehi catūhākārehi tayo vimokkhā nānākkhaṇe honti. "}
+{"id": "151-1256-2-9", "content": "Katamehi sattahākārehi tayo vimokkhā ekakkhaṇe honti ? "}
+{"id": "151-1256-10-22", "content": "Samodhānaṭṭhena, adhigamanaṭṭhena, paṭilābhaṭṭhena paṭivedhaṭṭhena, sacchikiriyaṭṭhena, phassanaṭṭhena, abhisamayaṭṭhena. "}
+{"id": "151-1256-23-35", "content": "Kathaṃ samodhānaṭṭhena adhigamanaṭṭhena paṭilābhaṭṭhena paṭivedhaṭṭhena sacchikiriyaṭṭhena phassanaṭṭhena abhisamayaṭṭhena tayo vimokkhā ekakkhaṇe honti? "}
+{"id": "151-1256-36-43", "content": "Aniccato manasikaronto nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1256-44-53", "content": "Yato muccati, tattha na paṇidahatīti– appaṇihito vimokkho. "}
+{"id": "151-1256-54-63", "content": "Yattha na paṇidahati, tena suññoti– suññato vimokkho. "}
+{"id": "151-1256-64-73", "content": "Yena suñño, tena nimittena animittoti– animitto vimokkho. "}
+{"id": "151-1256-74-86", "content": "Evaṃ samodhānaṭṭhena adhigamanaṭṭhena paṭilābhaṭṭhena paṭivedhaṭṭhena sacchikiriyaṭṭhena phassanaṭṭhena abhisamayaṭṭhena tayo vimokkhā ekakkhaṇe honti. "}
+{"id": "151-1257-2-9", "content": "Dukkhato manasikaronto paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1257-10-19", "content": "Yattha na paṇidahati, tena suññoti– suññato vimokkho. "}
+{"id": "151-1257-20-29", "content": "Yena suñño, tena nimittena animittoti– animitto vimokkho. "}
+{"id": "151-1257-30-40", "content": "Yena nimittena animitto, tattha na paṇidahatīti– appaṇihito vimokkho. "}
+{"id": "151-1257-41-53", "content": "Evaṃ samodhānaṭṭhena adhigamanaṭṭhena paṭilābhaṭṭhena paṭivedhaṭṭhena sacchikiriyaṭṭhena phassanaṭṭhena abhisamayaṭṭhena tayo vimokkhā ekakkhaṇe honti. "}
+{"id": "151-1258-2-12", "content": "Anattato manasikaronto abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1258-13-22", "content": "Yena suñño, tena nimittena animittoti– animitto vimokkho. "}
+{"id": "151-1258-23-33", "content": "Yena nimittena animitto, tattha na paṇidahatīti– appaṇihito vimokkho. "}
+{"id": "151-1258-34-43", "content": "Yattha na paṇidahati, tena suññoti– suññato vimokkho. "}
+{"id": "151-1258-44-57", "content": "Evaṃ samodhānaṭṭhena adhigamanaṭṭhena paṭilābhaṭṭhena paṭivedhaṭṭhena sacchikiriyaṭṭhena phassanaṭṭhena abhisamayaṭṭhena tayo vimokkhā ekakkhaṇe honti. "}
+{"id": "151-1258-58-64", "content": "Imehi sattahākārehi tayo vimokkhā ekakkhaṇe honti. "}
+{"id": "151-1259-2-29", "content": "229. Atthi vimokkho, atthi mukhaṃ, atthi vimokkhamukhaṃ, atthi vimokkhapaccanīkaṃ, atthi vimokkhānulomaṃ, atthi vimokkhavivaṭṭo, atthi vimokkhabhāvanā, atthi vimokkhappaṭippassaddhi. "}
+{"id": "151-1260-2-4", "content": "Katamo vimokkho? "}
+{"id": "151-1260-5-13", "content": "Suññato vimokkho, animitto vimokkho, appaṇihito vimokkho. "}
+{"id": "151-1260-14-17", "content": "Katamo suññato vimokkho? "}
+{"id": "151-1260-18-25", "content": "Aniccānupassanāñāṇaṃ niccato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-26-33", "content": "Dukkhānupassanāñāṇaṃ sukhato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-34-41", "content": "Anattānupassanāñāṇaṃ attato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-42-49", "content": "Nibbidānupassanāñāṇaṃ nandiyā abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-50-57", "content": "Virāgānupassanāñāṇaṃ rāgato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-58-65", "content": "Nirodhānupassanāñāṇaṃ samudayato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-66-73", "content": "Paṭinissaggānupassanāñāṇaṃ ādānato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-74-81", "content": "Animittānupassanāñāṇaṃ nimittato abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-82-89", "content": "Appaṇihitānupassanāñāṇaṃ paṇidhiyā abhinivesā muccatīti– suññato vimokkho. "}
+{"id": "151-1260-90-96", "content": "Suññatānupassanāñāṇaṃ sabbābhinivesehi muccatīti– suññato vimokkho. "}
+{"id": "151-1261-2-21", "content": "Rūpe aniccānupassanāñāṇaṃ niccato abhinivesā muccatīti– suññato vimokkho… pe… rūpe suññatānupassanāñāṇaṃ sabbābhinivesehi muccatīti– suññato vimokkho. "}
+{"id": "151-1261-22-55", "content": "Vedanāya… pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanāñāṇaṃ niccato abhinivesā muccatīti– suññato vimokkho… pe… jarāmaraṇe suññatānupassanāñāṇaṃ sabbābhinivesehi muccatīti– suññato vimokkho. "}
+{"id": "151-1261-56-60", "content": "Ayaṃ suññato vimokkho. "}
+{"id": "151-1262-2-5", "content": "Katamo animitto vimokkho? "}
+{"id": "151-1262-6-14", "content": "Aniccānupassanāñāṇaṃ niccato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-15-22", "content": "Dukkhānupassanāñāṇaṃ sukhato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-23-30", "content": "Anattānupassanāñāṇaṃ attato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-31-38", "content": "Nibbidānupassanāñāṇaṃ nandiyā nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-39-46", "content": "Virāgānupassanāñāṇaṃ rāgato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-47-54", "content": "Nirodhānupassanāñāṇaṃ samudayato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-55-62", "content": "Paṭinissaggānupassanāñāṇaṃ ādānato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-63-69", "content": "Animittānupassanāñāṇaṃ sabbanimittehi muccatīti– animitto vimokkho. "}
+{"id": "151-1262-70-77", "content": "Appaṇihitānupassanāñāṇaṃ paṇidhiyā nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1262-78-85", "content": "Suññatānupassanāñāṇaṃ abhinivesato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1263-2-21", "content": "Rūpe aniccānupassanāñāṇaṃ niccato nimittā muccatīti– animitto vimokkho … pe… rūpe animittānupassanāñāṇaṃ sabbanimittehi muccatīti– animitto vimokkho. "}
+{"id": "151-1263-22-30", "content": "Rūpe appaṇihitānupassanāñāṇaṃ paṇidhiyā nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1263-31-39", "content": "Rūpe suññatānupassanāñāṇaṃ abhinivesato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1263-40-72", "content": "Vedanāya… pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanāñāṇaṃ niccato nimittā muccatīti– animitto vimokkho… pe… jarāmaraṇe aniccānupassanāñāṇaṃ sabbanimittehi muccatīti– animitto vimokkho. "}
+{"id": "151-1263-73-81", "content": "Jarāmaraṇe appaṇihitānupassanāñāṇaṃ paṇidhiyā nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1263-82-90", "content": "Jarāmaraṇe suññatānupassanāñāṇaṃ abhinivesato nimittā muccatīti– animitto vimokkho. "}
+{"id": "151-1263-91-94", "content": "Ayaṃ animitto vimokkho. "}
+{"id": "151-1264-2-5", "content": "Katamo appaṇihito vimokkho? "}
+{"id": "151-1264-6-13", "content": "Aniccānupassanāñāṇaṃ niccato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-14-21", "content": "Dukkhānupassanāñāṇaṃ sukhato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-22-29", "content": "Anattānupassanāñāṇaṃ attato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-30-38", "content": "Nibbidānupassanāñāṇaṃ nandiyā paṇidhiyā muccatīti – appaṇihito vimokkho. "}
+{"id": "151-1264-39-47", "content": "Virāgānupassanāñāṇaṃ rāgato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-48-55", "content": "Nirodhānupassanāñāṇaṃ samudayato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-56-63", "content": "Paṭinissaggānupassanāñāṇaṃ ādānato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-64-72", "content": "Animittānupassanāñāṇaṃ nimittato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-73-80", "content": "Appaṇihitānupassanāñāṇaṃ sabbapaṇidhīhi muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1264-81-88", "content": "Suññatānupassanāñāṇaṃ abhinivesato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1265-2-20", "content": "Rūpe aniccānupassanāñāṇaṃ niccato paṇidhiyā muccatīti– appaṇihito vimokkho… pe… rūpe appaṇihitānupassanāñāṇaṃ sabbapaṇidhīhi muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1265-21-29", "content": "Rūpe suññatānupassanāñāṇaṃ abhinivesato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1265-30-62", "content": "Vedanāya… pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanāñāṇaṃ niccato paṇidhiyā muccatīti– appaṇihito vimokkho… pe… jarāmaraṇe appaṇihitānupassanāñāṇaṃ sabbapaṇidhīhi muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1265-63-71", "content": "Jarāmaraṇe suññatānupassanāñāṇaṃ abhinivesato paṇidhiyā muccatīti– appaṇihito vimokkho. "}
+{"id": "151-1265-72-75", "content": "Ayaṃ appaṇihito vimokkho. "}
+{"id": "151-1265-76-78", "content": "Ayaṃ vimokkho. "}
+{"id": "151-1266-2-8", "content": "230. Katamaṃ mukhaṃ? "}
+{"id": "151-1266-9-18", "content": "Ye tattha jātā anavajjā kusalā bodhipakkhiyādhammā, idaṃ mukhaṃ. "}
+{"id": "151-1267-2-4", "content": "Katamaṃ vimokkhamukhaṃ? "}
+{"id": "151-1267-5-14", "content": "Yaṃ tesaṃ dhammānaṃ ārammaṇaṃ nirodho nibbānaṃ, idaṃ vimokkhamukhaṃ. "}
+{"id": "151-1267-15-21", "content": "Vimokkhañca mukhañca vimokkhamukhaṃ, idaṃ vimokkhamukhaṃ. "}
+{"id": "151-1268-2-5", "content": "Katamaṃ vimokkhapaccanīkaṃ? "}
+{"id": "151-1268-6-21", "content": "Tīṇi akusalamūlāni vimokkhapaccanīkāni, tīṇi duccaritāni vimokkhapaccanīkāni, sabbepi akusalā dhammā vimokkhapaccanīkā, idaṃ vimokkhapaccanīkaṃ. "}
+{"id": "151-1269-2-5", "content": "Katamaṃ vimokkhānulomaṃ? "}
+{"id": "151-1269-6-21", "content": "Tīṇi kusalamūlāni vimokkhānulomāni, tīṇi sucaritāni vimokkhānulomāni, sabbepi kusalā dhammā vimokkhānulomā, idaṃ vimokkhānulomaṃ. "}
+{"id": "151-1270-2-5", "content": "Katamo vimokkhavivaṭṭo? "}
+{"id": "151-1270-6-17", "content": "Saññāvivaṭṭo, cetovivaṭṭo, cittavivaṭṭo, ñāṇavivaṭṭo, vimokkhavivaṭṭo, saccavivaṭṭo. "}
+{"id": "151-1270-18-22", "content": "Sañjānanto vivaṭṭatīti– saññāvivaṭṭo. "}
+{"id": "151-1270-23-27", "content": "Cetayanto vivaṭṭatīti– cetovivaṭṭo. "}
+{"id": "151-1270-28-32", "content": "Vijānanto vivaṭṭatīti– cittavivaṭṭo. "}
+{"id": "151-1270-33-38", "content": "Ñāṇaṃ karonto vivaṭṭatīti– ñāṇavivaṭṭo. "}
+{"id": "151-1270-39-43", "content": "Vosajjanto vivaṭṭatīti– vimokkhavivaṭṭo. "}
+{"id": "151-1270-44-48", "content": "Tathaṭṭhena vivaṭṭatīti– saccavivaṭṭo. "}
+{"id": "151-1271-2-24", "content": "Yattha saññāvivaṭṭo tattha cetovivaṭṭo, yattha cetovivaṭṭo tattha saññāvivaṭṭo, yattha saññāvivaṭṭo cetovivaṭṭo tattha cittavivaṭṭo, yattha cittavivaṭṭo tattha saññāvivaṭṭo cetovivaṭṭo. "}
+{"id": "151-1271-25-38", "content": "Yattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo tattha ñāṇavivaṭṭo, yattha ñāṇavivaṭṭo tattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo. "}
+{"id": "151-1271-39-54", "content": "Yattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo ñāṇavivaṭṭo tattha vimokkhavivaṭṭo, yattha vimokkhavivaṭṭo tattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo ñāṇavivaṭṭo. "}
+{"id": "151-1271-55-72", "content": "Yattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo ñāṇavivaṭṭo vimokkhavivaṭṭo tattha saccavivaṭṭo, yattha saccavivaṭṭo tattha saññāvivaṭṭo cetovivaṭṭo cittavivaṭṭo ñāṇavivaṭṭo vimokkhavivaṭṭo. "}
+{"id": "151-1271-73-75", "content": "Ayaṃ vimokkhavivaṭṭo. "}
+{"id": "151-1272-2-5", "content": "Katamā vimokkhabhāvanā? "}
+{"id": "151-1272-6-69", "content": "Paṭhamassa jhānassa āsevanā bhāvanā bahulīkammaṃ, dutiyassa jhānassa āsevanā bhāvanā bahulīkammaṃ, tatiyassa jhānassa āsevanā bhāvanā bahulīkammaṃ, catutthassa jhānassa āsevanā bhāvanā bahulīkammaṃ, ākāsānañcāyatanasamāpattiyā āsevanā bhāvanā bahulīkammaṃ, viññāṇañcāyatanasamāpattiyā… pe… ākiñcaññāyatanasamāpattiyā… nevasaññānāsaññāyatanasamāpattiyā āsevanā bhāvanā bahulīkammaṃ, sotāpattimaggassa āsevanā bhāvanā bahulīkammaṃ, sakadāgāmimaggassa āsevanā bhāvanā bahulīkammaṃ, anāgāmimaggassa āsevanā bhāvanā bahulīkammaṃ, arahattamaggassa āsevanā bhāvanā bahulīkammaṃ, ayaṃ vimokkhabhāvanā. "}
+{"id": "151-1273-2-4", "content": "Katamā vimokkhappaṭippassaddhi? "}
+{"id": "151-1273-5-54", "content": "Paṭhamassa jhānassa paṭilābho vā vipāko vā, dutiyassa jhānassa paṭilābho vā vipāko vā, tatiyassa jhānassa… pe… catutthassa jhānassa… ākāsānañcāyatanasamāpattiyā… viññāṇañcāyatanasamāpattiyā… ākiñcaññāyatanasamāpattiyā… nevasaññānāsaññāyatanasamāpattiyā paṭilābho vā vipāko vā, sotāpattimaggassa sotāpattiphalaṃ, sakadāgāmimaggassa sakadāgāmiphalaṃ, anāgāmimaggassa anāgāmiphalaṃ, arahattamaggassa arahattaphalaṃ, ayaṃ vimokkhappaṭippassaddhīti. "}
+{"id": "151-1274-2-3", "content": "Tatiyabhāṇavāro . "}
+{"id": "151-1275-2-4", "content": "Vimokkhakathā niṭṭhitā."}

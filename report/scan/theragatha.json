@@ -1,0 +1,2397 @@
+[
+ {
+  "page": "1.html",
+  "han": 824,
+  "zh_lines": 68,
+  "pa_lines": 68,
+  "pa_latin": 2255,
+  "head": [
+   "對那位世尊、阿羅漢、遍正覺者禮敬",
+   "小部",
+   "長老偈經典",
+   "因由偈"
+  ],
+  "br": 68,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 22,
+  "pa_nums": 22,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "2.html",
+  "han": 566,
+  "zh_lines": 59,
+  "pa_lines": 59,
+  "pa_latin": 1584,
+  "head": [
+   "2.第二品",
+   "1.小婆蹉長老偈",
+   "11.",
+   "「多欣悅的比丘：在佛陀宣說的法上，"
+  ],
+  "br": 59,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "3.html",
+  "han": 495,
+  "zh_lines": 57,
+  "pa_lines": 57,
+  "pa_latin": 1443,
+  "head": [
+   "3.第三品",
+   "1.尼拘律長老偈",
+   "21.",
+   "「我對害怕的不害怕，我們的大師是不死的熟知者，"
+  ],
+  "br": 57,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 3,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 2}",
+    "「對得玻(草?)、吉祥草、迫得居勒(葦?)，須芒草、文邪草、燈心草，"
+   ]
+  }
+ },
+ {
+  "page": "4.html",
+  "han": 581,
+  "zh_lines": 58,
+  "pa_lines": 58,
+  "pa_latin": 1532,
+  "head": [
+   "4.第四品",
+   "1.額哇樂低哩亞長老偈",
+   "31.",
+   "「被諸虻、諸蚊接觸：在林野、大林中，"
+  ],
+  "br": 58,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "5.html",
+  "han": 578,
+  "zh_lines": 59,
+  "pa_lines": 59,
+  "pa_latin": 1531,
+  "head": [
+   "5.第五品",
+   "1.西哩哇達長老偈",
+   "41.",
+   "「諸閃電降落裂縫：衛玻拉山的與玻大哇山的[↝MN.116]，"
+  ],
+  "br": 59,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "6.html",
+  "han": 573,
+  "zh_lines": 56,
+  "pa_lines": 56,
+  "pa_latin": 1406,
+  "head": [
+   "6.第六品",
+   "1.瞿低迦[↝SN.4.23]長老偈",
+   "51.",
+   "「天神如極合韻律地下雨，我有茅草覆蓋的、安樂的、無風的小屋，"
+  ],
+  "br": 56,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "7.html",
+  "han": 559,
+  "zh_lines": 57,
+  "pa_lines": 57,
+  "pa_latin": 1419,
+  "head": [
+   "7.第七品",
+   "1.哇玻長老偈",
+   "61.",
+   "「看見者看見看見的，與看見看不見的，"
+  ],
+  "br": 57,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "8.html",
+  "han": 533,
+  "zh_lines": 56,
+  "pa_lines": 56,
+  "pa_latin": 1438,
+  "head": [
+   "8.第八品",
+   "1.婆蹉播勒長老偈",
+   "71.",
+   "「以極精細、微妙義理看見的，以思量熟練的、以有無風生活的，"
+  ],
+  "br": 56,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "9.html",
+  "han": 494,
+  "zh_lines": 55,
+  "pa_lines": 56,
+  "pa_latin": 1290,
+  "head": [
+   "9.第九品",
+   "1.色咪低固得長老偈",
+   "81.",
+   "「凡惡的被我執行：在以前其他諸生中，"
+  ],
+  "br": 55,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "10.html",
+  "han": 533,
+  "zh_lines": 60,
+  "pa_lines": 60,
+  "pa_latin": 1504,
+  "head": [
+   "10.第十品",
+   "1.帕哩富樓那葛長老偈",
+   "91.",
+   "「百味甘露食不像這樣：凡今日不死被我受用，"
+  ],
+  "br": 60,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "11.html",
+  "han": 544,
+  "zh_lines": 56,
+  "pa_lines": 56,
+  "pa_latin": 1440,
+  "head": [
+   "11.第十一品",
+   "1.貝勒得尼葛長老偈",
+   "101.",
+   "「捨棄家的狀態-自己未完成者，口有犁者、貪食者、懈怠者，"
+  ],
+  "br": 56,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "12.html",
+  "han": 546,
+  "zh_lines": 59,
+  "pa_lines": 60,
+  "pa_latin": 1515,
+  "head": [
+   "12.第十二品",
+   "1.勝者長老偈",
+   "111.*",
+   "「確實難出家的、在家是難忍耐的，法是深的、諸財物是難到達的，"
+  ],
+  "br": 59,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 20,
+  "pa_nums": 21,
+  "paren_lines": 7,
+  "issues": {
+   "number": [
+    "只在汉文 []",
+    "只在巴利 [120]"
+   ]
+  }
+ },
+ {
+  "page": "13.html",
+  "han": 843,
+  "zh_lines": 87,
+  "pa_lines": 87,
+  "pa_latin": 2145,
+  "head": [
+   "2.二集篇",
+   "1.第一品",
+   "1.鬱多羅[↝AN.8.8]長老偈(1/2)",
+   "121."
+  ],
+  "br": 87,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 32,
+  "pa_nums": 32,
+  "paren_lines": 8,
+  "issues": {}
+ },
+ {
+  "page": "14.html",
+  "han": 844,
+  "zh_lines": 89,
+  "pa_lines": 89,
+  "pa_latin": 2311,
+  "head": [
+   "2.第二品",
+   "1.大純陀[↝AN.6.46]長老偈",
+   "141.",
+   "「欲聽聞有所聽的增大，所聞有慧的增大，"
+  ],
+  "br": 89,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 31,
+  "pa_nums": 31,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "15.html",
+  "han": 752,
+  "zh_lines": 86,
+  "pa_lines": 86,
+  "pa_latin": 2134,
+  "head": [
+   "3.第三品",
+   "1.鬱多羅[↝AN.8.8]長老偈(2/2)",
+   "161.",
+   "「蘊被我遍知，渴愛被我徹底根除，"
+  ],
+  "br": 86,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 31,
+  "pa_nums": 31,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "16.html",
+  "han": 916,
+  "zh_lines": 89,
+  "pa_lines": 91,
+  "pa_latin": 2556,
+  "head": [
+   "4.第四品",
+   "1.鹿頭長老偈",
+   "181.",
+   "「當我已出家：在遍正覺者教說處，"
+  ],
+  "br": 89,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 31,
+  "pa_nums": 31,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "17.html",
+  "han": 910,
+  "zh_lines": 83,
+  "pa_lines": 83,
+  "pa_latin": 2310,
+  "head": [
+   "5.第五品",
+   "1.鳩摩羅迦葉[↝MN.23, DN.23, AN.1.217]長老偈",
+   "201.",
+   "「啊！佛、啊！法，啊！我們大師的成就，"
+  ],
+  "br": 83,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 28,
+  "pa_nums": 28,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "18.html",
+  "han": 136,
+  "zh_lines": 12,
+  "pa_lines": 12,
+  "pa_latin": 353,
+  "head": [
+   "3.三集篇",
+   "1.安額尼葛婆羅墮若長老偈",
+   "219.",
+   "「不如理純淨之探求的我，在林中侍奉(拜)火，"
+  ],
+  "br": 12,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "19.html",
+  "han": 97,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 258,
+  "head": [
+   "2.帕者亞長老偈",
+   "222.",
+   "「已出家五日，是心意未到達的有學，",
+   "當我進入住處時，心有誓願。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "20.html",
+  "han": 104,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 275,
+  "head": [
+   "3.巴古勒[↝AN.1.226]長老偈[Thag.15]",
+   "225.",
+   "「凡對在以前諸應該被作的，之後他想要做，",
+   "他以樂處陷落，但之後苦惱。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "21.html",
+  "han": 108,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 266,
+  "head": [
+   "4.達尼亞長老偈",
+   "228.",
+   "「如果想要樂活(快樂生活)：在沙門性上有期待者，",
+   "不輕蔑僧團的，衣服、飲食。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "22.html",
+  "han": 104,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 256,
+  "head": [
+   "5.象子長老偈",
+   "231.",
+   "「過冷的、過熱的，過晚的-這是，",
+   "像這樣捨工作(任務)者，青年們流逝時間。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 2,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 2}",
+    "對得玻(草?)、吉祥草、迫得居勒(葦?)，須芒草、文邪草、燈心草，"
+   ]
+  }
+ },
+ {
+  "page": "23.html",
+  "han": 122,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 295,
+  "head": [
+   "6.枯遮受逼得長老偈",
+   "234.",
+   "「凡巧說的、多聞的，住華氏城的沙門們，",
+   "他們中其中這位長壽的，枯遮受逼得站在門處。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "24.html",
+  "han": 96,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 243,
+  "head": [
+   "7.防護長老偈",
+   "237.",
+   "「凡這裡在人間任何人，殺害其他諸生命，",
+   "從這個世間與從另一個，人人從兩者陷落[DN.31]。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "25.html",
+  "han": 123,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 275,
+  "head": [
+   "8.雨者長老偈",
+   "240.",
+   "「即使單獨是有信者、有智慧者：在這裡不信的親族中，",
+   "成為法住立者、戒具足者，是為了親戚的利益。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "26.html",
+  "han": 108,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 252,
+  "head": [
+   "9.亞受遮長老偈",
+   "243.",
+   "「葛勒樹節-肢體的樣子：消瘦的、血管浮現的，",
+   "在食物飲料上知適量的，不卑賤意的人。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "27.html",
+  "han": 114,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 283,
+  "head": [
+   "10.沙低麼低亞長老偈",
+   "246.",
+   "「以前你有信，你的那個今日不被發現，",
+   "凡你的-這就是你的，我沒有惡行。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "28.html",
+  "han": 107,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 262,
+  "head": [
+   "11.優波離[↝AN.1.228]長老偈",
+   "249.",
+   "「以信離家後，成為新出家的新人(新者)，",
+   "應該結交善友們，純淨維生者們、不倦怠者們。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "29.html",
+  "han": 106,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 281,
+  "head": [
+   "12.鬱多羅-守護者長老偈",
+   "252.",
+   "「賢智的、寂靜的我確實是，[自他-㊟]適當利益考察者，",
+   "世間中五種欲諸癡迷，使我跌落。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "30.html",
+  "han": 106,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 315,
+  "head": [
+   "13.征服者長老偈",
+   "255.",
+   "「全部親族！請你們聽：在這裡聚集者們之所及，",
+   "我將為你們教導法，一再出生是苦。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "31.html",
+  "han": 138,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 339,
+  "head": [
+   "14.喬達摩長老偈(2/2)",
+   "258.",
+   "「輪迴的我確實曾走到地獄，一再走到惡鬼世界，",
+   "也存在苦的畜牲界中，確實很多個[許多種類與許多回-㊟]被我久住。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "32.html",
+  "han": 104,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 266,
+  "head": [
+   "15.哈哩得長老偈(2/2)[Thag.20]",
+   "261.",
+   "「凡對在以前諸應該被作的，之後他想要做，",
+   "他以樂處陷落，但之後苦惱。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "33.html",
+  "han": 227,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 534,
+  "head": [
+   "16.離垢者長老偈(2/2)",
+   "264.",
+   "「避開惡朋友們後，應該結交最上的個人[善人、賢智者、善友-㊟]，",
+   "應該在他的教誡上住立：不移動樂的欲求者。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "34.html",
+  "han": 132,
+  "zh_lines": 15,
+  "pa_lines": 15,
+  "pa_latin": 367,
+  "head": [
+   "4.四集篇",
+   "1.那額色嗎勒[↝Ud.77, MN.12]長老偈",
+   "267.",
+   "「裝飾的、善衣著的，有花環的、黃栴檀充滿的，"
+  ],
+  "br": 15,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "35.html",
+  "han": 112,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 330,
+  "head": [
+   "2.玻古[↝MN.68]長老偈",
+   "271.",
+   "「我被睡意影響，從住處走出，",
+   "當登上經行時，就在那裡我跌落地面。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "36.html",
+  "han": 141,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 352,
+  "head": [
+   "3.色逼亞[↝Sn.32]長老偈",
+   "275.",
+   "「但其他人不了知，我們要在這裡抑制，",
+   "而凡在那裡了知，從那裡諸爭執平息。[Dhp.1, 6偈]"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "37.html",
+  "han": 149,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 344,
+  "head": [
+   "4.難達葛[↝AN.9.4]長老偈(2/2)",
+   "279.",
+   "「唉！在充滿惡臭中，在魔黨中、在流漏的中，",
+   "九孔在你的身體上，於一切時流出。[≃Sn.11, 199偈]"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "38.html",
+  "han": 109,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 339,
+  "head": [
+   "5.曾布葛長老偈",
+   "283.",
+   "「五十五年，我穿塵污，",
+   "是一個月一次的吃食物者，我拔除髮鬚。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "39.html",
+  "han": 136,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 375,
+  "head": [
+   "6.謝那葛長老偈",
+   "287.",
+   "「確實是我的善來到：在伽耶處伽耶春[春月慶典-㊟]時，",
+   "凡我看見正覺者：教導最上法者。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "40.html",
+  "han": 137,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 359,
+  "head": [
+   "7.生成者長老偈",
+   "291.",
+   "「凡在徐緩[應該被做的事上]時趕快，但在應該被趕快的上會緩慢(遲鈍)，",
+   "以不如理安排，愚者遭受苦。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "41.html",
+  "han": 155,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 347,
+  "head": [
+   "8.羅侯羅長老偈",
+   "295.",
+   "「就以兩者具足的，他們知道我為『幸福的羅侯羅』，",
+   "凡我是佛陀的兒子，以及凡在諸法上是有眼者。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "42.html",
+  "han": 115,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 338,
+  "head": [
+   "9.檀香長老偈",
+   "299.",
+   "「被金覆蓋，被婢女群置於前面，",
+   "以腰背(取)兒子後，妻子對我到來。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "只在汉文 [270]",
+    "只在巴利 [302]"
+   ]
+  }
+ },
+ {
+  "page": "43.html",
+  "han": 163,
+  "zh_lines": 14,
+  "pa_lines": 15,
+  "pa_latin": 434,
+  "head": [
+   "10.如法長老偈",
+   "303.",
+   "「法確實守護法行者，善實行的法帶來樂，",
+   "在善實行的法上這是效益：法行者不走到惡趣。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "44.html",
+  "han": 164,
+  "zh_lines": 14,
+  "pa_lines": 16,
+  "pa_latin": 442,
+  "head": [
+   "11.色迫葛長老偈",
+   "307.",
+   "「當純白覆蓋[翅膀-㊟]的鶴，被黑雲的恐怖威脅時，",
+   "棲息處尋求者將逃離棲息處，那時阿遮葛樂尼河使我喜樂。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "45.html",
+  "han": 228,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 618,
+  "head": [
+   "12.喜悅者長老偈*",
+   "311.",
+   "「我為了生活出家，得到具足戒後，",
+   "之後我得到信，我堅固活力地努力。"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "46.html",
+  "han": 153,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 449,
+  "head": [
+   "5.五集篇",
+   "1.王授長老偈*",
+   "315.",
+   "「比丘去墓地後，看見被捨棄的女子："
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "47.html",
+  "han": 206,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 549,
+  "head": [
+   "2.善生成者長老偈",
+   "320.",
+   "「在非軛[不應該被上軛、不應該被親近-㊟]處對自己上軛者：想要應該被作的男子，",
+   "實行者如果沒證得(到達)，那是我的不幸標記(特相)。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "只在汉文 [52]",
+    "只在巴利 [324]"
+   ]
+  }
+ },
+ {
+  "page": "48.html",
+  "han": 173,
+  "zh_lines": 14,
+  "pa_lines": 15,
+  "pa_latin": 373,
+  "head": [
+   "3.其哩嗎難陀長老偈",
+   "325.",
+   "「天神如極合韻律地下雨，我有茅草覆蓋的、安樂的、無風的小屋，",
+   "寂止的我住在那個中，天神！那麼如果你想要-請你下雨。[≃Thag.6, 51偈]"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "49.html",
+  "han": 150,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 408,
+  "head": [
+   "4.善意者長老偈(1/2)",
+   "330.",
+   "「凡在諸法上願求者，和尚資助，",
+   "期待不死者，工作被我做。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "50.html",
+  "han": 169,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 432,
+  "head": [
+   "5.增長者長老偈",
+   "335.",
+   "「好！確實母親對我，顯示刺棒，",
+   "我聽聞該者的言語：生母的教誡的後，"
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "51.html",
+  "han": 154,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 475,
+  "head": [
+   "6.那提迦葉長老偈",
+   "340.",
+   "「佛陀確實為了我的利益，走到尼連禪河，",
+   "我聽聞該者的法後，放棄邪見。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "52.html",
+  "han": 167,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 431,
+  "head": [
+   "7.伽耶迦葉長老偈",
+   "345.",
+   "「在清晨、中午、傍晚，我日間三次，",
+   "那個我進入水中：在伽耶處伽耶春[春月慶典-㊟]時。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "53.html",
+  "han": 164,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 459,
+  "head": [
+   "8.跋迦梨長老偈",
+   "350.[世尊走到那理後詢問著：-㊟]",
+   "「風病被帶來：你住在森林中，",
+   "進入粗弊食物處者，比丘！你將如何做？[」]"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "54.html",
+  "han": 184,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 531,
+  "head": [
+   "9.勝鷹者長老偈",
+   "355.",
+   "「心！我將抑制你，如象在有栓楔的門處，",
+   "在惡的上我將不慫恿你：身體生的欲網！"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "55.html",
+  "han": 163,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 457,
+  "head": [
+   "10.名聲授長老偈",
+   "360.",
+   "「挑剔心的劣智慧者，聽聞勝者之教說，",
+   "從正法成為遠離，如地面從天空。"
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "56.html",
+  "han": 162,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 434,
+  "head": [
+   "11.受那勾低耿那[↝AN.1.206]長老偈",
+   "365.",
+   "「具足戒被我得到，以及我成為無漏解脫者，",
+   "那位世尊被我看見，以及在住處上我共住。"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "57.html",
+  "han": 324,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 724,
+  "head": [
+   "12.憍尸迦長老偈",
+   "370.",
+   "「凡確實知老師的言語者、堅固者，應該住在那裡以及應該產生情愛，",
+   "那位是名為有信仰的賢智者，以及知道諸法後會成為殊勝者。"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "58.html",
+  "han": 197,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 519,
+  "head": [
+   "6.六集篇",
+   "1.優樓頻羅迦葉長老偈",
+   "375.",
+   "「看見諸神變後：有名聲喬達摩的，"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "59.html",
+  "han": 208,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 502,
+  "head": [
+   "2.作醫治者長老偈",
+   "381.[魔波旬：-㊟]",
+   "「米已帶來，來到去穀的米，",
+   "但不會得到施食(團食)，我將如何做？[」]"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "60.html",
+  "han": 194,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 524,
+  "head": [
+   "3.大龍長老偈",
+   "387.",
+   "「在該者的同梵行者們上，尊重不被發現(被得到)，",
+   "他從正法退失，如魚在少水處。[≃Thag.55, 362-363偈]"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "61.html",
+  "han": 205,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 502,
+  "head": [
+   "4.筏長老偈",
+   "393.",
+   "「筏去墓地後，看見被捨棄的女子：",
+   "在墓地被丟棄的，被諸蛆蟲吃佈滿的。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "62.html",
+  "han": 235,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 699,
+  "head": [
+   "5.瑪魯迦之子[↝SN.35.95]長老偈(1/2)",
+   "399.",
+   "「人有放逸行，渴愛增長如葛蔓，",
+   "他漂流在此世他世，如在林中想要果實的猴子。[Dhp.24, 334-337偈]"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "63.html",
+  "han": 174,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 550,
+  "head": [
+   "6.色帕達色長老偈*",
+   "405.",
+   "「二十五年：自從我出家以來，",
+   "即使僅彈指頃，我也未到達心寂靜。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "64.html",
+  "han": 291,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 677,
+  "head": [
+   "7.葛低亞那長老偈",
+   "411.[大師教導著法：-㊟]",
+   "「葛低亞那！請你起來、請你坐著，你不要成為多睡者-請你清醒，",
+   "不要成為放逸者的親族：死王就以欺瞞征服懶惰的你。"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "65.html",
+  "han": 189,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 525,
+  "head": [
+   "8.鹿網長老偈",
+   "417.",
+   "「被有眼者善教導：被佛陀-太陽族人，",
+   "一切結超越者，一切輪轉的消失[引導者-㊟]。"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "66.html",
+  "han": 210,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 495,
+  "head": [
+   "9.輔相子戰勝者長老偈",
+   "423.",
+   "「我以生的驕慢成為沈醉者，以及以財富權力，",
+   "我以形態容色形色，憍醉地過生活(行)。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "67.html",
+  "han": 177,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 464,
+  "head": [
+   "10.善意者長老偈(2/2)",
+   "429.",
+   "「當新出家時，從出生七年，",
+   "以神通征服，神通的蛇王後。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "68.html",
+  "han": 181,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 532,
+  "head": [
+   "11.已沐浴牟尼長老偈",
+   "435.[世尊走到那理後詢問著：-㊟]",
+   "「風病被帶來：你住在森林中，",
+   "進入粗弊食物處者，比丘！你將如何做？[」]"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "69.html",
+  "han": 208,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 503,
+  "head": [
+   "12.梵授長老偈*",
+   "441.",
+   "「從哪裡有憤怒：對無憤怒者、已調御者、正確生活者，",
+   "對以完全智解脫者，對像這樣的寂靜者？"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "70.html",
+  "han": 183,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 540,
+  "head": [
+   "13.吉祥醍醐長老偈*",
+   "447.",
+   "「對覆蓋的漏雨，對打開的不漏雨，",
+   "因此請你們打開覆蓋的，這樣對那個不漏雨。[Ud.45]"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "71.html",
+  "han": 275,
+  "zh_lines": 27,
+  "pa_lines": 27,
+  "pa_latin": 728,
+  "head": [
+   "14.一切欲者長老偈",
+   "453.",
+   "「這個二足者是不淨的，惡臭者被照顧：",
+   "種種死屍充滿的，從這裡從那裡流出的。[Sn.11, 207偈]"
+  ],
+  "br": 27,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "72.html",
+  "han": 212,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 572,
+  "head": [
+   "7.七集篇",
+   "1.美妙海長老偈",
+   "459.",
+   "「裝飾的、善衣著的，有花環的、美化的，"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "73.html",
+  "han": 230,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 651,
+  "head": [
+   "2.侏儒拔提亞[↝SN.21.6, AN.1.194]長老偈",
+   "466.",
+   "「在芒果林另一邊，在叢林中-拔提亞，",
+   "連根拔出渴愛後，就在那裡賢駿者修禪。"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "74.html",
+  "han": 217,
+  "zh_lines": 23,
+  "pa_lines": 23,
+  "pa_latin": 541,
+  "head": [
+   "3.吉祥長老偈",
+   "473.",
+   "「我是獨子：母親的所愛者、父親的所愛者，",
+   "以許多禁戒行，以及諸祈願得到的。"
+  ],
+  "br": 23,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "75.html",
+  "han": 221,
+  "zh_lines": 24,
+  "pa_lines": 24,
+  "pa_latin": 617,
+  "head": [
+   "4.屠狗者長老偈(2/2)",
+   "480.",
+   "「在殿堂陰影處看見，經行的最上人後，",
+   "在那裡去見他後，我禮拜最上的男子。"
+  ],
+  "br": 24,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "76.html",
+  "han": 296,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 814,
+  "head": [
+   "5.折斷蘆葦長老偈",
+   "487.",
+   "「我以雙手切斷諸蘆葦後，建(作)小屋後我住留，",
+   "以那個我有，『折斷蘆葦』俗名。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "77.html",
+  "han": 313,
+  "zh_lines": 28,
+  "pa_lines": 28,
+  "pa_latin": 760,
+  "head": [
+   "8.八集篇",
+   "1.大迦旃延長老偈",
+   "494.",
+   "「不應該使之做許多工作，應該避開人、不應該[為了需要物的生起-㊟]努力，"
+  ],
+  "br": 28,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "78.html",
+  "han": 269,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 627,
+  "head": [
+   "2.吉祥友長老偈",
+   "502.",
+   "「無憤怒者、無怨恨者，不偽詐者、捨除離間語者，",
+   "那位確實像那樣的比丘，這樣死後不憂愁。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "79.html",
+  "han": 286,
+  "zh_lines": 30,
+  "pa_lines": 30,
+  "pa_latin": 768,
+  "head": [
+   "3.摩訶槃特[↝AN.1.200]長老偈",
+   "510.",
+   "「當我初次看見，哪裡都不害怕的大師，",
+   "從那裡我有急迫感：看見最上的男子(最上人)後。"
+  ],
+  "br": 30,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "80.html",
+  "han": 427,
+  "zh_lines": 34,
+  "pa_lines": 34,
+  "pa_latin": 1169,
+  "head": [
+   "9.九集篇",
+   "1.生成者長老偈",
+   "518.",
+   "「當賢智者-『老死是苦的』，於該處被無知的凡夫們依止，"
+  ],
+  "br": 34,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "81.html",
+  "han": 427,
+  "zh_lines": 34,
+  "pa_lines": 34,
+  "pa_latin": 1112,
+  "head": [
+   "10.十集篇",
+   "1.黑優陀夷[↝AN.1.225]長老偈",
+   "527.",
+   "「尊師！現在如碳火的樹：尋求花者放捨覆蓋物[枯葉-㊟]後，"
+  ],
+  "br": 34,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "82.html",
+  "han": 312,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 795,
+  "head": [
+   "2.單獨住者長老偈",
+   "537.",
+   "「從前方還有從後方，如果其他人不被發現，",
+   "是極安樂的：在單獨住的林中。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "83.html",
+  "han": 402,
+  "zh_lines": 33,
+  "pa_lines": 33,
+  "pa_latin": 1020,
+  "head": [
+   "3.大劫賓那[↝SN.21.11, SN.56.7, AN.1.231]長老偈",
+   "547.",
+   "「凡預先看見未來的，有益的利益與無利益那二種，",
+   "他的敵人們或尋求有利者們：考察者們不看見缺點。"
+  ],
+  "br": 33,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "84.html",
+  "han": 302,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 857,
+  "head": [
+   "4.朱利槃特[↝AN.1.199]長老偈",
+   "557.",
+   "「我有遲鈍的[智-㊟]去處，以前我被輕蔑，",
+   "那時兄弟遣離我：現在請你去[祖父-㊟]家。[≃Apn.16, 48偈~, AA.20.12]。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "85.html",
+  "han": 282,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 832,
+  "head": [
+   "5.葛波長老偈",
+   "567.",
+   "「種種混亂垢充滿的，大糞便生成的，",
+   "如遍熟的污水坑，大腫瘤、大傷口。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "86.html",
+  "han": 354,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 842,
+  "head": [
+   "6.瓦額達之子優波先那[↝AN.1.213, SN.35.9, Ud.39]長老偈",
+   "577.",
+   "「對遠離的、少聲音的，猛獸經常來往的，",
+   "臥坐處-比丘應該使用(親近)：以獨坐理由。"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "87.html",
+  "han": 407,
+  "zh_lines": 37,
+  "pa_lines": 37,
+  "pa_latin": 1004,
+  "head": [
+   "7.(另位)喬達摩長老偈",
+   "587.[長老對那些(親族)說明這個義理：-㊟]",
+   "「應該了知自己的利益，你們應該注意教語，",
+   "以及在這裡凡會是適當的：對來到沙門身分者。"
+  ],
+  "br": 37,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "88.html",
+  "han": 414,
+  "zh_lines": 40,
+  "pa_lines": 40,
+  "pa_latin": 988,
+  "head": [
+   "11.十一集篇",
+   "1.正義務長老偈",
+   "597.[某位想要侍奉的優婆塞乞求：-㊟]",
+   "「敬愛的！你在林中有什麼利益，如優朱喝那[鳥]在雨季中？"
+  ],
+  "br": 40,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "89.html",
+  "han": 392,
+  "zh_lines": 39,
+  "pa_lines": 39,
+  "pa_latin": 1011,
+  "head": [
+   "12.十二集篇",
+   "1.持戒者長老偈",
+   "608.",
+   "「在這裡就應該學習戒：在這個世間中善學習者，"
+  ],
+  "br": 39,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 14,
+  "pa_nums": 14,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "90.html",
+  "han": 395,
+  "zh_lines": 43,
+  "pa_lines": 43,
+  "pa_latin": 1145,
+  "head": [
+   "2.善引導者長老偈",
+   "620.",
+   "「我是在卑下家出生者：貧窮的、少食物的，",
+   "我的工作是下劣的，我是清理凋謝花者。"
+  ],
+  "br": 43,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "91.html",
+  "han": 500,
+  "zh_lines": 48,
+  "pa_lines": 48,
+  "pa_latin": 1358,
+  "head": [
+   "13.十三集篇",
+   "1.受那勾哩威色[↝AN.1.205]長老偈",
+   "632.",
+   "「凡在王國中被讚揚：鴦伽國王的隨從，"
+  ],
+  "br": 48,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 15,
+  "pa_nums": 15,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "92.html",
+  "han": 427,
+  "zh_lines": 45,
+  "pa_lines": 44,
+  "pa_latin": 1126,
+  "head": [
+   "14.十四集篇",
+   "1.柯第勒瓦尼亞雷瓦達[↝AN.1.203]長老偈",
+   "645.",
+   "「當我從在家，出家成為無家者時，"
+  ],
+  "br": 45,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 16,
+  "pa_nums": 16,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "93.html",
+  "han": 544,
+  "zh_lines": 48,
+  "pa_lines": 48,
+  "pa_latin": 1221,
+  "head": [
+   "2.牛授長老偈",
+   "659.",
+   "「也如出生良好的牛，在負荷物上上軛的、忍受負荷物的，",
+   "被過重的負荷搖晃，不越過軛。"
+  ],
+  "br": 48,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 15,
+  "pa_nums": 15,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "94.html",
+  "han": 491,
+  "zh_lines": 49,
+  "pa_lines": 49,
+  "pa_latin": 1288,
+  "head": [
+   "15.十六集篇",
+   "1.阿若憍陳如[↝AN.1.188, SN.56.11]長老偈",
+   "673.[帝釋：㊟]",
+   "「這個我更加地變得明淨，聽聞大味法後，"
+  ],
+  "br": 49,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 18,
+  "pa_nums": 18,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "95.html",
+  "han": 532,
+  "zh_lines": 54,
+  "pa_lines": 54,
+  "pa_latin": 1344,
+  "head": [
+   "2.優陀夷長老偈[≃AN.6.43]",
+   "689.",
+   "「生為人的正覺者，已自我調御者、得定者，",
+   "在梵天的道路上行動者，在心的寂靜上喜樂者。"
+  ],
+  "br": 54,
+  "unused_defs": 1,
+  "terms": 7,
+  "locals": 0,
+  "zh_nums": 17,
+  "pa_nums": 17,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "96.html",
+  "han": 674,
+  "zh_lines": 66,
+  "pa_lines": 66,
+  "pa_latin": 1761,
+  "head": [
+   "16.二十集篇",
+   "1.勝解者長老偈(2/2)*",
+   "705.[盜賊首領稱讚：-㊟]",
+   "「為了牲祭或為了財物：凡我們以前殺害，"
+  ],
+  "br": 66,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 23,
+  "pa_nums": 23,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "97.html",
+  "han": 687,
+  "zh_lines": 65,
+  "pa_lines": 65,
+  "pa_latin": 1658,
+  "head": [
+   "2.播臘帕哩亞長老偈(2/3)",
+   "726.",
+   "「沙門播臘帕哩亞比丘，有思惟：",
+   "單獨坐者，獨居者、有禪定者。"
+  ],
+  "br": 65,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 22,
+  "pa_nums": 22,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "98.html",
+  "han": 748,
+  "zh_lines": 70,
+  "pa_lines": 68,
+  "pa_latin": 1856,
+  "head": [
+   "3.油商(帖勒葛尼)長老偈",
+   "747.",
+   "「長時間熱心地，審慮法者，",
+   "我沒得到心的寂靜：詢問沙門婆羅門們者。"
+  ],
+  "br": 70,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 23,
+  "pa_nums": 23,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "99.html",
+  "han": 901,
+  "zh_lines": 77,
+  "pa_lines": 77,
+  "pa_latin": 2295,
+  "head": [
+   "4.護國長老偈",
+   "769.",
+   "「請你看被裝飾的形體，合成的瘡身，",
+   "是病苦的、許多意圖的，該者中沒有常恆的之住止。"
+  ],
+  "br": 77,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 26,
+  "pa_nums": 26,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "100.html",
+  "han": 851,
+  "zh_lines": 86,
+  "pa_lines": 86,
+  "pa_latin": 2377,
+  "head": [
+   "5.瑪魯迦之子長老偈(2/2)[SN.35.95]",
+   "794.",
+   "「看見色後念已忘失者，作意可愛相者，",
+   "心被染著地感受，且持續固持它。"
+  ],
+  "br": 86,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "101.html",
+  "han": 799,
+  "zh_lines": 74,
+  "pa_lines": 74,
+  "pa_latin": 2049,
+  "head": [
+   "6.謝勒長老偈",
+   "818.[勒謝勒婆羅門以適合的諸偈頌當面大稱讚世尊：-MN.92]",
+   "「身體完整的、善光輝的，善生的、看起來好看的，",
+   "世尊！你是黃金色的，牙齒是雪白的、有活力的。"
+  ],
+  "br": 74,
+  "unused_defs": 0,
+  "terms": 13,
+  "locals": 1,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "102.html",
+  "han": 426,
+  "zh_lines": 57,
+  "pa_lines": 57,
+  "pa_latin": 939,
+  "head": [
+   "7.葛利鉤達之子拔提亞[↝AN.1.193]長老偈",
+   "842.",
+   "「以象頸被我乘：就穿上諸精細衣服者，",
+   "吃粳米飯，純淨肉撒布者。"
+  ],
+  "br": 57,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "103.html",
+  "han": 930,
+  "zh_lines": 80,
+  "pa_lines": 80,
+  "pa_latin": 2327,
+  "head": [
+   "8.鴦掘摩羅長老偈",
+   "866.[盜賊鴦掘摩羅以偈頌對世尊說：-MN.86]",
+   "「沙門！行走的你說-我已停住，但對停住的我你說未停住，",
+   "沙門！我問你這個道理：為何你已停住、我是未停住者？"
+  ],
+  "br": 80,
+  "unused_defs": 1,
+  "terms": 8,
+  "locals": 0,
+  "zh_nums": 27,
+  "pa_nums": 27,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "104.html",
+  "han": 851,
+  "zh_lines": 85,
+  "pa_lines": 86,
+  "pa_latin": 2206,
+  "head": [
+   "9.阿那律長老偈",
+   "892.",
+   "「捨斷父母，姊妹、親族兄弟們後，",
+   "捨棄五種欲後，阿那律只修禪。"
+  ],
+  "br": 85,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 29,
+  "pa_nums": 29,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "105.html",
+  "han": 1006,
+  "zh_lines": 96,
+  "pa_lines": 95,
+  "pa_latin": 2479,
+  "head": [
+   "10.播臘帕哩亞長老偈(3/3)",
+   "920.",
+   "「沙門有思惟，在開花的大林中：",
+   "一境地坐著的，獨居禪定的。"
+  ],
+  "br": 96,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 30,
+  "pa_nums": 30,
+  "paren_lines": 4,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "即使一匙施食之因，從事諸不困難的{不應該被作的?}。"
+   ]
+  }
+ },
+ {
+  "page": "106.html",
+  "han": 1031,
+  "zh_lines": 99,
+  "pa_lines": 99,
+  "pa_latin": 2547,
+  "head": [
+   "17.三十集篇",
+   "1.鬼宿長老偈",
+   "949.[作結集者：-㊟]",
+   "「看見許多端正者，已自我修習者、善自制者後，"
+  ],
+  "br": 99,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 34,
+  "pa_nums": 34,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "107.html",
+  "han": 1193,
+  "zh_lines": 113,
+  "pa_lines": 113,
+  "pa_latin": 2979,
+  "head": [
+   "2.舍利弗長老偈",
+   "981.",
+   "「如是行者、如是具念[寂靜-㊟]者、有念者，抑制思惟的禪修者、不放逸者，",
+   "自身內喜樂者、自我得定者，單獨者、知足者-他們說他是比丘。"
+  ],
+  "br": 113,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 37,
+  "pa_nums": 37,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "108.html",
+  "han": 1045,
+  "zh_lines": 112,
+  "pa_lines": 112,
+  "pa_latin": 2811,
+  "head": [
+   "3.阿難長老偈",
+   "1017.",
+   "「與離間者以及與易憤怒者，與慳吝者以及與破壞為歡喜者，",
+   "賢智者不會建立(作)友情，與邪惡人交際是惡的。"
+  ],
+  "br": 112,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 38,
+  "pa_nums": 38,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "109.html",
+  "han": 1365,
+  "zh_lines": 130,
+  "pa_lines": 130,
+  "pa_latin": 3406,
+  "head": [
+   "18.四十集篇",
+   "1.大迦葉長老偈",
+   "1054.",
+   "「不應該被群眾置於前面地行，離心者是定(三摩地)難得到者，"
+  ],
+  "br": 130,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 42,
+  "pa_nums": 42,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "110.html",
+  "han": 2612,
+  "zh_lines": 172,
+  "pa_lines": 172,
+  "pa_latin": 6279,
+  "head": [
+   "19.五十集篇",
+   "1.得勒晡得[↝SN.42.2]長老偈",
+   "1094.",
+   "「什麼時候我將在山洞中，單獨無伴侶地住呢？"
+  ],
+  "br": 172,
+  "unused_defs": 1,
+  "terms": 4,
+  "locals": 0,
+  "zh_nums": 57,
+  "pa_nums": 57,
+  "paren_lines": 6,
+  "issues": {
+   "number": [
+    "编号缺点号 1 处：['1139']"
+   ]
+  }
+ },
+ {
+  "page": "111.html",
+  "han": 2189,
+  "zh_lines": 215,
+  "pa_lines": 217,
+  "pa_latin": 5773,
+  "head": [
+   "20.六十集篇",
+   "1.大目揵連長老偈",
+   "1149.",
+   "「住林野者們、常乞食者們，來到殘食鉢喜樂者們，"
+  ],
+  "br": 215,
+  "unused_defs": 1,
+  "terms": 9,
+  "locals": 0,
+  "zh_nums": 71,
+  "pa_nums": 72,
+  "paren_lines": 4,
+  "issues": {
+   "number": [
+    "只在汉文 []",
+    "只在巴利 [1204]"
+   ]
+  }
+ },
+ {
+  "page": "112.html",
+  "han": 2703,
+  "zh_lines": 230,
+  "pa_lines": 230,
+  "pa_latin": 7130,
+  "head": [
+   "21.大集篇",
+   "1.婆耆舍[↝AN.1.212]長老偈",
+   "1218.",
+   "「對確實已出離的我，對從在家成為非家者，"
+  ],
+  "br": 230,
+  "unused_defs": 1,
+  "terms": 30,
+  "locals": 1,
+  "zh_nums": 73,
+  "pa_nums": 73,
+  "paren_lines": 6,
+  "issues": {
+   "note": [
+    "脚注无定义 5"
+   ]
+  }
+ }
+]

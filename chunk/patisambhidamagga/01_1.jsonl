@@ -1,0 +1,670 @@
+{"id": "151-1-1-6", "content": "Namo Namo tassa bhagavato arahato sammāsambuddhassa "}
+{"id": "151-2-2-2", "content": "Khuddakanikāye "}
+{"id": "151-3-1-2", "content": "Paṭisambhidāmaggapāḷi "}
+{"id": "151-4-1-4", "content": "1. Mahāvaggo "}
+{"id": "151-5-2-2", "content": "Mātikā "}
+{"id": "151-6-2-14", "content": "1. Sotāvadhāne paññā sutamaye ñāṇaṃ. "}
+{"id": "151-7-2-11", "content": "2. Sutvāna saṃvare paññā sīlamaye ñāṇaṃ. "}
+{"id": "151-8-2-11", "content": "3. Saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ. "}
+{"id": "151-9-2-9", "content": "4. Paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. "}
+{"id": "151-10-2-13", "content": "5. Atītānāgatapaccuppannānaṃ dhammānaṃ saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ. "}
+{"id": "151-11-2-12", "content": "6. Paccuppannānaṃ dhammānaṃ vipariṇāmānupassane paññā udayabbayānupassane ñāṇaṃ. "}
+{"id": "151-12-2-12", "content": "7. Ārammaṇaṃ paṭisaṅkhā bhaṅgānupassane paññā vipassane ñāṇaṃ. "}
+{"id": "151-13-2-10", "content": "8. Bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ. "}
+{"id": "151-14-2-11", "content": "9. Muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. "}
+{"id": "151-15-2-10", "content": "10. Bahiddhā vuṭṭhānavivaṭṭane paññā gotrabhuñāṇaṃ. "}
+{"id": "151-16-2-11", "content": "11. Dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ. "}
+{"id": "151-17-2-11", "content": "12. Payogappaṭippassaddhi paññā phale ñāṇaṃ . "}
+{"id": "151-18-2-25", "content": "13. Chinnavaṭumānupassane [ chinnamanupassane( syā.), chinnavaṭṭamanupassane( sī. aṭṭha.)] paññā vimuttiñāṇaṃ. "}
+{"id": "151-19-2-20", "content": "14. Tadā samudāgate[ samupāgate( syā.)] dhamme passane paññā paccavekkhaṇe ñāṇaṃ. "}
+{"id": "151-20-2-10", "content": "15. Ajjhattavavatthāne paññā vatthunānatte ñāṇaṃ. "}
+{"id": "151-21-2-10", "content": "16. Bahiddhāvavatthāne paññā gocaranānatte ñāṇaṃ. "}
+{"id": "151-22-2-10", "content": "17. Cariyāvavatthāne paññā cariyānānatte ñāṇaṃ. "}
+{"id": "151-23-2-10", "content": "18. Catudhammavavatthāne paññā bhūminānatte ñāṇaṃ. "}
+{"id": "151-24-2-10", "content": "19. Navadhammavavatthāne paññā dhammanānatte ñāṇaṃ. "}
+{"id": "151-25-2-9", "content": "20. Abhiññāpaññā ñātaṭṭhe ñāṇaṃ. "}
+{"id": "151-26-2-9", "content": "21. Pariññāpaññā tīraṇaṭṭhe ñāṇaṃ. "}
+{"id": "151-27-2-10", "content": "22. Pahāne paññā pariccāgaṭṭhe ñāṇaṃ. "}
+{"id": "151-28-2-9", "content": "23. Bhāvanāpaññā ekarasaṭṭhe ñāṇaṃ. "}
+{"id": "151-29-2-16", "content": "24. Sacchikiriyāpaññā phassanaṭṭhe[ phusanaṭṭhe( ka.)] ñāṇaṃ. "}
+{"id": "151-30-2-11", "content": "25. Atthanānatte paññā atthapaṭisambhide ñāṇaṃ. "}
+{"id": "151-31-2-10", "content": "26. Dhammanānatte paññā dhammapaṭisambhide ñāṇaṃ. "}
+{"id": "151-32-2-10", "content": "27. Niruttinānatte paññā niruttipaṭisambhide ñāṇaṃ. "}
+{"id": "151-33-2-17", "content": "28. Paṭibhānanānatte paññā[ paṭibhāṇanānatte( syā.)] paṭibhānapaṭisambhide ñāṇaṃ. "}
+{"id": "151-34-2-10", "content": "29. Vihāranānatte paññā vihāraṭṭhe ñāṇaṃ. "}
+{"id": "151-35-2-10", "content": "30. Samāpattinānatte paññā samāpattaṭṭhe ñāṇaṃ. "}
+{"id": "151-36-2-10", "content": "31. Vihārasamāpattinānatte paññā vihārasamāpattaṭṭhe ñāṇaṃ. "}
+{"id": "151-37-2-11", "content": "32. Avikkhepaparisuddhattā āsavasamucchede paññā ānantarikasamādhimhi ñāṇaṃ. "}
+{"id": "151-38-2-14", "content": "33. Dassanādhipateyyaṃ santo ca vihārādhigamo paṇītādhimuttatā paññā araṇavihāre ñāṇaṃ. "}
+{"id": "151-39-2-22", "content": "34. Dvīhi balehi samannāgatattā tayo ca saṅkhārānaṃ paṭippassaddhiyā soḷasahi ñāṇacariyāhi navahi samādhicariyāhi vasibhāvatā paññā nirodhasamāpattiyā ñāṇaṃ. "}
+{"id": "151-40-2-12", "content": "35. Sampajānassa pavattapariyādāne paññā parinibbāne ñāṇaṃ. "}
+{"id": "151-41-2-15", "content": "36. Sabbadhammānaṃ sammā samucchede nirodhe ca anupaṭṭhānatā paññā samasīsaṭṭhe ñāṇaṃ. "}
+{"id": "151-42-2-11", "content": "37. Puthunānattatejapariyādāne paññā sallekhaṭṭhe ñāṇaṃ. "}
+{"id": "151-43-2-10", "content": "38. Asallīnattapahitattapaggahaṭṭhe paññā vīriyārambhe ñāṇaṃ. "}
+{"id": "151-44-2-10", "content": "39. Nānādhammappakāsanatā paññā atthasandassane ñāṇaṃ. "}
+{"id": "151-45-2-10", "content": "40. Sabbadhammānaṃ ekasaṅgahatānānattekattapaṭivedhe paññā dassanavisuddhiñāṇaṃ. "}
+{"id": "151-46-2-9", "content": "41. Viditattā paññā khantiñāṇaṃ. "}
+{"id": "151-47-2-17", "content": "42. Phuṭṭhattā paññā pariyogāhaṇe[ pariyogāhane( syā.)] ñāṇaṃ. "}
+{"id": "151-48-2-10", "content": "43. Samodahane paññā padesavihāre ñāṇaṃ. "}
+{"id": "151-49-2-10", "content": "44. Adhipatattā paññā saññāvivaṭṭe ñāṇaṃ. "}
+{"id": "151-50-2-10", "content": "45. Nānatte paññā cetovivaṭṭe ñāṇaṃ. "}
+{"id": "151-51-2-10", "content": "46. Adhiṭṭhāne paññā cittavivaṭṭe ñāṇaṃ. "}
+{"id": "151-52-2-10", "content": "47. Suññate paññā ñāṇavivaṭṭe ñāṇaṃ. "}
+{"id": "151-53-2-16", "content": "48. Vosagge[ vossagge( bahūsu)] paññā vimokkhavivaṭṭe ñāṇaṃ. "}
+{"id": "151-54-2-10", "content": "49. Tathaṭṭhe paññā saccavivaṭṭe ñāṇaṃ. "}
+{"id": "151-55-2-16", "content": "50. Kāyampi cittampi ekavavatthānatā sukhasaññañca lahusaññañca adhiṭṭhānavasena ijjhanaṭṭhe paññā iddhividhe ñāṇaṃ. "}
+{"id": "151-56-2-11", "content": "51. Vitakkavipphāravasena nānattekattasaddanimittānaṃ pariyogāhaṇe paññā sotadhātuvisuddhiñāṇaṃ. "}
+{"id": "151-57-2-16", "content": "52. Tiṇṇannaṃ cittānaṃ vipphārattā indriyānaṃ pasādavasena nānattekattaviññāṇacariyā pariyogāhaṇe paññā cetopariyañāṇaṃ. "}
+{"id": "151-58-2-12", "content": "53. Paccayappavattānaṃ dhammānaṃ nānattekattakammavipphāravasena pariyogāhaṇe paññā pubbenivāsānussatiñāṇaṃ. "}
+{"id": "151-59-2-11", "content": "54. Obhāsavasena nānattekattarūpanimittānaṃ dassanaṭṭhe paññā dibbacakkhuñāṇaṃ. "}
+{"id": "151-60-2-16", "content": "55. Catusaṭṭhiyā ākārehi tiṇṇannaṃ indriyānaṃ vasībhāvatā paññā āsavānaṃ khaye ñāṇaṃ. "}
+{"id": "151-61-2-10", "content": "56. Pariññaṭṭhe paññā dukkhe ñāṇaṃ. "}
+{"id": "151-62-2-11", "content": "57. Pahānaṭṭhe paññā samudaye ñāṇaṃ. "}
+{"id": "151-63-2-10", "content": "58. Sacchikiriyaṭṭhe paññā nirodhe ñāṇaṃ. "}
+{"id": "151-64-2-10", "content": "59. Bhāvanaṭṭhe paññā magge ñāṇaṃ. "}
+{"id": "151-65-2-8", "content": "60. Dukkhe ñāṇaṃ. "}
+{"id": "151-66-2-8", "content": "61. Dukkhasamudaye ñāṇaṃ. "}
+{"id": "151-67-2-9", "content": "62. Dukkhanirodhe ñāṇaṃ. "}
+{"id": "151-68-2-9", "content": "63. Dukkhanirodhagāminiyā paṭipadāya ñāṇaṃ. "}
+{"id": "151-69-2-8", "content": "64. Atthapaṭisambhide ñāṇaṃ. "}
+{"id": "151-70-2-8", "content": "65. Dhammapaṭisambhide ñāṇaṃ. "}
+{"id": "151-71-2-8", "content": "66. Niruttipaṭisambhide ñāṇaṃ. "}
+{"id": "151-72-2-8", "content": "67. Paṭibhānapaṭisambhide ñāṇaṃ. "}
+{"id": "151-73-2-8", "content": "68. Indriyaparopariyatte ñāṇaṃ. "}
+{"id": "151-74-2-9", "content": "69. Sattānaṃ āsayānusaye ñāṇaṃ. "}
+{"id": "151-75-2-8", "content": "70. Yamakapāṭihīre ñāṇaṃ. "}
+{"id": "151-76-2-8", "content": "71. Mahākaruṇāsamāpattiyā ñāṇaṃ. "}
+{"id": "151-77-2-7", "content": "72. Sabbaññutañāṇaṃ. "}
+{"id": "151-78-2-8", "content": "73. Anāvaraṇañāṇaṃ . "}
+{"id": "151-79-2-5", "content": "Imāni tesattati ñāṇāni. "}
+{"id": "151-79-6-12", "content": "Imesaṃ tesattatiyā ñāṇānaṃ sattasaṭṭhi ñāṇāni sāvakasādhāraṇāni; "}
+{"id": "151-79-13-17", "content": "cha ñāṇāni asādhāraṇāni sāvakehi. "}
+{"id": "151-80-2-4", "content": "Mātikā niṭṭhitā."}
+{"id": "151-81-2-4", "content": "1 . Ñāṇakathā"}
+{"id": "151-82-2-4", "content": "1 . Sutamayañāṇaniddeso "}
+{"id": "151-83-2-14", "content": "1. Kathaṃ sotāvadhāne paññā sutamaye ñāṇaṃ?"}
+{"id": "151-84-2-16", "content": "‘ ‘ Ime dhammā abhiññeyyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-85-2-16", "content": "‘ ‘ Ime dhammā pariññeyyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-86-2-16", "content": "‘ ‘ Ime dhammā pahātabbā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-87-2-16", "content": "‘ ‘ Ime dhammā bhāvetabbā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-88-2-16", "content": "‘ ‘ Ime dhammā sacchikātabbā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-89-2-16", "content": "‘ ‘ Ime dhammā hānabhāgiyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-90-2-16", "content": "‘ ‘ Ime dhammā ṭhitibhāgiyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-91-2-16", "content": "‘ ‘ Ime dhammā visesabhāgiyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-92-2-16", "content": "‘ ‘ Ime dhammā nibbedhabhāgiyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-93-2-17", "content": "‘ ‘ Sabbe saṅkhārā aniccā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-94-2-16", "content": "‘ ‘ Sabbe saṅkhārā dukkhā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-95-2-16", "content": "‘ ‘ Sabbe dhammā anattā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-96-2-16", "content": "‘ ‘ Idaṃ dukkhaṃ ariyasaccan’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-97-2-24", "content": "‘ ‘ Idaṃ dukkhasamudayaṃ [ dukkhasamudayo( syā.)] ariyasaccan’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-98-2-25", "content": "‘ ‘ Idaṃ dukkhanirodhaṃ[ dukkhanirodho( syā.) aṭṭhakathā oloketabbā] ariyasaccan’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+{"id": "151-99-2-18", "content": "‘ ‘ Idaṃ dukkhanirodhagāminī paṭipadā ariyasaccan’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ. "}
+{"id": "151-100-2-22", "content": "2. Kathaṃ ‘‘ ime dhammā abhiññeyyā’’ ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ? "}
+{"id": "151-101-2-9", "content": "Eko dhammo abhiññeyyo– sabbe sattā āhāraṭṭhitikā. "}
+{"id": "151-101-10-16", "content": "Dve dhammā abhiññeyyā– dve dhātuyo. "}
+{"id": "151-101-17-23", "content": "Tayo dhammā abhiññeyyā– tisso dhātuyo. "}
+{"id": "151-101-24-30", "content": "Cattāro dhammā abhiññeyyā– cattāri ariyasaccāni. "}
+{"id": "151-101-31-37", "content": "Pañca dhammā abhiññeyyā– pañca vimuttāyatanāni. "}
+{"id": "151-101-38-44", "content": "Cha dhammā abhiññeyyā– cha anuttariyāni. "}
+{"id": "151-101-45-51", "content": "Satta dhammā abhiññeyyā– satta niddasavatthūni. "}
+{"id": "151-101-52-58", "content": "Aṭṭha dhammā abhiññeyyā– aṭṭha abhibhāyatanāni. "}
+{"id": "151-101-59-65", "content": "Nava dhammā abhiññeyyā– nava anupubbavihārā. "}
+{"id": "151-101-66-72", "content": "Dasa dhammā abhiññeyyā– dasa nijjaravatthūni. "}
+{"id": "151-102-2-13", "content": "3.‘‘ Sabbaṃ, bhikkhave, abhiññeyyaṃ. "}
+{"id": "151-102-14-20", "content": "Kiñca, bhikkhave, sabbaṃ abhiññeyyaṃ? "}
+{"id": "151-102-21-35", "content": "Cakkhu[ cakkhuṃ( syā. ka.)], bhikkhave, abhiññeyyaṃ; "}
+{"id": "151-102-36-38", "content": "rūpā abhiññeyyā; "}
+{"id": "151-102-39-41", "content": "cakkhuviññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-102-42-44", "content": "cakkhusamphasso abhiññeyyo; "}
+{"id": "151-102-45-73", "content": "yampidaṃ[ yamidaṃ( ka.) saṃ. ni.4.52 passitabbo] cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi abhiññeyyaṃ. "}
+{"id": "151-102-74-76", "content": "Sotaṃ abhiññeyyaṃ; "}
+{"id": "151-102-77-85", "content": "saddā abhiññeyyā… pe… ghānaṃ abhiññeyyaṃ; "}
+{"id": "151-102-86-91", "content": "gandhā abhiññeyyā… jivhā abhiññeyyā; "}
+{"id": "151-102-92-97", "content": "rasā abhiññeyyā… kāyo abhiññeyyo; "}
+{"id": "151-102-98-104", "content": "phoṭṭhabbā abhiññeyyā… mano abhiññeyyo; "}
+{"id": "151-102-105-107", "content": "dhammā abhiññeyyā; "}
+{"id": "151-102-108-113", "content": "manoviññāṇaṃ abhiññeyyaṃ, manosamphasso abhiññeyyo; "}
+{"id": "151-102-114-127", "content": "yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi abhiññeyyaṃ."}
+{"id": "151-102-128-129", "content": "’’ "}
+{"id": "151-103-2-4", "content": "Rūpaṃ abhiññeyyaṃ; "}
+{"id": "151-103-5-7", "content": "vedanā abhiññeyyā; "}
+{"id": "151-103-8-10", "content": "saññā abhiññeyyā; "}
+{"id": "151-103-11-13", "content": "saṅkhārā abhiññeyyā; "}
+{"id": "151-103-14-16", "content": "viññāṇaṃ abhiññeyyaṃ. "}
+{"id": "151-104-2-4", "content": "Cakkhu abhiññeyyaṃ; "}
+{"id": "151-104-5-7", "content": "sotaṃ abhiññeyyaṃ; "}
+{"id": "151-104-8-10", "content": "ghānaṃ abhiññeyyaṃ; "}
+{"id": "151-104-11-13", "content": "jivhā abhiññeyyā; "}
+{"id": "151-104-14-16", "content": "kāyo abhiññeyyo; "}
+{"id": "151-104-17-19", "content": "mano abhiññeyyo. "}
+{"id": "151-104-20-22", "content": "Rūpā abhiññeyyā; "}
+{"id": "151-104-23-25", "content": "saddā abhiññeyyā; "}
+{"id": "151-104-26-28", "content": "gandhā abhiññeyyā; "}
+{"id": "151-104-29-31", "content": "rasā abhiññeyyā; "}
+{"id": "151-104-32-34", "content": "phoṭṭhabbā abhiññeyyā; "}
+{"id": "151-104-35-37", "content": "dhammā abhiññeyyā. "}
+{"id": "151-104-38-40", "content": "Cakkhuvttññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-104-41-43", "content": "sotaviññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-104-44-46", "content": "ghānaviññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-104-47-49", "content": "jivhāviññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-104-50-52", "content": "kāyaviññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-104-53-55", "content": "manoviññāṇaṃ abhiññeyyaṃ. "}
+{"id": "151-104-56-59", "content": "Cakkhusamphasso abhiññeyyo ; "}
+{"id": "151-104-60-62", "content": "sotasamphasso abhiññeyyo; "}
+{"id": "151-104-63-65", "content": "ghānasamphasso abhiññeyyo; "}
+{"id": "151-104-66-68", "content": "jivhāsamphasso abhiññeyyo; "}
+{"id": "151-104-69-71", "content": "kāyasamphasso abhiññeyyo; "}
+{"id": "151-104-72-74", "content": "manosamphasso abhiññeyyo; "}
+{"id": "151-104-75-78", "content": "cakkhusamphassajā vedanā abhiññeyyā; "}
+{"id": "151-104-79-82", "content": "sotasamphassajā vedanā abhiññeyyā; "}
+{"id": "151-104-83-87", "content": "ghānasamphassajā vedanā abhiññeyyā ; "}
+{"id": "151-104-88-91", "content": "jivhāsamphassajā vedanā abhiññeyyā; "}
+{"id": "151-104-92-95", "content": "kāyasamphassajā vedanā abhiññeyyā; "}
+{"id": "151-104-96-99", "content": "manosamphassajā vedanā abhiññeyyā. "}
+{"id": "151-104-100-102", "content": "Rūpasaññā abhiññeyyā; "}
+{"id": "151-104-103-105", "content": "saddasaññā abhiññeyyā; "}
+{"id": "151-104-106-109", "content": "gandhasaññā abhiññeyyā ; "}
+{"id": "151-104-110-112", "content": "rasasaññā abhiññeyyā; "}
+{"id": "151-104-113-115", "content": "phoṭṭhabbasaññā abhiññeyyā; "}
+{"id": "151-104-116-118", "content": "dhammasaññā abhiññeyyā. "}
+{"id": "151-104-119-121", "content": "Rūpasañcetanā abhiññeyyā; "}
+{"id": "151-104-122-124", "content": "saddasañcetanā abhiññeyyā; "}
+{"id": "151-104-125-127", "content": "gandhasañcetanā abhiññeyyā; "}
+{"id": "151-104-128-130", "content": "rasasañcetanā abhiññeyyā; "}
+{"id": "151-104-131-133", "content": "phoṭṭhabbasañcetanā abhiññeyyā; "}
+{"id": "151-104-134-136", "content": "dhammasañcetanā abhiññeyyā. "}
+{"id": "151-104-137-139", "content": "Rūpataṇhā abhiññeyyā; "}
+{"id": "151-104-140-142", "content": "saddataṇhā abhiññeyyā; "}
+{"id": "151-104-143-145", "content": "gandhataṇhā abhiññeyyā; "}
+{"id": "151-104-146-148", "content": "rasataṇhā abhiññeyyā; "}
+{"id": "151-104-149-151", "content": "phoṭṭhabbataṇhā abhiññeyyā; "}
+{"id": "151-104-152-154", "content": "dhammataṇhā abhiññeyyā. "}
+{"id": "151-104-155-157", "content": "Rūpavitakko abhiññeyyo; "}
+{"id": "151-104-158-160", "content": "saddavitakko abhiññeyyo; "}
+{"id": "151-104-161-163", "content": "gandhavitakko abhiññeyyo; "}
+{"id": "151-104-164-166", "content": "rasavitakko abhiññeyyo; "}
+{"id": "151-104-167-169", "content": "phoṭṭhabbavitakko abhiññeyyo; "}
+{"id": "151-104-170-172", "content": "dhammavitakko abhiññeyyo. "}
+{"id": "151-104-173-175", "content": "Rūpavicāro abhiññeyyo; "}
+{"id": "151-104-176-179", "content": "saddavicāro abhiññeyyo ; "}
+{"id": "151-104-180-182", "content": "gandhavicāro abhiññeyyo; "}
+{"id": "151-104-183-185", "content": "rasavicāro abhiññeyyo; "}
+{"id": "151-104-186-188", "content": "phoṭṭhabbavicāro abhiññeyyo; "}
+{"id": "151-104-189-191", "content": "dhammavicāro abhiññeyyo. "}
+{"id": "151-105-2-8", "content": "4. Pathavīdhātu abhiññeyyā; "}
+{"id": "151-105-9-11", "content": "āpodhātu abhiññeyyā; "}
+{"id": "151-105-12-14", "content": "tejodhātu abhiññeyyā; "}
+{"id": "151-105-15-17", "content": "vāyodhātu abhiññeyyā; "}
+{"id": "151-105-18-20", "content": "ākāsadhātu abhiññeyyā; "}
+{"id": "151-105-21-23", "content": "viññāṇadhātu abhiññeyyā. "}
+{"id": "151-106-2-4", "content": "Pathavīkasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-5-7", "content": "āpokasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-8-10", "content": "tejokasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-11-13", "content": "vāyokasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-14-16", "content": "nīlakasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-17-19", "content": "pītakasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-20-22", "content": "lohitakasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-23-25", "content": "odātakasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-26-28", "content": "ākāsakasiṇaṃ abhiññeyyaṃ; "}
+{"id": "151-106-29-31", "content": "viññāṇakasiṇaṃ abhiññeyyaṃ. "}
+{"id": "151-107-2-5", "content": "Kesā abhiññeyyā; "}
+{"id": "151-107-6-8", "content": "lomā abhiññeyyā; "}
+{"id": "151-107-9-11", "content": "nakhā abhiññeyyā; "}
+{"id": "151-107-12-14", "content": "dantā abhiññeyyā; "}
+{"id": "151-107-15-20", "content": "taco abhiññeyyo, maṃsaṃ abhiññeyyaṃ; "}
+{"id": "151-107-21-30", "content": "nhārū[ nahārū( syā.)] abhiññeyyā; "}
+{"id": "151-107-31-33", "content": "aṭṭhī abhiññeyyā; "}
+{"id": "151-107-34-46", "content": "aṭṭhimiñjā abhiññeyyā[ aṭṭhimañjaṃ abhiññeyyaṃ( syā. ka.)]; "}
+{"id": "151-107-47-49", "content": "vakkaṃ abhiññeyyaṃ; "}
+{"id": "151-107-50-52", "content": "hadayaṃ abhiññeyyaṃ; "}
+{"id": "151-107-53-55", "content": "yakanaṃ abhiññeyyaṃ; "}
+{"id": "151-107-56-58", "content": "kilomakaṃ abhiññeyyaṃ; "}
+{"id": "151-107-59-61", "content": "pihakaṃ abhiññeyyaṃ; "}
+{"id": "151-107-62-64", "content": "papphāsaṃ abhiññeyyaṃ; "}
+{"id": "151-107-65-70", "content": "antaṃ abhiññeyyaṃ antaguṇaṃ abhiññeyyaṃ; "}
+{"id": "151-107-71-73", "content": "udariyaṃ abhiññeyyaṃ; "}
+{"id": "151-107-74-76", "content": "karīsaṃ abhiññeyyaṃ; "}
+{"id": "151-107-77-79", "content": "pittaṃ abhiññeyyaṃ; "}
+{"id": "151-107-80-82", "content": "semhaṃ abhiññeyyaṃ; "}
+{"id": "151-107-83-85", "content": "pubbo abhiññeyyo; "}
+{"id": "151-107-86-88", "content": "lohitaṃ abhiññeyyaṃ; "}
+{"id": "151-107-89-91", "content": "sedo abhiññeyyo; "}
+{"id": "151-107-92-94", "content": "medo abhiññeyyo; "}
+{"id": "151-107-95-97", "content": "assu abhiññeyyaṃ; "}
+{"id": "151-107-98-100", "content": "vasā abhiññeyyā; "}
+{"id": "151-107-101-103", "content": "kheḷo abhiññeyyo; "}
+{"id": "151-107-104-106", "content": "siṅghāṇikā abhiññeyyā; "}
+{"id": "151-107-107-109", "content": "lasikā abhiññeyyā; "}
+{"id": "151-107-110-112", "content": "muttaṃ abhiññeyyaṃ; "}
+{"id": "151-107-113-115", "content": "matthaluṅgaṃ abhiññeyyaṃ. "}
+{"id": "151-108-2-4", "content": "Cakkhāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-5-7", "content": "rūpāyatanaṃ abhiññeyyaṃ. "}
+{"id": "151-108-8-10", "content": "Sotāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-11-14", "content": "saddāyatanaṃ abhiññeyyaṃ . "}
+{"id": "151-108-15-17", "content": "Ghānāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-18-20", "content": "gandhāyatanaṃ abhiññeyyaṃ. "}
+{"id": "151-108-21-23", "content": "Jivhāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-24-26", "content": "rasāyatanaṃ abhiññeyyaṃ. "}
+{"id": "151-108-27-29", "content": "Kāyāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-30-32", "content": "phoṭṭhabbāyatanaṃ abhiññeyyaṃ. "}
+{"id": "151-108-33-35", "content": "Manāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-108-36-38", "content": "dhammāyatanaṃ abhiññeyyaṃ. "}
+{"id": "151-109-2-4", "content": "Cakkhudhātu abhiññeyyā; "}
+{"id": "151-109-5-7", "content": "rūpadhātu abhiññeyyā; "}
+{"id": "151-109-8-10", "content": "cakkhuviññāṇadhātu abhiññeyyā. "}
+{"id": "151-109-11-13", "content": "Sotadhātu abhiññeyyā; "}
+{"id": "151-109-14-16", "content": "saddadhātu abhiññeyyā; "}
+{"id": "151-109-17-19", "content": "sotaviññāṇadhātu abhiññeyyā. "}
+{"id": "151-109-20-22", "content": "Ghānadhātu abhiññeyyā; "}
+{"id": "151-109-23-25", "content": "gandhadhātu abhiññeyyā; "}
+{"id": "151-109-26-28", "content": "ghānaviññāṇadhātu abhiññeyyā. "}
+{"id": "151-109-29-32", "content": "Jivhādhātu abhiññeyyā ; "}
+{"id": "151-109-33-36", "content": "rasadhātu abhiññeyyā; "}
+{"id": "151-109-37-39", "content": "jivhāviññāṇadhātu abhiññeyyā. "}
+{"id": "151-109-40-42", "content": "Kāyadhātu abhiññeyyā; "}
+{"id": "151-109-43-45", "content": "phoṭṭhabbadhātu abhiññeyyā; "}
+{"id": "151-109-46-48", "content": "kāyaviññāṇadhātu abhiññeyyā. "}
+{"id": "151-109-49-51", "content": "Manodhātu abhiññeyyā; "}
+{"id": "151-109-52-54", "content": "dhammadhātu abhiññeyyā; "}
+{"id": "151-109-55-57", "content": "manoviññāṇadhātu abhiññeyyā. "}
+{"id": "151-110-2-4", "content": "Cakkhundriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-5-7", "content": "sotindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-8-10", "content": "ghānindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-11-13", "content": "jivhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-14-16", "content": "kāyindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-17-19", "content": "manindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-20-22", "content": "jīvitindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-23-25", "content": "itthindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-26-28", "content": "purisindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-29-31", "content": "sukhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-32-34", "content": "dukkhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-35-37", "content": "somanassindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-38-40", "content": "domanassindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-41-43", "content": "upekkhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-44-46", "content": "saddhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-47-56", "content": "vīriyindriyaṃ[ viriyindriyaṃ( syā.)] abhiññeyyaṃ; "}
+{"id": "151-110-57-59", "content": "satindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-60-62", "content": "samādhindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-63-65", "content": "paññindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-66-68", "content": "anaññātaññassāmītindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-69-71", "content": "aññindriyaṃ abhiññeyyaṃ; "}
+{"id": "151-110-72-74", "content": "aññātāvindriyaṃ abhiññeyyaṃ. "}
+{"id": "151-111-2-8", "content": "5. Kāmadhātu abhiññeyyā; "}
+{"id": "151-111-9-11", "content": "rūpadhātu abhiññeyyā; "}
+{"id": "151-111-12-14", "content": "arūpadhātu abhiññeyyā. "}
+{"id": "151-111-15-17", "content": "Kāmabhavo abhiññeyyo; "}
+{"id": "151-111-18-21", "content": "rūpabhavo abhiññeyyo ; "}
+{"id": "151-111-22-24", "content": "arūpabhavo abhiññeyyo. "}
+{"id": "151-111-25-27", "content": "Saññābhavo abhiññeyyo; "}
+{"id": "151-111-28-30", "content": "asaññābhavo abhiññeyyo; "}
+{"id": "151-111-31-33", "content": "nevasaññānāsaññābhavo abhiññeyyo. "}
+{"id": "151-111-34-36", "content": "Ekavokārabhavo abhiññeyyo; "}
+{"id": "151-111-37-39", "content": "catuvokārabhavo abhiññeyyo; "}
+{"id": "151-111-40-42", "content": "pañcavokārabhavo abhiññeyyo. "}
+{"id": "151-112-2-18", "content": "6. Paṭhamaṃ jhānaṃ[ paṭhamajjhānaṃ( syā.) evamīdisesu ṭhānesu] abhiññeyyaṃ; "}
+{"id": "151-112-19-22", "content": "dutiyaṃ jhānaṃ abhiññeyyaṃ; "}
+{"id": "151-112-23-27", "content": "tatiyaṃ jhānaṃ abhiññeyyaṃ; "}
+{"id": "151-112-28-31", "content": "catutthaṃ jhānaṃ abhiññeyyaṃ. "}
+{"id": "151-112-32-34", "content": "Mettācetovimutti abhiññeyyā; "}
+{"id": "151-112-35-37", "content": "karuṇācetovimutti abhiññeyyā; "}
+{"id": "151-112-38-40", "content": "muditācetovimutti abhiññeyyā; "}
+{"id": "151-112-41-43", "content": "upekkhācetovimutti abhiññeyyā. "}
+{"id": "151-112-44-46", "content": "Ākāsānañcāyatanasamāpatti abhiññeyyā; "}
+{"id": "151-112-47-49", "content": "viññāṇañcāyatanasamāpatti abhiññeyyā; "}
+{"id": "151-112-50-52", "content": "ākiñcaññāyatanasamāpatti abhiññeyyā; "}
+{"id": "151-112-53-55", "content": "nevasaññānāsaññāyatanasamāpatti abhiññeyyā. "}
+{"id": "151-113-2-5", "content": "Avijjā abhiññeyyā; "}
+{"id": "151-113-6-8", "content": "saṅkhārā abhiññeyyā; "}
+{"id": "151-113-9-11", "content": "viññāṇaṃ abhiññeyyaṃ; "}
+{"id": "151-113-12-14", "content": "nāmarūpaṃ abhiññeyyaṃ; "}
+{"id": "151-113-15-17", "content": "saḷāyatanaṃ abhiññeyyaṃ; "}
+{"id": "151-113-18-20", "content": "phasso abhiññeyyo; "}
+{"id": "151-113-21-23", "content": "vedanā abhiññeyyā; "}
+{"id": "151-113-24-26", "content": "taṇhā abhiññeyyā; "}
+{"id": "151-113-27-29", "content": "upādānaṃ abhiññeyyaṃ; "}
+{"id": "151-113-30-32", "content": "bhavo abhiññeyyo; "}
+{"id": "151-113-33-35", "content": "jāti abhiññeyyā; "}
+{"id": "151-113-36-38", "content": "jarāmaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-114-2-9", "content": "7. Dukkhaṃ abhiññeyyaṃ; "}
+{"id": "151-114-10-12", "content": "dukkhasamudayo abhiññeyyo; "}
+{"id": "151-114-13-15", "content": "dukkhanirodho abhiññeyyo; "}
+{"id": "151-114-16-19", "content": "dukkhanirodhagāminī paṭipadā abhiññeyyā. "}
+{"id": "151-114-20-22", "content": "Rūpaṃ abhiññeyyaṃ; "}
+{"id": "151-114-23-25", "content": "rūpasamudayo abhiññeyyo; "}
+{"id": "151-114-26-28", "content": "rūpanirodho abhiññeyyo; "}
+{"id": "151-114-29-32", "content": "rūpanirodhagāminī paṭipadā abhiññeyyā. "}
+{"id": "151-114-33-50", "content": "Vedanā abhiññeyyā… pe… saññā abhiññeyyā… pe… saṅkhārā abhiññeyyā… pe… viññāṇaṃ abhiññeyyaṃ. "}
+{"id": "151-114-51-58", "content": "Cakkhu abhiññeyyaṃ… pe… jarāmaraṇaṃ abhiññeyyaṃ; "}
+{"id": "151-114-59-61", "content": "jarāmaraṇasamudayo abhiññeyyo; "}
+{"id": "151-114-62-64", "content": "jarāmaraṇanirodho abhiññeyyo; "}
+{"id": "151-114-65-68", "content": "jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā. "}
+{"id": "151-115-2-5", "content": "Dukkhassa pariññaṭṭho abhiññeyyo; "}
+{"id": "151-115-6-10", "content": "dukkhasamudayassa pahānaṭṭho abhiññeyyo; "}
+{"id": "151-115-11-14", "content": "dukkhanirodhassa sacchikiriyaṭṭho abhiññeyyo; "}
+{"id": "151-115-15-19", "content": "dukkhanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo. "}
+{"id": "151-115-20-23", "content": "Rūpassa pariññaṭṭho abhiññeyyo; "}
+{"id": "151-115-24-27", "content": "rūpasamudayassa pahānaṭṭho abhiññeyyo; "}
+{"id": "151-115-28-31", "content": "rūpanirodhassa sacchikiriyaṭṭho abhiññeyyo; "}
+{"id": "151-115-32-36", "content": "rūpanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo. "}
+{"id": "151-115-37-55", "content": "Vedanāya… pe… saññāya… saṅkhārānaṃ… viññāṇassa… cakkhussa… pe… jarāmaraṇassa pariññaṭṭho abhiññeyyo; "}
+{"id": "151-115-56-59", "content": "jarāmaraṇasamudayassa pahānaṭṭho abhiññeyyo; "}
+{"id": "151-115-60-63", "content": "jarāmaraṇanirodhassa sacchikiriyaṭṭho abhiññeyyo; "}
+{"id": "151-115-64-68", "content": "jarāmaraṇanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo. "}
+{"id": "151-116-2-5", "content": "Dukkhassa pariññāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-6-9", "content": "dukkhasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-10-13", "content": "dukkhanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-14-18", "content": "dukkhanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo. "}
+{"id": "151-116-19-22", "content": "Rūpassa pariññāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-23-26", "content": "rūpasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-27-30", "content": "rūpanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-31-35", "content": "rūpanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo. "}
+{"id": "151-116-36-53", "content": "Vedanāya… pe… saññāya… saṅkhārānaṃ… viññāṇassa… cakkhussa… pe… jarāmaraṇassa pariññāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-54-57", "content": "jarāmaraṇasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-58-61", "content": "jarāmaraṇanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo; "}
+{"id": "151-116-62-66", "content": "jarāmaraṇanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo. "}
+{"id": "151-117-2-10", "content": "8. Dukkhaṃ abhiññeyyaṃ; "}
+{"id": "151-117-11-13", "content": "dukkhasamudayo abhiññeyyo; "}
+{"id": "151-117-14-16", "content": "dukkhanirodho abhiññeyyo; "}
+{"id": "151-117-17-20", "content": "dukkhassa samudayanirodho abhiññeyyo; "}
+{"id": "151-117-21-24", "content": "dukkhassa chandarāganirodho abhiññeyyo; "}
+{"id": "151-117-25-28", "content": "dukkhassa assādo abhiññeyyo; "}
+{"id": "151-117-29-33", "content": "dukkhassa ādīnavo abhiññeyyo; "}
+{"id": "151-117-34-37", "content": "dukkhassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-117-38-40", "content": "Rūpaṃ abhiññeyyaṃ; "}
+{"id": "151-117-41-43", "content": "rūpasamudayo abhiññeyyo; "}
+{"id": "151-117-44-46", "content": "rūpanirodho abhiññeyyo; "}
+{"id": "151-117-47-50", "content": "rūpassa samudayanirodho abhiññeyyo; "}
+{"id": "151-117-51-54", "content": "rūpassa chandarāganirodho abhiññeyyo; "}
+{"id": "151-117-55-58", "content": "rūpassa assādo abhiññeyyo; "}
+{"id": "151-117-59-62", "content": "rūpassa ādīnavo abhiññeyyo; "}
+{"id": "151-117-63-66", "content": "rūpassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-117-67-88", "content": "Vedanā abhiññeyyā… pe… saññā abhiññeyyā… saṅkhārā abhiññeyyā… viññāṇaṃ abhiññeyyaṃ… cakkhu abhiññeyyaṃ… pe… jarāmaraṇaṃ abhiññeyyaṃ; "}
+{"id": "151-117-89-91", "content": "jarāmaraṇasamudayo abhiññeyyo; "}
+{"id": "151-117-92-94", "content": "jarāmaraṇanirodho abhiññeyyo; "}
+{"id": "151-117-95-98", "content": "jarāmaraṇassa samudayanirodho abhiññeyyo; "}
+{"id": "151-117-99-102", "content": "jarāmaraṇassa chandarāganirodho abhiññeyyo; "}
+{"id": "151-117-103-106", "content": "jarāmaraṇassa assādo abhiññeyyo; "}
+{"id": "151-117-107-110", "content": "jarāmaraṇassa ādīnavo abhiññeyyo; "}
+{"id": "151-117-111-114", "content": "jarāmaraṇassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-118-2-4", "content": "Dukkhaṃ abhiññeyyaṃ; "}
+{"id": "151-118-5-8", "content": "dukkhasamudayo abhiññeyyo ; "}
+{"id": "151-118-9-11", "content": "dukkhanirodho abhiññeyyo; "}
+{"id": "151-118-12-15", "content": "dukkhanirodhagāminī paṭipadā abhiññeyyā; "}
+{"id": "151-118-16-19", "content": "dukkhassa assādo abhiññeyyo; "}
+{"id": "151-118-20-23", "content": "dukkhassa ādīnavo abhiññeyyo; "}
+{"id": "151-118-24-27", "content": "dukkhassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-118-28-30", "content": "Rūpaṃ abhiññeyyaṃ; "}
+{"id": "151-118-31-33", "content": "rūpasamudayo abhiññeyyo; "}
+{"id": "151-118-34-36", "content": "rūpanirodho abhiññeyyo; "}
+{"id": "151-118-37-40", "content": "rūpanirodhagāminī paṭipadā abhiññeyyā; "}
+{"id": "151-118-41-45", "content": "rūpassa assādo abhiññeyyo; "}
+{"id": "151-118-46-49", "content": "rūpassa ādīnavo abhiññeyyo; "}
+{"id": "151-118-50-53", "content": "rūpassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-118-54-75", "content": "Vedanā abhiññeyyā… pe… saññā abhiññeyyā… saṅkhārā abhiññeyyā… viññāṇaṃ abhiññeyyaṃ… cakkhu abhiññeyyaṃ… pe… jarāmaraṇaṃ abhiññeyyaṃ; "}
+{"id": "151-118-76-78", "content": "jarāmaraṇasamudayo abhiññeyyo; "}
+{"id": "151-118-79-81", "content": "jarāmaraṇanirodho abhiññeyyo; "}
+{"id": "151-118-82-85", "content": "jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā; "}
+{"id": "151-118-86-89", "content": "jarāmaraṇassa assādo abhiññeyyo; "}
+{"id": "151-118-90-93", "content": "jarāmaraṇassa ādīnavo abhiññeyyo; "}
+{"id": "151-118-94-97", "content": "jarāmaraṇassa nissaraṇaṃ abhiññeyyaṃ. "}
+{"id": "151-119-2-8", "content": "9. Aniccānupassanā abhiññeyyā; "}
+{"id": "151-119-9-11", "content": "dukkhānupassanā abhiññeyyā; "}
+{"id": "151-119-12-14", "content": "anattānupassanā abhiññeyyā; "}
+{"id": "151-119-15-17", "content": "nibbidānupassanā abhiññeyyā; "}
+{"id": "151-119-18-20", "content": "virāgānupassanā abhiññeyyā; "}
+{"id": "151-119-21-23", "content": "nirodhānupassanā abhiññeyyā; "}
+{"id": "151-119-24-26", "content": "paṭinissaggānupassanā abhiññeyyā. "}
+{"id": "151-119-27-30", "content": "Rūpe aniccānupassanā abhiññeyyā; "}
+{"id": "151-119-31-34", "content": "rūpe dukkhānupassanā abhiññeyyā; "}
+{"id": "151-119-35-38", "content": "rūpe anattānupassanā abhiññeyyā; "}
+{"id": "151-119-39-42", "content": "rūpe nibbidānupassanā abhiññeyyā; "}
+{"id": "151-119-43-46", "content": "rūpe virāgānupassanā abhiññeyyā; "}
+{"id": "151-119-47-50", "content": "rūpe nirodhānupassanā abhiññeyyā; "}
+{"id": "151-119-51-54", "content": "rūpe paṭinissaggānupassanā abhiññeyyā. "}
+{"id": "151-119-55-73", "content": "Vedanāya… pe… saññāya… saṅkhāresu… viññāṇe… cakkhusmiṃ… pe… jarāmaraṇe aniccānupassanā abhiññeyyā; "}
+{"id": "151-119-74-77", "content": "jarāmaraṇe dukkhānupassanā abhiññeyyā; "}
+{"id": "151-119-78-82", "content": "jarāmaraṇe anattānupassanā abhiññeyyā; "}
+{"id": "151-119-83-86", "content": "jarāmaraṇe nibbidānupassanā abhiññeyyā; "}
+{"id": "151-119-87-91", "content": "jarāmaraṇe virāgānupassanā abhiññeyyā ; "}
+{"id": "151-119-92-95", "content": "jarāmaraṇe nirodhānupassanā abhiññeyyā; "}
+{"id": "151-119-96-99", "content": "jarāmaraṇe paṭinissaggānupassanā abhiññeyyā. "}
+{"id": "151-120-2-8", "content": "10. Uppādo abhiññeyyo; "}
+{"id": "151-120-9-11", "content": "pavattaṃ abhiññeyyaṃ; "}
+{"id": "151-120-12-14", "content": "nimittaṃ abhiññeyyaṃ; "}
+{"id": "151-120-15-25", "content": "āyūhanā[ āyuhanā( syā.) evamuparipi] abhiññeyyā; "}
+{"id": "151-120-26-28", "content": "paṭisandhi abhiññeyyā; "}
+{"id": "151-120-29-31", "content": "gati abhiññeyyā; "}
+{"id": "151-120-32-34", "content": "nibbatti abhiññeyyā; "}
+{"id": "151-120-35-37", "content": "upapatti abhiññeyyā; "}
+{"id": "151-120-38-40", "content": "jāti abhiññeyyā; "}
+{"id": "151-120-41-43", "content": "jarā abhiññeyyā; "}
+{"id": "151-120-44-50", "content": "byādhi abhiññeyyo , maraṇaṃ abhiññeyyaṃ; "}
+{"id": "151-120-51-53", "content": "soko abhiññeyyo; "}
+{"id": "151-120-54-56", "content": "paridevo abhiññeyyo; "}
+{"id": "151-120-57-59", "content": "upāyāso abhiññeyyo. "}
+{"id": "151-121-2-4", "content": "Anuppādo abhiññeyyo; "}
+{"id": "151-121-5-7", "content": "appavattaṃ abhiññeyyaṃ; "}
+{"id": "151-121-8-10", "content": "animittaṃ abhiññeyyaṃ; "}
+{"id": "151-121-11-21", "content": "anāyūhanā[ anāyuhanā( syā.) evamuparipi] abhiññeyyā; "}
+{"id": "151-121-22-24", "content": "appaṭisandhi abhiññeyyā; "}
+{"id": "151-121-25-27", "content": "agati abhiññeyyā; "}
+{"id": "151-121-28-30", "content": "anibbatti abhiññeyyā; "}
+{"id": "151-121-31-33", "content": "anupapatti abhiññeyyā; "}
+{"id": "151-121-34-36", "content": "ajāti abhiññeyyā; "}
+{"id": "151-121-37-39", "content": "ajarā abhiññeyyā; "}
+{"id": "151-121-40-42", "content": "abyādhi abhiññeyyo; "}
+{"id": "151-121-43-45", "content": "amataṃ abhiññeyyaṃ; "}
+{"id": "151-121-46-48", "content": "asoko abhiññeyyo; "}
+{"id": "151-121-49-51", "content": "aparidevo abhiññeyyo; "}
+{"id": "151-121-52-54", "content": "anupāyāso abhiññeyyo. "}
+{"id": "151-122-2-4", "content": "Uppādo abhiññeyyo; "}
+{"id": "151-122-5-7", "content": "anuppādo abhiññeyyo; "}
+{"id": "151-122-8-10", "content": "pavattaṃ abhiññeyyaṃ; "}
+{"id": "151-122-11-13", "content": "appavattaṃ abhiññeyyaṃ. "}
+{"id": "151-122-14-16", "content": "Nimittaṃ abhiññeyyaṃ; "}
+{"id": "151-122-17-19", "content": "animittaṃ abhiññeyyaṃ. "}
+{"id": "151-122-20-22", "content": "Āyūhanā abhiññeyyā; "}
+{"id": "151-122-23-25", "content": "anāyūhanā abhiññeyyā. "}
+{"id": "151-122-26-28", "content": "Paṭisandhi abhiññeyyā; "}
+{"id": "151-122-29-31", "content": "appaṭisandhi abhiññeyyā. "}
+{"id": "151-122-32-34", "content": "Gati abhiññeyyā; "}
+{"id": "151-122-35-37", "content": "agati abhiññeyyā. "}
+{"id": "151-122-38-40", "content": "Nibbatti abhiññeyyā; "}
+{"id": "151-122-41-43", "content": "anibbatti abhiññeyyā. "}
+{"id": "151-122-44-46", "content": "Upapatti abhiññeyyā; "}
+{"id": "151-122-47-50", "content": "anupapatti abhiññeyyā . "}
+{"id": "151-122-51-53", "content": "Jāti abhiññeyyā; "}
+{"id": "151-122-54-56", "content": "ajāti abhiññeyyā. "}
+{"id": "151-122-57-59", "content": "Jarā abhiññeyyā; "}
+{"id": "151-122-60-62", "content": "ajarā abhiññeyyā. "}
+{"id": "151-122-63-65", "content": "Byādhi abhiññeyyo; "}
+{"id": "151-122-66-68", "content": "abyādhi abhiññeyyo. "}
+{"id": "151-122-69-71", "content": "Maraṇaṃ abhiññeyyaṃ; "}
+{"id": "151-122-72-74", "content": "amataṃ abhiññeyyaṃ. "}
+{"id": "151-122-75-77", "content": "Soko abhiññeyyo; "}
+{"id": "151-122-78-80", "content": "asoko abhiññeyyo. "}
+{"id": "151-122-81-83", "content": "Paridevo abhiññeyyo; "}
+{"id": "151-122-84-86", "content": "aparidevo abhiññeyyo. "}
+{"id": "151-122-87-89", "content": "Upāyāso abhiññeyyo; "}
+{"id": "151-122-90-92", "content": "anupāyāso abhiññeyyo. "}
+{"id": "151-123-2-5", "content": "Uppādo dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-6-9", "content": "Pavattaṃ dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-10-13", "content": "Nimittaṃ dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-14-17", "content": "Āyūhanā dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-18-21", "content": "Paṭisandhi dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-22-26", "content": "Gati dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-27-30", "content": "Nibbatti dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-31-34", "content": "Upapatti dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-35-38", "content": "Jāti dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-39-42", "content": "Jarā dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-43-46", "content": "Byādhi dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-47-50", "content": "Maraṇaṃ dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-51-54", "content": "Soko dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-55-58", "content": "Paridevo dukkhanti abhiññeyyaṃ. "}
+{"id": "151-123-59-62", "content": "Upāyāso dukkhanti abhiññeyyaṃ. "}
+{"id": "151-124-2-6", "content": "Anuppādo sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-7-10", "content": "Appavattaṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-11-14", "content": "Animittaṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-15-18", "content": "Anāyūhanā sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-19-22", "content": "Appaṭisandhi sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-23-26", "content": "Agati sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-27-30", "content": "Anibbatti sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-31-34", "content": "Anupapatti sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-35-38", "content": "Ajāti sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-39-43", "content": "Ajarā sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-44-47", "content": "Abyādhi sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-48-51", "content": "Amataṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-52-56", "content": "Asoko sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-57-60", "content": "Aparidevo sukhanti abhiññeyyaṃ. "}
+{"id": "151-124-61-64", "content": "Anupāyāso sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-2-8", "content": "Uppādo dukkhaṃ, anuppādo sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-9-15", "content": "Pavattaṃ dukkhaṃ, appavattaṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-16-22", "content": "Nimittaṃ dukkhaṃ, animittaṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-23-29", "content": "Āyūhanā dukkhaṃ, anāyūhanā sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-30-36", "content": "Paṭisandhi dukkhaṃ, appaṭisandhi sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-37-43", "content": "Gati dukkhaṃ, agati sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-44-50", "content": "Nibbatti dukkhaṃ, anibbatti sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-51-57", "content": "Upapatti dukkhaṃ, anupapatti sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-58-64", "content": "Jāti dukkhaṃ, ajāti sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-65-71", "content": "Jarā dukkhaṃ, ajarā sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-72-78", "content": "Byādhi dukkhaṃ, abyādhi sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-79-85", "content": "Maraṇaṃ dukkhaṃ, amataṃ sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-86-92", "content": "Soko dukkhaṃ, asoko sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-93-99", "content": "Paridevo dukkhaṃ, aparidevo sukhanti abhiññeyyaṃ. "}
+{"id": "151-125-100-106", "content": "Upāyāso dukkhaṃ, anupāyāso sukhanti abhiññeyyaṃ. "}
+{"id": "151-126-2-5", "content": "Uppādo bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-6-9", "content": "Pavattaṃ bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-10-13", "content": "Nimittaṃ bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-14-17", "content": "Āyūhanā bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-18-21", "content": "Paṭisandhi bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-22-25", "content": "Gati bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-26-29", "content": "Nibbatti bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-30-33", "content": "Upapatti bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-34-37", "content": "Jāti bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-38-41", "content": "Jarā bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-42-45", "content": "Byādhi bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-46-49", "content": "Maraṇaṃ bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-50-53", "content": "Soko bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-54-57", "content": "Paridevo bhayanti abhiññeyyaṃ. "}
+{"id": "151-126-58-61", "content": "Upāyāso bhayanti abhiññeyyaṃ. "}
+{"id": "151-127-2-6", "content": "Anuppādo khemanti abhiññeyyaṃ. "}
+{"id": "151-127-7-10", "content": "Appavattaṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-127-11-14", "content": "Animittaṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-127-15-18", "content": "Anāyūhanā khemanti abhiññeyyaṃ. "}
+{"id": "151-127-19-23", "content": "Appaṭisandhi khemanti abhiññeyyaṃ. "}
+{"id": "151-127-24-27", "content": "Agati khemanti abhiññeyyaṃ. "}
+{"id": "151-127-28-31", "content": "Anibbatti khemanti abhiññeyyaṃ. "}
+{"id": "151-127-32-35", "content": "Anupapatti khemanti abhiññeyyaṃ. "}
+{"id": "151-127-36-40", "content": "Ajāti khemanti abhiññeyyaṃ . "}
+{"id": "151-127-41-44", "content": "Ajarā khemanti abhiññeyyaṃ. "}
+{"id": "151-127-45-48", "content": "Abyādhi khemanti abhiññeyyaṃ. "}
+{"id": "151-127-49-52", "content": "Amataṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-127-53-56", "content": "Asoko khemanti abhiññeyyaṃ. "}
+{"id": "151-127-57-60", "content": "Aparidevo khemanti abhiññeyyaṃ. "}
+{"id": "151-127-61-64", "content": "Anupāyāso khemanti abhiññeyyaṃ. "}
+{"id": "151-128-2-9", "content": "Uppādo bhayaṃ, anuppādo khemanti abhiññeyyaṃ. "}
+{"id": "151-128-10-16", "content": "Pavattaṃ bhayaṃ, appavattaṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-128-17-23", "content": "Nimittaṃ bhayaṃ, animittaṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-128-24-30", "content": "Āyūhanā bhayaṃ, anāyūhanā khemanti abhiññeyyaṃ. "}
+{"id": "151-128-31-37", "content": "Paṭisandhi bhayaṃ, appaṭisandhi khemanti abhiññeyyaṃ. "}
+{"id": "151-128-38-44", "content": "Gati bhayaṃ, agati khemanti abhiññeyyaṃ. "}
+{"id": "151-128-45-51", "content": "Nibbatti bhayaṃ, anibbatti khemanti abhiññeyyaṃ. "}
+{"id": "151-128-52-58", "content": "Upapatti bhayaṃ, anupapatti khemanti abhiññeyyaṃ. "}
+{"id": "151-128-59-65", "content": "Jāti bhayaṃ, ajāti khemanti abhiññeyyaṃ. "}
+{"id": "151-128-66-72", "content": "Jarā bhayaṃ, ajarā khemanti abhiññeyyaṃ. "}
+{"id": "151-128-73-79", "content": "Byādhi bhayaṃ, abyādhi khemanti abhiññeyyaṃ. "}
+{"id": "151-128-80-86", "content": "Maraṇaṃ bhayaṃ, amataṃ khemanti abhiññeyyaṃ. "}
+{"id": "151-128-87-93", "content": "Soko bhayaṃ, asoko khemanti abhiññeyyaṃ. "}
+{"id": "151-128-94-100", "content": "Paridevo bhayaṃ, aparidevo khemanti abhiññeyyaṃ. "}
+{"id": "151-128-101-107", "content": "Upāyāso bhayaṃ, anupāyāso khemanti abhiññeyyaṃ. "}
+{"id": "151-129-2-5", "content": "Uppādo sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-6-10", "content": "Pavattaṃ sāmisanti abhiññeyyaṃ . "}
+{"id": "151-129-11-14", "content": "Nimittaṃ sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-15-18", "content": "Āyūhanā sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-19-22", "content": "Paṭisandhi sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-23-26", "content": "Gati sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-27-30", "content": "Nibbatti sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-31-34", "content": "Upapatti sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-35-38", "content": "Jāti sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-39-42", "content": "Jarā sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-43-46", "content": "Byādhi sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-47-50", "content": "Maraṇaṃ sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-51-54", "content": "Soko sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-55-58", "content": "Paridevo sāmisanti abhiññeyyaṃ. "}
+{"id": "151-129-59-62", "content": "Upāyāso sāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-2-5", "content": "Anuppādo nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-6-9", "content": "Appavattaṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-10-13", "content": "Animittaṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-14-17", "content": "Anāyūhanā nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-18-21", "content": "Appaṭisandhi nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-22-25", "content": "Agati nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-26-29", "content": "Anibbatti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-30-33", "content": "Anupapatti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-34-37", "content": "Ajāti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-38-41", "content": "Ajarā nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-42-45", "content": "Abyādhi nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-46-50", "content": "Amataṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-51-54", "content": "Asoko nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-55-58", "content": "Aparidevo nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-130-59-62", "content": "Anupāyāso nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-2-9", "content": "Uppādo sāmisaṃ, anuppādo nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-10-16", "content": "Pavattaṃ sāmisaṃ, appavattaṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-17-23", "content": "Nimittaṃ sāmisaṃ, animittaṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-24-30", "content": "Āyūhanā sāmisaṃ, anāyūhanā nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-31-38", "content": "Paṭisandhi sāmisaṃ, appaṭisandhi nirāmisanti abhiññeyyaṃ . "}
+{"id": "151-131-39-45", "content": "Gati sāmisaṃ, agati nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-46-52", "content": "Nibbatti sāmisaṃ, anibbatti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-53-59", "content": "Upapatti sāmisaṃ, anupapatti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-60-66", "content": "Jāti sāmisaṃ, ajāti nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-67-74", "content": "Jarā sāmisaṃ, ajarā nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-75-81", "content": "Byādhi sāmisaṃ, abyādhi nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-82-88", "content": "Maraṇaṃ sāmisaṃ, amataṃ nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-89-95", "content": "Soko sāmisaṃ, asoko nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-96-102", "content": "Paridevo sāmisaṃ, aparidevo nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-131-103-109", "content": "Upāyāso sāmisaṃ, anupāyāso nirāmisanti abhiññeyyaṃ. "}
+{"id": "151-132-2-5", "content": "Uppādo saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-6-9", "content": "Pavattaṃ saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-10-13", "content": "Nimittaṃ saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-14-17", "content": "Āyūhanā saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-18-21", "content": "Paṭisandhi saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-22-25", "content": "Gati saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-26-29", "content": "Nibbatti saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-30-33", "content": "Upapatti saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-34-37", "content": "Jāti saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-38-41", "content": "Jarā saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-42-45", "content": "Byādhi saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-46-49", "content": "Maraṇaṃ saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-50-53", "content": "Soko saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-54-57", "content": "Paridevo saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-132-58-61", "content": "Upāyāso saṅkhārāti abhiññeyyaṃ. "}
+{"id": "151-133-2-5", "content": "Anuppādo nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-6-9", "content": "Appavattaṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-10-13", "content": "Animittaṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-14-17", "content": "Anāyūhanā nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-18-21", "content": "Appaṭisandhi nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-22-25", "content": "Agati nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-26-29", "content": "Anibbatti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-30-34", "content": "Anupapatti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-35-38", "content": "Ajāti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-39-42", "content": "Ajaraṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-43-46", "content": "Abyādhi nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-47-51", "content": "Amataṃ nibbānanti abhiññeyyaṃ . "}
+{"id": "151-133-52-55", "content": "Asoko nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-56-59", "content": "Aparidevo nibbānanti abhiññeyyaṃ. "}
+{"id": "151-133-60-63", "content": "Anupāyāso nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-2-8", "content": "Uppādo saṅkhārā, anuppādo nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-9-15", "content": "Pavattaṃ saṅkhārā, appavattaṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-16-22", "content": "Nimittaṃ saṅkhārā, animittaṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-23-29", "content": "Āyūhanā saṅkhārā, anāyūhanā nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-30-36", "content": "Paṭisandhi saṅkhārā, appaṭisandhi nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-37-43", "content": "Gati saṅkhārā, agati nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-44-50", "content": "Nibbatti saṅkhārā, anibbatti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-51-57", "content": "Upapatti saṅkhārā, anupapatti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-58-64", "content": "Jāti saṅkhārā, ajāti nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-65-72", "content": "Jarā saṅkhārā, ajarā nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-73-82", "content": "Byādhi saṅkhārā, abyādhi nibbānan’’ ti abhiññeyyaṃ. "}
+{"id": "151-134-83-89", "content": "Maraṇaṃ saṅkhārā, amataṃ nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-90-96", "content": "Soko saṅkhārā, asoko nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-97-103", "content": "Paridevo saṅkhārā, aparidevo nibbānanti abhiññeyyaṃ. "}
+{"id": "151-134-104-110", "content": "Upāyāso saṅkhārā, anupāyāso nibbānanti abhiññeyyaṃ. "}
+{"id": "151-135-2-3", "content": "Paṭhamabhāṇavāro . "}

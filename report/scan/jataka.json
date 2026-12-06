@@ -1,0 +1,283 @@
+[
+ {
+  "page": "1.html",
+  "han": 1695,
+  "zh_lines": 173,
+  "pa_lines": 173,
+  "pa_latin": 5077,
+  "head": [
+   "對那位世尊、阿羅漢、遍正覺者禮敬",
+   "小部",
+   "本生經典",
+   "(第一部分)"
+  ],
+  "br": 202,
+  "unused_defs": 1,
+  "terms": 6,
+  "locals": 0,
+  "zh_nums": 64,
+  "pa_nums": 64,
+  "paren_lines": 12,
+  "issues": {
+   "punct": [
+    "6 行 {'?': 6}",
+    "也使自己起來，如吹(?)小火。"
+   ]
+  }
+ },
+ {
+  "page": "2.html",
+  "han": 1625,
+  "zh_lines": 167,
+  "pa_lines": 168,
+  "pa_latin": 4355,
+  "head": [
+   "4.鳥巢品",
+   "31.鳥巢本生",
+   "31.",
+   "「摩得利！在絹綿樹上有鳥巢，請你以轅桿的前端避開，"
+  ],
+  "br": 196,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 63,
+  "paren_lines": 11,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "我將不作非聖的，來吧！請接受(?)施食。」"
+   ]
+  }
+ },
+ {
+  "page": "3.html",
+  "han": 1726,
+  "zh_lines": 169,
+  "pa_lines": 169,
+  "pa_latin": 4651,
+  "head": [
+   "7.女子品",
+   "61.不合意咒本生",
+   "61.",
+   "「名為世間女子是不合意者(?)，她們的界限(?)不被知道，"
+  ],
+  "br": 198,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 63,
+  "paren_lines": 9,
+  "issues": {
+   "punct": [
+    "6 行 {'?': 7}",
+    "「名為世間女子是不合意者(?)，她們的界限(?)不被知道，"
+   ]
+  }
+ },
+ {
+  "page": "4.html",
+  "han": 1636,
+  "zh_lines": 167,
+  "pa_lines": 168,
+  "pa_latin": 4554,
+  "head": [
+   "10.塗者品",
+   "91.塗者本生",
+   "91.",
+   "「被最上的火[劇毒-㊟]塗上，吞下骰子的男子不自覺，"
+  ],
+  "br": 196,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 63,
+  "paren_lines": 7,
+  "issues": {
+   "punct": [
+    "3 行 {'?': 3}",
+    "以極賢智者兒子，我被燒(?)。」"
+   ]
+  }
+ },
+ {
+  "page": "5.html",
+  "han": 1715,
+  "zh_lines": 173,
+  "pa_lines": 172,
+  "pa_latin": 4739,
+  "head": [
+   "13.吉祥草品",
+   "121.吉祥草本生",
+   "121.",
+   "「相同者又或甚至最勝者會做[朋友法-㊟]，或甚至一位低劣者會做，"
+  ],
+  "br": 202,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 63,
+  "paren_lines": 7,
+  "issues": {
+   "punct": [
+    "4 行 {'?': 4}",
+    "「火！即使有這許多卑劣者，我們全面供養(?)凡那個尾巴，"
+   ]
+  }
+ },
+ {
+  "page": "6.html",
+  "han": 1988,
+  "zh_lines": 182,
+  "pa_lines": 180,
+  "pa_latin": 5206,
+  "head": [
+   "2.集篇",
+   "1.堅硬品",
+   "151.國王的教誡本生",
+   "1."
+  ],
+  "br": 201,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 62,
+  "paren_lines": 1,
+  "issues": {
+   "number": [
+    "只在汉文 [3]",
+    "只在巴利 []"
+   ]
+  }
+ },
+ {
+  "page": "7.html",
+  "han": 1821,
+  "zh_lines": 174,
+  "pa_lines": 176,
+  "pa_latin": 4939,
+  "head": [
+   "3.善的品",
+   "171.善法本生",
+   "41.",
+   "「人類的因陀羅！當在世間獲得，『善法』的稱呼時，"
+  ],
+  "br": 193,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 62,
+  "pa_nums": 62,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "8.html",
+  "han": 1880,
+  "zh_lines": 181,
+  "pa_lines": 181,
+  "pa_latin": 5400,
+  "head": [
+   "5.魯哈葛品",
+   "191.魯哈葛本生",
+   "81.",
+   "「魯哈葛！即使被切斷，弦會再連結，"
+  ],
+  "br": 200,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 62,
+  "pa_nums": 62,
+  "paren_lines": 4,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "「身體美麗(?)、年長者，高貴姓氏者、善戒者，"
+   ]
+  }
+ },
+ {
+  "page": "9.html",
+  "han": 1951,
+  "zh_lines": 175,
+  "pa_lines": 175,
+  "pa_latin": 5516,
+  "head": [
+   "7.須芒草叢品",
+   "211.蘇摩達得本生",
+   "121.",
+   "「你經常不放逸地作練習：在須芒草叢處一年，"
+  ],
+  "br": 194,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 62,
+  "pa_nums": 62,
+  "paren_lines": 4,
+  "issues": {
+   "number": [
+    "只在汉文 [140]",
+    "只在巴利 [160]"
+   ]
+  }
+ },
+ {
+  "page": "10.html",
+  "han": 1936,
+  "zh_lines": 179,
+  "pa_lines": 179,
+  "pa_latin": 5106,
+  "head": [
+   "9.鞋品",
+   "231.鞋本生",
+   "161.",
+   "「也如購買鞋的男子，為了樂應該除去苦，"
+  ],
+  "br": 197,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 63,
+  "pa_nums": 63,
+  "paren_lines": 6,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "同樣的凡惡家系的非聖者，他(?)拿取學藝(明)與所聞後，"
+   ]
+  }
+ },
+ {
+  "page": "11.html",
+  "han": 884,
+  "zh_lines": 117,
+  "pa_lines": 117,
+  "pa_latin": 3434,
+  "head": [
+   "3.三集篇",
+   "1.意向品",
+   "251.意向的貪本生",
+   "1."
+  ],
+  "br": 126,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 42,
+  "pa_nums": 42,
+  "paren_lines": 3,
+  "issues": {
+   "number": [
+    "只在汉文 [300]",
+    "只在巴利 [260]"
+   ]
+  }
+ }
+]

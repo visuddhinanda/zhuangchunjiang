@@ -73,8 +73,8 @@
 {"id": "151-368-41-49", "original": "Ākāsānañcāyatanasamāpattiṃ paṭilābhatthāya rūpasaññaṃ paṭighasaññaṃ nānattasaññaṃ abhibhuyyatīti– gotrabhu. ", "content": "為了得到虛空無邊處等至之目的，色想、有對想、種種想被征服為種姓；"}
 {"id": "151-368-50-56", "original": "Viññāṇañcāyatanasamāpattiṃ paṭilābhatthāya ākāsānañcāyatanasaññaṃ abhibhuyyatīti– gotrabhu. ", "content": "為了得到識無邊處等至之目的，虛空無邊處想被征服為種姓；"}
 {"id": "151-368-57-65", "original": "Ākiñcaññāyatanasamāpattiṃ paṭilābhatthāya viññāṇañcāyatanasaññaṃ abhibhuyyatīti– gotrabhu . ", "content": "為了得到無所有處等至之目的，識無邊處想被征服為種姓；"}
-{"id": "151-368-66-72", "original": "Nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya ākiñcaññāyatanasaññaṃ abhibhuyyatīti– gotrabhu. ", "content": "為了得到非想非非想處等至之目的，無所有處想被征服為。這八種種姓法因奢摩他生起。"}
-{"id": "151-368-73-79", "original": "Ime aṭṭha gotrabhū dhammā samathavasena uppajjanti. ", "content": null}
+{"id": "151-368-66-72", "original": "Nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya ākiñcaññāyatanasaññaṃ abhibhuyyatīti– gotrabhu. ", "content": "為了得到非想非非想處等至之目的，無所有處想被征服為。"}
+{"id": "151-368-73-79", "original": "Ime aṭṭha gotrabhū dhammā samathavasena uppajjanti. ", "content": "這八種種姓法因奢摩他生起。"}
 {"id": "151-369-2-8", "original": "Katame dasa gotrabhū dhammā vipassanāvasena uppajjanti? ", "content": "哪十種種姓法因毘婆舍那生起？"}
 {"id": "151-369-9-31", "original": "Sotāpattimaggaṃ paṭilābhatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ gatiṃ nibbattiṃ upapattiṃ jātiṃ jaraṃ byādhiṃ maraṇaṃ sokaṃ paridevaṃ upāyāsaṃ bahiddhā saṅkhāranimittaṃ abhibhuyyatīti– gotrabhu. ", "content": "為了得到須陀洹道之目的，生起、流轉、相、堆積、結生、趣[處]、生出、再生、出生、老、病、死、愁、悲、絕望的外部行之相被征服為種姓；"}
 {"id": "151-369-32-44", "original": "Sotāpattiphalasamāpattatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ… pe… abhibhuyyatīti– gotrabhu. ", "content": "為了到達須陀洹果等至之目的，生起、流轉、相、堆積、結生……（中略）被征服為種姓；"}
@@ -130,7 +130,7 @@
 {"id": "151-389-32-34", "original": "Tena vuccati–", "content": "因為那樣被稱為："}
 {"id": "151-389-35-44", "original": "‘‘ dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ’’. ", "content": "[內外]兩者在上升出來轉回上的慧為道智。"}
 {"id": "151-390-2-5", "original": "62. ", "content": "62."}
-{"id": "151-391-2-9", "original": "Ajātaṃ jhāpeti jātena, jhānaṃ tena pavuccati; ", "content": "「以已生的使不生的燃燒，以那個稱為禪，"}
+{"id": "151-391-2-9", "original": "Ajātaṃ jhāpeti jātena, jhānaṃ tena pavuccati; ", "content": "「以已生的使不生的{{note|trigger=燃燒|text=「使燃燒」(jhāpeti)，這裡用了一個雙關語：「禪」的另一個思為「燃燒」，《顯揚正法》似乎以「自己的相續」(Attano santāne)、「出世間禪」(lokuttarajjhānena)解說「已生的」，以「使污染燃燒(點火)、燃燒、斷除」(kilesaṃ jhāpeti dahati samucchindati)解說「不生的」。}}，以那個稱為禪，"}
 {"id": "151-392-2-8", "original": "Jhānavimokkhe kusalatā, nānādiṭṭhīsu na kampati. ", "content": "在禪解脫上熟練，在種種見上不會被搖動。"}
 {"id": "151-393-2-11", "original": "Samādahitvā yathā ce vipassati, vipassamāno tathā ce samādahe; ", "content": "得定後如果依之[[samathavipassanā#作觀]]，當作觀時如果像那樣得定，"}
 {"id": "151-394-2-11", "original": "Vipassanā ca samatho tadā ahu, samānabhāgā yuganaddhā vattare. ", "content": "那時有毘婆舍那與奢摩他，等分雙連的說者。"}
@@ -300,8 +300,8 @@
 {"id": "151-433-92-97", "original": "virajjati, no rajjati; ", "content": "[[virajjati#離染]]、不被染；"}
 {"id": "151-433-98-102", "original": "nirodheti, no samudeti; ", "content": "滅、不被集起；"}
 {"id": "151-433-103-107", "original": "paṭinissajjati, no ādiyati. ", "content": "捨離(斷念)、不取。"}
-{"id": "151-433-108-138", "original": "Aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati. ", "content": "當區別為無常的時捨斷常想；當區別為苦的時捨斷樂想；當區別為無我時捨斷真我想；當厭時捨斷歡喜；當離染時捨斷貪；當滅時捨斷集起；當捨離時捨斷取，這樣區別眼為自身內的。"}
-{"id": "151-433-139-143", "original": "Evaṃ cakkhuṃ ajjhattaṃ vavattheti. ", "content": null}
+{"id": "151-433-108-138", "original": "Aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati. ", "content": "當區別為無常的時捨斷常想；當區別為苦的時捨斷樂想；當區別為無我時捨斷真我想；當厭時捨斷歡喜；當離染時捨斷貪；當滅時捨斷集起；當捨離時捨斷取，"}
+{"id": "151-433-139-143", "original": "Evaṃ cakkhuṃ ajjhattaṃ vavattheti. ", "content": "這樣區別眼為自身內的。"}
 {"id": "151-434-2-6", "original": "Kathaṃ sotaṃ ajjhattaṃ vavattheti? ", "content": "如何區別耳為自身內的？"}
 {"id": "151-434-7-17", "original": "Sotaṃ avijjāsambhūtanti vavattheti… pe… evaṃ sotaṃ ajjhattaṃ vavattheti. ", "content": "區別「耳是無明所生成的」……（中略）這樣區別耳為自身內的。"}
 {"id": "151-434-18-22", "original": "Kathaṃ ghānaṃ ajjhattaṃ vavattheti? ", "content": "如何區別鼻為自身內的？"}
@@ -332,9 +332,9 @@
 {"id": "151-436-86-90", "original": "virajjati, no rajjati; ", "content": "離染、不被染；"}
 {"id": "151-436-91-95", "original": "nirodheti, no samudeti; ", "content": "滅、不被集起；"}
 {"id": "151-436-96-100", "original": "paṭinissajjati, no ādiyati. ", "content": "捨離、不取。"}
-{"id": "151-436-101-131", "original": "Aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati. ", "content": "當區別無常時捨斷常想；當區別苦時捨斷樂想；當區別無我時捨斷真我想；當厭時捨斷歡喜；當離染時捨斷貪；當滅時捨斷集起；當捨離時捨斷取，這樣區別意為自身內的。"}
-{"id": "151-436-132-136", "original": "Evaṃ manaṃ ajjhattaṃ vavattheti. ", "content": null}
-{"id": "151-436-137-140", "original": "Evaṃ ajjhattadhamme vavattheti. ", "content": "這樣區別自身內的法。"}
+{"id": "151-436-101-131", "original": "Aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati. ", "content": "當區別無常時捨斷常想；當區別苦時捨斷樂想；當區別無我時捨斷真我想；當厭時捨斷歡喜；當離染時捨斷貪；當滅時捨斷集起；當捨離時捨斷取，"}
+{"id": "151-436-132-136", "original": "Evaṃ manaṃ ajjhattaṃ vavattheti. ", "content": "這樣區別意為自身內的。"}
+{"id": "151-436-137-140", "original": "Evaṃ ajjhattadhamme vavattheti. ", "content": ""}
 {"id": "151-436-141-148", "original": "Taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. ", "content": "它以已知義為智，以了知義為慧，"}
 {"id": "151-436-149-151", "original": "Tena vuccati–", "content": "因為那樣被稱為："}
 {"id": "151-436-152-160", "original": "‘‘ ajjhattavavatthāne paññā vatthunānatte ñāṇaṃ’’. ", "content": "在自身內區別(界定)上的慧為種種事智。"}

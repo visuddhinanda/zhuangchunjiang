@@ -1,0 +1,747 @@
+[
+ {
+  "page": "1.html",
+  "han": 329,
+  "zh_lines": 36,
+  "pa_lines": 36,
+  "pa_latin": 884,
+  "head": [
+   "對那位世尊、阿羅漢、遍正覺者禮敬",
+   "小部",
+   "所行藏經典",
+   "1.阿居低品"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 3,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "2.html",
+  "han": 295,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 774,
+  "head": [
+   "2.僧伽所行",
+   "「11.",
+   "再者當我是，名為僧伽婆羅門時，",
+   "想要渡過大海的我，走近港口。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "3.html",
+  "han": 269,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 678,
+  "head": [
+   "3.俱盧王所行",
+   "「20.",
+   "再者當我，在最上的因達帕得[德里?]城，",
+   "是名為財聚國王：十種善的到達者時，"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "在諸手(腳?)上灑水後，我對婆羅門們施與象。"
+   ]
+  }
+ },
+ {
+  "page": "4.html",
+  "han": 303,
+  "zh_lines": 30,
+  "pa_lines": 30,
+  "pa_latin": 753,
+  "head": [
+   "4.大善見所行",
+   "「28.",
+   "在古沙哇低城，當我是大地之主(國王)，",
+   "名為大善見，大力量的轉輪王時，"
+  ],
+  "br": 30,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "5.html",
+  "han": 102,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 287,
+  "head": [
+   "5.大總管所行",
+   "「37.",
+   "再者當我是，七王的輔相，",
+   "被人、神們供養，名為大總管婆羅門時，[↝DN.19]"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "6.html",
+  "han": 149,
+  "zh_lines": 17,
+  "pa_lines": 17,
+  "pa_latin": 415,
+  "head": [
+   "6.尼彌王所行",
+   "「40.",
+   "再者當我，在最上的咪梯勒城，",
+   "是名為尼彌王：賢智者、善的有需求者時，"
+  ],
+  "br": 17,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "7.html",
+  "han": 196,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 521,
+  "head": [
+   "7.月男童所行",
+   "「45.",
+   "再者當我是，一位國王的兒子，",
+   "在晡波哇低城，名為月男童時，"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "8.html",
+  "han": 523,
+  "zh_lines": 50,
+  "pa_lines": 50,
+  "pa_latin": 1233,
+  "head": [
+   "8.西威王所行",
+   "「51.",
+   "在名為阿哩得城，我是名為西威剎帝利，",
+   "在殊勝的高樓中坐下後，那時我這麼思惟："
+  ],
+  "br": 50,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 17,
+  "pa_nums": 17,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "9.html",
+  "han": 1788,
+  "zh_lines": 177,
+  "pa_lines": 177,
+  "pa_latin": 4560,
+  "head": [
+   "9.毘輸安多羅所行",
+   "「67.",
+   "那位我的母親是，名為弗沙低剎帝利女，",
+   "她在諸過去生時，是帝釋的所愛皇后。"
+  ],
+  "br": 177,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 59,
+  "pa_nums": 59,
+  "paren_lines": 9,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "在諸手(腳?)上灑水後，我對婆羅門們施與象。"
+   ]
+  }
+ },
+ {
+  "page": "10.html",
+  "han": 702,
+  "zh_lines": 70,
+  "pa_lines": 70,
+  "pa_latin": 1906,
+  "head": [
+   "10.兔賢智者所行",
+   "「125.",
+   "再者當我是，叢林徘徊的兔子：",
+   "吃草、樹葉、蔬菜、果實者，他者的惱害避開者時，"
+  ],
+  "br": 70,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 20,
+  "pa_nums": 20,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "11.html",
+  "han": 329,
+  "zh_lines": 33,
+  "pa_lines": 33,
+  "pa_latin": 832,
+  "head": [
+   "2.龍象品",
+   "1.扶養母親者所行",
+   "「1.",
+   "當我是在叢林，扶養母親的象時，"
+  ],
+  "br": 33,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "12.html",
+  "han": 312,
+  "zh_lines": 29,
+  "pa_lines": 29,
+  "pa_latin": 753,
+  "head": [
+   "2.布哩達得所行",
+   "「11.",
+   "再者當我是，大神通力的布哩達得[龍-㊟略]時，",
+   "我與廣目天大王，去天的世界。"
+  ],
+  "br": 29,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "13.html",
+  "han": 191,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 504,
+  "head": [
+   "3.瞻波龍所行",
+   "「20.",
+   "再者當我是，瞻波城的大神通力者時，",
+   "那時我也是如法者，具備戒與禁制者。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "14.html",
+  "han": 348,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 875,
+  "head": [
+   "4.小覺所行",
+   "「26.",
+   "再者當我是，小覺持戒者時，",
+   "看見有為恐怖後，我離家出離。"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "15.html",
+  "han": 365,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 893,
+  "head": [
+   "5.野牛王所行",
+   "「37.",
+   "再者當我是，叢林徘徊的野牛時，",
+   "是身體強壯者、有力量者，大者、恐怖外觀者。"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "16.html",
+  "han": 377,
+  "zh_lines": 39,
+  "pa_lines": 39,
+  "pa_latin": 983,
+  "head": [
+   "6.魯魯鹿王所行",
+   "「48.",
+   "再者當我是，極輝耀黃金似的，",
+   "名為魯魯鹿王，最高戒定置者時，"
+  ],
+  "br": 39,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 13,
+  "pa_nums": 13,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "17.html",
+  "han": 195,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 481,
+  "head": [
+   "7.馬坦額所行",
+   "「60.",
+   "再者當我是，結髮者、激烈自我折磨者時，",
+   "以馬坦額名字為名，是持戒者、善得定者。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "18.html",
+  "han": 249,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 662,
+  "head": [
+   "8.達摩天子所行",
+   "「66.",
+   "再者當我是，大黨翼者、大神通力者，",
+   "名為達摩大夜叉：對一切世間有憐愍者時，"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "19.html",
+  "han": 353,
+  "zh_lines": 35,
+  "pa_lines": 35,
+  "pa_latin": 921,
+  "head": [
+   "9.阿利那色堵所行",
+   "「74.",
+   "在般遮羅王國殊勝城市，迦毘羅最上城市中，",
+   "有名為遮亞地色[王-㊟]，是具備戒德行者。"
+  ],
+  "br": 35,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "20.html",
+  "han": 334,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 850,
+  "head": [
+   "10.海螺守護者所行",
+   "「85.",
+   "再者當我是，大神通力的海螺守護者，",
+   "以牙為武器的、劇毒的，二舌的蛇君主時，"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "21.html",
+  "han": 223,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 520,
+  "head": [
+   "3.戰勝者品",
+   "1.戰勝者所行",
+   "「1.",
+   "當時我是無量名聲的，國王兒子[名為]戰勝者，"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 8,
+  "pa_nums": 8,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "22.html",
+  "han": 549,
+  "zh_lines": 53,
+  "pa_lines": 53,
+  "pa_latin": 1332,
+  "head": [
+   "2.喜悅所行",
+   "「7.",
+   "再者當我，在最上的因達帕得[德里?]城，",
+   "是被欲愛、憐惜的兒子，出名的『喜悅』時，"
+  ],
+  "br": 53,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 18,
+  "pa_nums": 18,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "23.html",
+  "han": 340,
+  "zh_lines": 32,
+  "pa_lines": 32,
+  "pa_latin": 812,
+  "head": [
+   "3.鐵屋所行",
+   "「24.",
+   "再者當我是，迦尸王的兒子，",
+   "在鐵屋中被養大，以鐵屋為名時，"
+  ],
+  "br": 32,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 11,
+  "pa_nums": 11,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "24.html",
+  "han": 255,
+  "zh_lines": 26,
+  "pa_lines": 26,
+  "pa_latin": 653,
+  "head": [
+   "4.蓮藕所行",
+   "「34.",
+   "再者當我是，在迦尸國的殊勝最上城時，",
+   "兄弟與姊妹七位，被出生在幸福家庭。"
+  ],
+  "br": 26,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 9,
+  "pa_nums": 9,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "25.html",
+  "han": 193,
+  "zh_lines": 20,
+  "pa_lines": 20,
+  "pa_latin": 498,
+  "head": [
+   "5.受那賢智者所行",
+   "「42.",
+   "再者當我是，在梵增[波羅奈-㊟]城時，",
+   "在那裡我被出生，在最勝的、大財富的殊勝家。"
+  ],
+  "br": 20,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "26.html",
+  "han": 613,
+  "zh_lines": 60,
+  "pa_lines": 60,
+  "pa_latin": 1578,
+  "head": [
+   "6.帖咪亞所行",
+   "「48.",
+   "再者當我是，迦尸王的兒子，",
+   "以『啞跛者』為名，他們說我『帖咪亞』。[↝Jat.538]"
+  ],
+  "br": 60,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 20,
+  "pa_nums": 20,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "27.html",
+  "han": 126,
+  "zh_lines": 14,
+  "pa_lines": 14,
+  "pa_latin": 332,
+  "head": [
+   "7.猴王所行",
+   "「67.",
+   "當我是猴子：在河岸洞穴棲息處時，",
+   "被鱷魚壓迫，我得不到前進。"
+  ],
+  "br": 14,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "28.html",
+  "han": 47,
+  "zh_lines": 5,
+  "pa_lines": 5,
+  "pa_latin": 120,
+  "head": [
+   "8.真實苦行者所行",
+   "「71.",
+   "再者當我是，名為真實苦行者時，",
+   "以真實我保護世間，我對人們建立(作)和合的。」[↝Jat.73]"
+  ],
+  "br": 5,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 2,
+  "pa_nums": 2,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "29.html",
+  "han": 336,
+  "zh_lines": 36,
+  "pa_lines": 36,
+  "pa_latin": 920,
+  "head": [
+   "9.鶉雛所行",
+   "「72.",
+   "再者當我是，在摩揭陀的鶉雛時，",
+   "是未生翅膀的幼兒，在鳥巢中的肉片。"
+  ],
+  "br": 36,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 12,
+  "pa_nums": 12,
+  "paren_lines": 1,
+  "issues": {}
+ },
+ {
+  "page": "30.html",
+  "han": 310,
+  "zh_lines": 31,
+  "pa_lines": 31,
+  "pa_latin": 797,
+  "head": [
+   "10.魚王所行",
+   "「83.",
+   "再者當我是，在大湖中的魚王時，",
+   "在暑熱的太陽炙熱下，湖水被滅盡。"
+  ],
+  "br": 31,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 10,
+  "pa_nums": 10,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "31.html",
+  "han": 419,
+  "zh_lines": 42,
+  "pa_lines": 42,
+  "pa_latin": 1110,
+  "head": [
+   "11.耿哈地玻亞那所行[↝Jat.444]",
+   "「92.",
+   "再者當我是，耿哈地玻亞那仙人時，",
+   "超過五十年，我無極喜樂地過生活。"
+  ],
+  "br": 42,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 14,
+  "pa_nums": 14,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "32.html",
+  "han": 213,
+  "zh_lines": 21,
+  "pa_lines": 21,
+  "pa_latin": 533,
+  "head": [
+   "12.蘇得受麼所行",
+   "「105.",
+   "再者當我是，蘇得受麼大地之主(國王)時，",
+   "被食人者抓住，我想起在婆羅門上的誓約。[↝Jat.537]"
+  ],
+  "br": 21,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 7,
+  "pa_nums": 7,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "33.html",
+  "han": 101,
+  "zh_lines": 11,
+  "pa_lines": 11,
+  "pa_latin": 263,
+  "head": [
+   "13.金沙麼所行",
+   "「111.",
+   "當我是在林中，被帝釋化作的沙麼時，",
+   "對叢林中諸獅子與老虎，我以慈靠近。"
+  ],
+  "br": 11,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 4,
+  "pa_nums": 4,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "34.html",
+  "han": 171,
+  "zh_lines": 18,
+  "pa_lines": 18,
+  "pa_latin": 465,
+  "head": [
+   "14.單獨王所行",
+   "「114.",
+   "再者當我是，出名的『單獨王』時，",
+   "確立最高的戒後，我統治大地。"
+  ],
+  "br": 18,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 6,
+  "pa_nums": 6,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "35.html",
+  "han": 530,
+  "zh_lines": 39,
+  "pa_lines": 39,
+  "pa_latin": 1428,
+  "head": [
+   "15.大身毛豎立所行",
+   "「119.",
+   "我在墓地作床：近置骸骨後，",
+   "牧牛者們到來後，展現不少的[扭曲-㊟]形色。"
+  ],
+  "br": 39,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 5,
+  "pa_nums": 5,
+  "paren_lines": 2,
+  "issues": {}
+ }
+]

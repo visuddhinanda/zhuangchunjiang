@@ -1,6 +1,6 @@
 {"id": "151-1361-1-4", "original": "2. Yuganaddhavaggo", "content": "2.雙連品"}
 {"id": "151-1362-2-4", "original": "1 . Yuganaddhakathā ", "content": "1.雙連的談論"}
-{"id": "151-1363-2-20", "original": "1. Evaṃ me sutaṃ– ekaṃ samayaṃ āyasmā ānando kosambiyaṃ viharati ghositārāme. ", "content": "[[evaṃ me sutaṃ#被我這麼聽聞]]：[[ekaṃ samayaṃ#有一次]]，[[āyasmā#尊者]]阿難住在[[kosambī#憍賞彌]]瞿師羅園。"}
+{"id": "151-1363-2-20", "original": "1. Evaṃ me sutaṃ– ekaṃ samayaṃ āyasmā ānando kosambiyaṃ viharati ghositārāme. ", "content": "[[evaṃ me sutaṃ#被我這麼聽聞]]：\n[[ekaṃ samayaṃ#有一次]]，[[āyasmā#尊者]]阿難住在[[kosambī#憍賞彌]]瞿師羅園。"}
 {"id": "151-1363-21-27", "original": "Tatra kho āyasmā ānando bhikkhū āmantesi–", "content": "在那裡，尊者阿難召喚[[bhikkhu#比丘]]們："}
 {"id": "151-1363-28-35", "original": "‘‘ āvuso bhikkhavo’’ ti.", "content": "「比丘[[āvuso#學友]]們！」"}
 {"id": "151-1363-36-48", "original": "‘‘ Āvuso’’ ti kho te bhikkhū āyasmato ānandassa paccassosuṃ. ", "content": "「學友！」那些比丘回答尊者阿難。"}
@@ -19,7 +19,7 @@
 {"id": "151-1367-25-32", "original": "Tassa samathavipassanaṃ yuganaddhaṃ bhāvayato maggo sañjāyati. ", "content": "當他奢摩他毘婆舍那雙連地修習時，他的道被產生，"}
 {"id": "151-1367-33-39", "original": "So taṃ maggaṃ āsevati bhāveti bahulīkaroti. ", "content": "他對那個道熟習、修習、多作。"}
 {"id": "151-1367-40-52", "original": "Tassa taṃ maggaṃ āsevato bhāvayato bahulīkaroto saññojanāni pahīyanti, anusayā byantīhonti.", "content": "當他對那個道熟習、修習、多作時，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
-{"id": "151-1368-2-13", "original": "‘ ‘ Puna caparaṃ, āvuso, bhikkhuno dhammuddhaccaviggahitaṃ mānasaṃ hoti. ", "content": "再者，學友們！比丘的{{note|trigger=心意被對法的掉舉握持|text=「滅為所緣」(nirodhārammaṇo)，《顯揚正法》說，瑜伽者(禪者)對各種因敵對者的捨斷而所說的，而這裡，滅就是涅槃(yogino tassa tassa paṭipakkhappahānavasena vuttaṃ. Nirodho cettha nibbānameva.)。若連結本文與註釋的文意，「滅」在奢摩他這邊就是「捨斷掉舉」等「各種敵對者的捨斷」，也就是各種與奢摩他站在對立面(對手)的散亂對治，在毘婆舍那這邊就是「捨斷無明」，無明的捨斷當然就是涅槃，但論師對涅槃的定義沒那麼嚴格，即使證須陀洹果的「滅」三結，也可被說成「涅槃為所緣」，這是四阿含與四部所不曾這樣說的，以那個，說「滅為所緣」比說「涅槃為所緣」佳。}}，"}
+{"id": "151-1368-2-13", "original": "‘ ‘ Puna caparaṃ, āvuso, bhikkhuno dhammuddhaccaviggahitaṃ mānasaṃ hoti. ", "content": "再者，學友們！比丘的{{note|trigger=心意被對法的掉舉握持|text=「滅為所緣」(nirodhārammaṇo)，《顯揚正法》說，瑜伽者(禪者)對各種因敵對者的捨斷而所說的，而這裡，滅就是涅槃(\nyogino tassa tassa paṭipakkhappahānavasena vuttaṃ. Nirodho cettha nibbānameva.)。若連結本文與註釋的文意，「滅」在奢摩他這邊就是「捨斷掉舉」等「各種敵對者的捨斷」，也就是各種與奢摩他站在對立面(對手)的散亂對治，在毘婆舍那這邊就是「捨斷無明」，無明的捨斷當然就是涅槃，但論師對涅槃的定義沒那麼嚴格，即使證須陀洹果的「滅」三結，也可被說成「涅槃為所緣」，這是四阿含與四部所不曾這樣說的，以那個，說「滅為所緣」比說「涅槃為所緣」佳。}}，"}
 {"id": "151-1368-14-38", "original": "So, āvuso, samayo yaṃ taṃ cittaṃ ajjhattameva[ ajjhattaññeva( syā. ka.)] santiṭṭhati sannisīdati ekodi hoti samādhiyati. ", "content": "學友們！有那個時候：凡那個心就自身內地住下來(住立)、平靜、成為專一的、入定，"}
 {"id": "151-1368-39-42", "original": "Tassa maggo sañjāyati. ", "content": "他的道被產生，"}
 {"id": "151-1368-43-49", "original": "So taṃ maggaṃ āsevati bhāveti bahulīkaroti. ", "content": "他對那個道熟習、修習、多作。"}
@@ -57,33 +57,33 @@
 {"id": "151-1377-55-57", "original": "Tena vuccati–", "content": "以那個被稱為"}
 {"id": "151-1377-58-66", "original": "‘‘ samathapubbaṅgamaṃ vipassanaṃ bhāvetī’’ ti. ", "content": "「奢摩他為先導地修習毘婆舍那」。"}
 {"id": "151-1377-67-87", "original": "{Bhāvetī}ti catasso bhāvanā– tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, indriyānaṃ ekarasaṭṭhena bhāvanā, tadupagavīriyavāhanaṭṭhena bhāvanā, āsevanaṭṭhena bhāvanā. ", "content": "「他修習」：有四種修習：[……同前段，譯者刪略]"}
-{"id": "151-1378-2-8", "original": "Maggo {sañjāyatī}ti kathaṃ maggo sañjāyati? ", "content": "「道被產生」：道如何被產生？"}
-{"id": "151-1378-9-25", "original": "Dassanaṭṭhena sammādiṭṭhi maggo sañjāyati, abhiniropanaṭṭhena sammāsaṅkappo maggo sañjāyati… pe… avikkhepaṭṭhena sammāsamādhi maggo sañjāyati. ", "content": "以看見義，正見道被產生；以導向義，正志道被產生；……（中略）……以不散亂義，正定道被產生。"}
-{"id": "151-1378-26-29", "original": "Evaṃ maggo sañjāyati. ", "content": "這樣，道被產生。"}
-{"id": "151-1379-2-12", "original": "So taṃ maggaṃ āsevati bhāveti bahulīkaroti {āsevatī}ti kathaṃ āsevati? ", "content": "對那個道熟習、修習、多作。「熟習」：如何熟習？"}
-{"id": "151-1379-13-24", "original": "Āvajjanto āsevati… pe… sacchikātabbaṃ sacchikaronto āsevati, evaṃ āsevati. ", "content": "當朝向時他熟習……（中略）當作證應該被作證的時他熟習，這樣，他熟習。"}
-{"id": "151-1379-25-29", "original": "{Bhāvetī}ti kathaṃ bhāveti? ", "content": "「他修習」：如何修習？"}
-{"id": "151-1379-30-44", "original": "Āvajjanto bhāveti, jānanto bhāveti… pe… sacchikātabbaṃ sacchikaronto bhāveti, evaṃ bhāveti. ", "content": "當朝向時他修習……（中略）當作證應該被作證的時他修習，這樣，他修習。"}
-{"id": "151-1379-45-49", "original": "{Bahulīkarotī}ti kathaṃ bahulīkaroti? ", "content": "「他多作」：如何多作？"}
-{"id": "151-1379-50-64", "original": "Āvajjanto bahulīkaroti, jānanto bahulīkaroti… pe… sacchikātabbaṃ sacchikaronto bahulīkaroti, evaṃ bahulīkaroti. ", "content": "當朝向時他多作……（中略）當作證應該被作證的時他多作，這樣，他多作。"}
-{"id": "151-1380-2-20", "original": "Tassa taṃ maggaṃ āsevato bhāvayato bahulīkaroto saññojanāni pahīyanti, anusayā {byantīhontī}ti kathaṃ saññojanā pahīyanti, anusayā byantīhonti? ", "content": "「當他對那個道熟習、修習、多作時，諸結被捨斷，諸煩惱潛在趨勢滅亡」：如何諸結被捨斷，諸煩惱潛在趨勢滅亡？"}
-{"id": "151-1380-21-32", "original": "Sotāpattimaggena sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso– imāni tīṇi saññojanāni pahīyanti; ", "content": "以須陀洹道，有身見、疑、戒禁取，這三結被捨斷；"}
-{"id": "151-1380-33-41", "original": "diṭṭhānusayo, vicikicchānusayo– ime dve anusayā byantīhonti. ", "content": "見煩惱潛在趨勢、疑煩惱潛在趨勢，這二煩惱潛在趨勢滅亡。"}
-{"id": "151-1380-42-52", "original": "Sakadāgāmimaggena oḷārikaṃ kāmarāgasaññojanaṃ, paṭighasaññojanaṃ– imāni dve saññojanāni pahīyanti; ", "content": "以一來道，粗的欲貪結、嫌惡結，這二結被捨斷；"}
-{"id": "151-1380-53-62", "original": "oḷāriko kāmarāgānusayo paṭighānusayo – ime dve anusayā byantīhonti. ", "content": "粗的欲貪煩惱潛在趨勢、嫌惡煩惱潛在趨勢，這二煩惱潛在趨勢滅亡。"}
-{"id": "151-1380-63-73", "original": "Anāgāmimaggena anusahagataṃ kāmarāgasaññojanaṃ, paṭighasaññojanaṃ– imāni dve saññojanāni pahīyanti; ", "content": "以不還道，殘餘的欲貪結、嫌惡結，這二結被捨斷；"}
-{"id": "151-1380-74-83", "original": "anusahagato kāmarāgānusayo, paṭighānusayo– ime dve anusayā byantīhonti. ", "content": "殘餘的欲貪煩惱潛在趨勢、嫌惡煩惱潛在趨勢，這二煩惱潛在趨勢滅亡。"}
-{"id": "151-1380-84-99", "original": "Arahattamaggena rūparāgo, arūparāgo, māno, uddhaccaṃ, avijjā– imāni pañca saññojanāni pahīyanti; ", "content": "以阿羅漢道，色貪、無色貪、慢、掉舉、無明，這五結被捨斷；"}
-{"id": "151-1380-100-111", "original": "mānānusayo, bhavarāgānusayo, avijjānusayo– ime tayo anusayā byantīhonti. ", "content": "慢煩惱潛在趨勢、有貪煩惱潛在趨勢、無明煩惱潛在趨勢，這三煩惱潛在趨勢滅亡。"}
+{"id": "151-1378-2-8", "original": "Maggo {sañjāyatī}ti kathaṃ maggo sañjāyati? ", "content": ""}
+{"id": "151-1378-9-25", "original": "Dassanaṭṭhena sammādiṭṭhi maggo sañjāyati, abhiniropanaṭṭhena sammāsaṅkappo maggo sañjāyati… pe… avikkhepaṭṭhena sammāsamādhi maggo sañjāyati. ", "content": ""}
+{"id": "151-1378-26-29", "original": "Evaṃ maggo sañjāyati. ", "content": ""}
+{"id": "151-1379-2-12", "original": "So taṃ maggaṃ āsevati bhāveti bahulīkaroti {āsevatī}ti kathaṃ āsevati? ", "content": ""}
+{"id": "151-1379-13-24", "original": "Āvajjanto āsevati… pe… sacchikātabbaṃ sacchikaronto āsevati, evaṃ āsevati. ", "content": ""}
+{"id": "151-1379-25-29", "original": "{Bhāvetī}ti kathaṃ bhāveti? ", "content": ""}
+{"id": "151-1379-30-44", "original": "Āvajjanto bhāveti, jānanto bhāveti… pe… sacchikātabbaṃ sacchikaronto bhāveti, evaṃ bhāveti. ", "content": ""}
+{"id": "151-1379-45-49", "original": "{Bahulīkarotī}ti kathaṃ bahulīkaroti? ", "content": ""}
+{"id": "151-1379-50-64", "original": "Āvajjanto bahulīkaroti, jānanto bahulīkaroti… pe… sacchikātabbaṃ sacchikaronto bahulīkaroti, evaṃ bahulīkaroti. ", "content": ""}
+{"id": "151-1380-2-20", "original": "Tassa taṃ maggaṃ āsevato bhāvayato bahulīkaroto saññojanāni pahīyanti, anusayā {byantīhontī}ti kathaṃ saññojanā pahīyanti, anusayā byantīhonti? ", "content": ""}
+{"id": "151-1380-21-32", "original": "Sotāpattimaggena sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso– imāni tīṇi saññojanāni pahīyanti; ", "content": ""}
+{"id": "151-1380-33-41", "original": "diṭṭhānusayo, vicikicchānusayo– ime dve anusayā byantīhonti. ", "content": ""}
+{"id": "151-1380-42-52", "original": "Sakadāgāmimaggena oḷārikaṃ kāmarāgasaññojanaṃ, paṭighasaññojanaṃ– imāni dve saññojanāni pahīyanti; ", "content": ""}
+{"id": "151-1380-53-62", "original": "oḷāriko kāmarāgānusayo paṭighānusayo – ime dve anusayā byantīhonti. ", "content": ""}
+{"id": "151-1380-63-73", "original": "Anāgāmimaggena anusahagataṃ kāmarāgasaññojanaṃ, paṭighasaññojanaṃ– imāni dve saññojanāni pahīyanti; ", "content": ""}
+{"id": "151-1380-74-83", "original": "anusahagato kāmarāgānusayo, paṭighānusayo– ime dve anusayā byantīhonti. ", "content": ""}
+{"id": "151-1380-84-99", "original": "Arahattamaggena rūparāgo, arūparāgo, māno, uddhaccaṃ, avijjā– imāni pañca saññojanāni pahīyanti; ", "content": ""}
+{"id": "151-1380-100-111", "original": "mānānusayo, bhavarāgānusayo, avijjānusayo– ime tayo anusayā byantīhonti. ", "content": ""}
 {"id": "151-1380-112-118", "original": "Evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
-{"id": "151-1380-119-123", "original": "Evaṃ samathapubbaṅgamaṃ vipassanaṃ bhāveti. ", "content": "這樣，奢摩他為先導地修習毘婆舍那。"}
+{"id": "151-1380-119-123", "original": "Evaṃ samathapubbaṅgamaṃ vipassanaṃ bhāveti. ", "content": ""}
 {"id": "151-1381-2-10", "original": "4. Kathaṃ vipassanāpubbaṅgamaṃ samathaṃ bhāveti? ", "content": "4.如何毘婆舍那為先導地修習奢摩他？"}
 {"id": "151-1381-11-22", "original": "Aniccato anupassanaṭṭhena vipassanā, dukkhato anupassanaṭṭhena vipassanā, anattato anupassanaṭṭhena vipassanā. ", "content": "以隨看義是無常為毘婆舍那；以隨看義是苦為毘婆舍那；以隨看義是無我為毘婆舍那，"}
-{"id": "151-1381-23-39", "original": "Tattha jātānaṃ dhammānañca vosaggārammaṇatā[ vossaggārammaṇatā( syā. ka.)] cittassa ekaggatā avikkhepo. ", "content": "在那裡，對所生諸法以捨棄為所緣的狀態與心一境性不散亂為定，"}
-{"id": "151-1381-40-47", "original": "Samādhi iti paṭhamaṃ vipassanā, pacchā samatho. ", "content": "像這樣，毘婆舍那在先(第一)，奢摩他在後，"}
+{"id": "151-1381-23-39", "original": "Tattha jātānaṃ dhammānañca vosaggārammaṇatā[ vossaggārammaṇatā( syā. ka.)] cittassa ekaggatā avikkhepo. ", "content": "在那裡，對所生諸法以捨棄為所緣的狀態與心一境性不散亂"}
+{"id": "151-1381-40-47", "original": "Samādhi iti paṭhamaṃ vipassanā, pacchā samatho. ", "content": "為定，像這樣，毘婆舍那在先(第一)，奢摩他在後，"}
 {"id": "151-1381-48-50", "original": "Tena vuccati–", "content": "以那個被稱為"}
 {"id": "151-1381-51-59", "original": "‘‘ vipassanāpubbaṅgamaṃ samathaṃ bhāvetī’’ ti. ", "content": "「毘婆舍那為先導地修習奢摩他」。"}
-{"id": "151-1381-60-83", "original": "{Bhāvetī}ti catasso bhāvanā– āsevanaṭṭhena bhāvanā… pe… maggo {sañjāyatī}ti kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati. ", "content": "「他修習」：有四種修習：……以熟習義的修習……（中略）「道被產生」：道如何被產生？……（中略）這樣，道被產生。"}
+{"id": "151-1381-60-83", "original": "{Bhāvetī}ti catasso bhāvanā– āsevanaṭṭhena bhāvanā… pe… maggo {sañjāyatī}ti kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati. ", "content": "「他修習」：有四種修習：……以熟習義的修習……（中略）「道被產生」：道如何被產生？……（中略）這樣，道被產生。……"}
 {"id": "151-1381-84-90", "original": "Evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
 {"id": "151-1382-2-16", "original": "Rūpaṃ aniccato anupassanaṭṭhena vipassanā, rūpaṃ dukkhato anupassanaṭṭhena vipassanā, rūpaṃ anattato anupassanaṭṭhena vipassanā. ", "content": "色以隨看義是無常為毘婆舍那；色以隨看義是苦為毘婆舍那；色以隨看義是無我為毘婆舍那，"}
 {"id": "151-1382-17-25", "original": "Tattha jātānaṃ dhammānañca vosaggārammaṇatā cittassa ekaggatā avikkhepo samādhi. ", "content": "在那裡，對所生諸法以捨棄為所緣的狀態與心一境性不散亂為定，"}
@@ -104,7 +104,7 @@
 {"id": "151-1384-11-16", "original": "Soḷasahi ākārehi samathavipassanaṃ yuganaddhaṃ bhāveti. ", "content": "以十六行相奢摩他毘婆舍那雙連地修習："}
 {"id": "151-1384-17-34", "original": "Ārammaṇaṭṭhena gocaraṭṭhena pahānaṭṭhena pariccāgaṭṭhena vuṭṭhānaṭṭhena vivaṭṭanaṭṭhena santaṭṭhena paṇītaṭṭhena vimuttaṭṭhena anāsavaṭṭhena taraṇaṭṭhena animittaṭṭhena appaṇihitaṭṭhena suññataṭṭhena ekarasaṭṭhena anativattanaṭṭhena yuganaddhaṭṭhena. ", "content": "以所緣義、以行境義、以捨斷義、以遍捨義、以上升出來義、以轉回義、以寂靜義、以勝妙義、以解脫義、以無[[avassuto#漏]]義、以度脫義、以無相義、以無願義、以空義、以一味義、以不超越義[與]以雙連的之義。"}
 {"id": "151-1385-2-8", "original": "Kathaṃ ārammaṇaṭṭhena samathavipassanaṃ yuganaddhaṃ bhāveti? ", "content": "如何以所緣義奢摩他毘婆舍那雙連地修習？"}
-{"id": "151-1385-9-22", "original": "Uddhaccaṃ pajahato cittassa ekaggatā avikkhepo samādhi nirodhārammaṇo, avijjaṃ pajahato anupassanaṭṭhena vipassanā nirodhārammaṇā. ", "content": "「當捨斷掉舉時，心一境性不散亂的定為滅為所緣；當捨斷無明時，以隨看義毘婆舍那為{{note|trigger=滅為所緣|text=「滅為所緣」(nirodhārammaṇo)，《顯揚正法》說，瑜伽者(禪者)對各種因敵對者的捨斷而所說的，而這裡，滅就是涅槃(yogino tassa tassa paṭipakkhappahānavasena vuttaṃ. Nirodho cettha nibbānameva.)。若連結本文與註釋的文意，「滅」在奢摩他這邊就是「捨斷掉舉」等「各種敵對者的捨斷」，也就是各種與奢摩他站在對立面(對手)的散亂對治，在毘婆舍那這邊就是「捨斷無明」，無明的捨斷當然就是涅槃，但論師對涅槃的定義沒那麼嚴格，即使證須陀洹果的「滅」三結，也可被說成「涅槃為所緣」，這是四阿含與四部所不曾這樣說的，以那個，說「滅為所緣」比說「涅槃為所緣」佳。}}，"}
+{"id": "151-1385-9-22", "original": "Uddhaccaṃ pajahato cittassa ekaggatā avikkhepo samādhi nirodhārammaṇo, avijjaṃ pajahato anupassanaṭṭhena vipassanā nirodhārammaṇā. ", "content": "「當捨斷掉舉時，心一境性不散亂的定為滅為所緣；當捨斷無明時，以隨看義毘婆舍那為{{note|trigger=滅為所緣|text=「滅為所緣」(nirodhārammaṇo)，《顯揚正法》說，瑜伽者(禪者)對各種因敵對者的捨斷而所說的，而這裡，滅就是涅槃(\nyogino tassa tassa paṭipakkhappahānavasena vuttaṃ. Nirodho cettha nibbānameva.)。若連結本文與註釋的文意，「滅」在奢摩他這邊就是「捨斷掉舉」等「各種敵對者的捨斷」，也就是各種與奢摩他站在對立面(對手)的散亂對治，在毘婆舍那這邊就是「捨斷無明」，無明的捨斷當然就是涅槃，但論師對涅槃的定義沒那麼嚴格，即使證須陀洹果的「滅」三結，也可被說成「涅槃為所緣」，這是四阿含與四部所不曾這樣說的，以那個，說「滅為所緣」比說「涅槃為所緣」佳。}}，"}
 {"id": "151-1385-23-34", "original": "Iti ārammaṇaṭṭhena samathavipassanā ekarasā honti, yuganaddhā honti, aññamaññaṃ nātivattantīti. ", "content": "像這樣，以所緣義奢摩他與毘婆舍那有一味、有雙連的，互相不超越。」"}
 {"id": "151-1385-35-37", "original": "Tena vuccati–", "content": "以那個被稱為"}
 {"id": "151-1385-38-47", "original": "‘‘ ārammaṇaṭṭhena samathavipassanaṃ yuganaddhaṃ bhāvetī’’ ti. ", "content": "「以所緣義奢摩他毘婆舍那雙連地修習」。"}
@@ -186,15 +186,15 @@
 {"id": "151-1401-12-26", "original": "Aniccato manasikaroto obhāso uppajjati, obhāso dhammoti obhāsaṃ āvajjati, tato vikkhepo uddhaccaṃ. ", "content": "當作意為無常的時，生起光亮，他轉向光亮[心想]：「{{note|trigger=光亮是法|text=「光亮是法」(obhāso dhammoti)，《顯揚正法》說，[以為]這光亮是道之法、果之法，而作意那個光亮(ayaṃ obhāso maggadhammo phaladhammoti vā taṃ taṃ obhāsaṃ manasi karoti.)。}}。」從那個因由的散亂(分心)為掉舉，"}
 {"id": "151-1401-27-44", "original": "Tena uddhaccena viggahitamānaso aniccato upaṭṭhānaṃ yathābhūtaṃ nappajānāti, dukkhato upaṭṭhānaṃ yathābhūtaṃ nappajānāti, anattato upaṭṭhānaṃ yathābhūtaṃ nappajānāti. ", "content": "當心意被那個掉舉握持時，他不如實了知現起為無常的，不如實了知現起為苦的，不如實了知現起為無我的，"}
 {"id": "151-1401-45-47", "original": "Tena vuccati–", "content": "以那個被稱為"}
-{"id": "151-1401-48-65", "original": "‘‘ dhammuddhaccaviggahitamānaso hoti so samayo, yaṃ taṃ cittaṃ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati . ", "content": "「心意被對法的掉舉握持，有那個時候：當他內心住立、安靜下來、成為專一的、入定時，他的道被產生」。"}
-{"id": "151-1401-66-88", "original": "Tassa maggo sañjāyatī’’ ti kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati, evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "……道如何被產生？……（中略）這樣，道被產生……這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
+{"id": "151-1401-48-65", "original": "‘‘ dhammuddhaccaviggahitamānaso hoti so samayo, yaṃ taṃ cittaṃ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati . ", "content": "「心意被對法的掉舉握持，有那個時候：當他內心住立、安靜下來、成為專一的、入定時，"}
+{"id": "151-1401-66-88", "original": "Tassa maggo sañjāyatī’’ ti kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati, evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "他的道被產生」。……道如何被產生？……（中略）這樣，道被產生……這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
 {"id": "151-1402-2-38", "original": "Aniccato manasikaroto ñāṇaṃ uppajjati, pīti uppajjati, passaddhi uppajjati, sukhaṃ uppajjati, adhimokkho uppajjati, paggaho uppajjati, upaṭṭhānaṃ uppajjati, upekkhā uppajjati, nikanti uppajjati,‘ nikanti dhammo’ ti nikantiṃ āvajjati. ", "content": "當作意為無常的時，生起智……生起喜……生起[[passaddhi#寧靜]]……生起樂……生起勝解……生起努力……生起現起……生起[[upekkhā#平靜]]……生起欲求，他轉向欲求[心想]：「欲求是法。」"}
 {"id": "151-1402-39-42", "original": "Tato vikkhepo uddhaccaṃ. ", "content": "從那個因由的散亂(分心)為掉舉，"}
 {"id": "151-1402-43-60", "original": "Tena uddhaccena viggahitamānaso aniccato upaṭṭhānaṃ yathābhūtaṃ nappajānāti, dukkhato upaṭṭhānaṃ yathābhūtaṃ nappajānāti, anattato upaṭṭhānaṃ yathābhūtaṃ nappajānāti. ", "content": "當心意被那個掉舉握持時，他不如實了知現起為無常的，不如實了知現起為苦的，不如實了知現起為無我的，"}
 {"id": "151-1402-61-63", "original": "Tena vuccati–", "content": "以那個被稱為"}
-{"id": "151-1402-64-81", "original": "‘‘ dhammuddhaccaviggahitamānaso hoti so samayo, yaṃ taṃ cittaṃ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati. ", "content": "「心意被對法的掉舉握持，有那個時候：當他內心住立、安靜下來、成為專一的、入定時，他的道被產生」。"}
-{"id": "151-1402-82-88", "original": "Tassa maggo sañjāyatī’’ ti. ", "content": null}
-{"id": "151-1402-89-105", "original": "Kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati, evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "……道如何被產生？……（中略）這樣，道被產生……這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
+{"id": "151-1402-64-81", "original": "‘‘ dhammuddhaccaviggahitamānaso hoti so samayo, yaṃ taṃ cittaṃ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati. ", "content": "「心意被對法的掉舉握持，有那個時候：當他內心住立、安靜下來、成為專一的、入定時，"}
+{"id": "151-1402-82-88", "original": "Tassa maggo sañjāyatī’’ ti. ", "content": "他的道被產生」。……"}
+{"id": "151-1402-89-105", "original": "Kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati, evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "道如何被產生？……（中略）這樣，道被產生……這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
 {"id": "151-1403-2-48", "original": "Dukkhato manasikaroto… pe… anattato manasikaroto obhāso uppajjati… pe… ñāṇaṃ uppajjati, pīti uppajjati, passaddhi uppajjati, sukhaṃ uppajjati, adhimokkho uppajjati, paggaho uppajjati, upaṭṭhānaṃ uppajjati, upekkhā uppajjati, nikanti uppajjati,‘ nikanti dhammo’ ti nikantiṃ āvajjati. ", "content": "當作意為苦的時……（中略）當作意為無我的時，生起光亮……（中略）生起智……生起喜……生起寧靜……生起樂……生起勝解……生起努力……生起現起……生起平靜……生起欲求，他轉向欲求[心想]：「欲求是法。」"}
 {"id": "151-1403-49-52", "original": "Tato vikkhepo uddhaccaṃ. ", "content": "從那個因由的散亂(分心)為掉舉，"}
 {"id": "151-1403-53-68", "original": "Tena uddhaccena viggahitamānaso anattato upaṭṭhānaṃ, aniccato upaṭṭhānaṃ, dukkhato upaṭṭhānaṃ yathābhūtaṃ nappajānāti . ", "content": "當心意被那個掉舉握持時，他不如實了知現起為無我的，[不如實了知]現起為無常的，[不如實了知]現起為苦的，"}
@@ -208,8 +208,8 @@
 {"id": "151-1404-110-112", "original": "Tena vuccati–", "content": "以那個被稱為"}
 {"id": "151-1404-113-117", "original": "‘‘ dhammuddhaccaviggahitamānaso hoti. ", "content": "「心意被對法的掉舉握持，"}
 {"id": "151-1404-118-130", "original": "So samayo, yaṃ taṃ cittaṃ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati. ", "content": "有那個時候：當他內心住立、安靜下來、成為專一的、入定時，"}
-{"id": "151-1404-131-137", "original": "Tassa maggo sañjāyatī’’ ti. ", "content": "他的道被產生」。"}
-{"id": "151-1404-138-147", "original": "Kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati. ", "content": "……道如何被產生？……（中略）這樣，道被產生……"}
+{"id": "151-1404-131-137", "original": "Tassa maggo sañjāyatī’’ ti. ", "content": "他的道被產生」。……"}
+{"id": "151-1404-138-147", "original": "Kathaṃ maggo sañjāyati… pe… evaṃ maggo sañjāyati. ", "content": "道如何被產生？……（中略）這樣，道被產生……"}
 {"id": "151-1404-148-154", "original": "Evaṃ saññojanāni pahīyanti, anusayā byantīhonti. ", "content": "這樣，諸結被捨斷，諸煩惱潛在趨勢滅亡。"}
 {"id": "151-1404-155-160", "original": "Evaṃ dhammuddhaccaviggahitaṃ mānasaṃ hoti. ", "content": "這樣，心意被對法的掉舉握持。"}
 {"id": "151-1405-2-5", "original": "7. ", "content": "7."}
@@ -223,5 +223,5 @@
 {"id": "151-1413-2-9", "original": "Vikkhipati na kilissati, bhāvanā parihāyati. ", "content": "他散亂、不染污，修習衰退。"}
 {"id": "151-1414-2-9", "original": "Vikkhipati na kilissati, bhāvanā na parihāyati; ", "content": "他散亂、{{note|trigger=不染污|text=「他散亂、不染污」(Vikkhipati na kilissati)，《顯揚正法》說是「銳利慧者」(tikkhapaññopi)，而前一偈同樣是「他散亂、不染污」解說為「中等慧者」(majjhimapañño)。下一句「心能不散亂、不染污」解說為「極銳利慧者的心」(atitikkhapaññassa cittaṃ)。}}，修習不衰退，"}
 {"id": "151-1415-2-12", "original": "Na ca vikkhipate cittaṃ na kilissati, na cavati cittabhāvanā. ", "content": "心能不散亂、不染污，心的修習不死沒。"}
-{"id": "151-1416-2-19", "original": "Imehi catūhi ṭhānehi cittassa saṅkhepavikkhepaviggahitaṃ[ saṅkhepaṃ vikkhepaṃ viggahitaṃ( syā.)] dasa ṭhāne sampajānātīti. ", "content": "從這四處，有心的{{note|trigger=簡略、散亂被握持|text=「簡略、散亂被握持」(saṅkhepavikkhepaviggahitaṃ)，《顯揚正法》說，「簡略」(saṅkhepa)應該被知為：在此處因散亂與諸污染生起而有心的退縮(黏著)情況(Saṅkhepoti cettha vikkhepassa ceva kilesānañca uppattivasena cittassa līnabhāvo veditabbo)，「散亂」(vikkhepa)指「散亂、不染污」兩處(Vikkhepoti ‘‘vikkhipati na kilissatī’’ti dvīsu ṭhānesu)，是心的掉舉情況(cittassa uddhatabhāvo)，「被握持」(viggahita)則沒解說。這樣，就少了提及「不散亂、不染污」這處。}}，"}
-{"id": "151-1417-2-4", "original": "Yuganaddhakathā niṭṭhitā.", "content": "在十處上，他正知。」雙連的談論終了。"}
+{"id": "151-1416-2-19", "original": "Imehi catūhi ṭhānehi cittassa saṅkhepavikkhepaviggahitaṃ[ saṅkhepaṃ vikkhepaṃ viggahitaṃ( syā.)] dasa ṭhāne sampajānātīti. ", "content": "從這四處，有心的{{note|trigger=簡略、散亂被握持|text=「簡略、散亂被握持」(saṅkhepavikkhepaviggahitaṃ)，《顯揚正法》說，「簡略」(saṅkhepa)應該被知為：在此處因散亂與諸污染生起而有心的退縮(黏著)情況(Saṅkhepoti cettha vikkhepassa ceva kilesānañca uppattivasena cittassa līnabhāvo veditabbo)，「散亂」(vikkhepa)指「散亂、不染污」兩處(Vikkhepoti ‘‘vikkhipati na kilissatī’’ti dvīsu ṭhānesu)，是心的掉舉情況(cittassa uddhatabhāvo)，「被握持」(viggahita)則沒解說。這樣，就少了提及「不散亂、不染污」這處。}}，\n在十處上，他正知。」"}
+{"id": "151-1417-2-4", "original": "Yuganaddhakathā niṭṭhitā.", "content": "雙連的談論終了。"}

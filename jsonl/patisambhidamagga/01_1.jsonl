@@ -77,7 +77,7 @@
 {"id": "151-77-2-7", "original": "72. Sabbaññutañāṇaṃ. ", "content": "72.一切知者智。"}
 {"id": "151-78-2-8", "original": "73. Anāvaraṇañāṇaṃ . ", "content": "73.無障礙智。"}
 {"id": "151-79-2-5", "original": "Imāni tesattati ñāṇāni. ", "content": "這些為七十三智，"}
-{"id": "151-79-6-12", "original": "Imesaṃ tesattatiyā ñāṇānaṃ sattasaṭṭhi ñāṇāni sāvakasādhāraṇāni; ", "content": "這七十三智中的六十七智為與聲聞共智；"}
+{"id": "151-79-6-12", "original": "Imesaṃ tesattatiyā ñāṇānaṃ sattasaṭṭhi ñāṇāni sāvakasādhāraṇāni; ", "content": "這七十三智中的六十七智為與聲聞共智，"}
 {"id": "151-79-13-17", "original": "cha ñāṇāni asādhāraṇāni sāvakehi. ", "content": "六智為與聲聞不共智。"}
 {"id": "151-80-2-4", "original": "Mātikā niṭṭhitā.", "content": "本母終了。"}
 {"id": "151-81-2-4", "original": "1 . Ñāṇakathā", "content": "1.智的談論"}
@@ -125,7 +125,7 @@
 {"id": "151-102-105-107", "original": "dhammā abhiññeyyā; ", "content": "法應該被證知；"}
 {"id": "151-102-108-113", "original": "manoviññāṇaṃ abhiññeyyaṃ, manosamphasso abhiññeyyo; ", "content": "[[manodhātu#意識]]應該被證知；意觸應該被證知；"}
 {"id": "151-102-114-127", "original": "yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi abhiññeyyaṃ.", "content": "又凡以這意觸為緣生起感受的樂，或苦，或不苦不樂，那也應該被證知。"}
-{"id": "151-102-128-129", "original": "’’ ", "content": null}
+{"id": "151-102-128-129", "original": "’’ ", "content": ""}
 {"id": "151-103-2-4", "original": "Rūpaṃ abhiññeyyaṃ; ", "content": "色應該被證知；"}
 {"id": "151-103-5-7", "original": "vedanā abhiññeyyā; ", "content": "受應該被證知；"}
 {"id": "151-103-8-10", "original": "saññā abhiññeyyā; ", "content": "想應該被證知；"}
@@ -154,7 +154,7 @@
 {"id": "151-104-63-65", "original": "ghānasamphasso abhiññeyyo; ", "content": "鼻觸應該被證知；"}
 {"id": "151-104-66-68", "original": "jivhāsamphasso abhiññeyyo; ", "content": "舌觸應該被證知；"}
 {"id": "151-104-69-71", "original": "kāyasamphasso abhiññeyyo; ", "content": "身觸應該被證知；"}
-{"id": "151-104-72-74", "original": "manosamphasso abhiññeyyo; ", "content": "意觸應該被證知；"}
+{"id": "151-104-72-74", "original": "manosamphasso abhiññeyyo; ", "content": "意觸應該被證知。"}
 {"id": "151-104-75-78", "original": "cakkhusamphassajā vedanā abhiññeyyā; ", "content": "眼觸所生受應該被證知；"}
 {"id": "151-104-79-82", "original": "sotasamphassajā vedanā abhiññeyyā; ", "content": "耳觸所生受應該被證知；"}
 {"id": "151-104-83-87", "original": "ghānasamphassajā vedanā abhiññeyyā ; ", "content": "鼻觸所生受應該被證知；"}
@@ -333,11 +333,11 @@
 {"id": "151-114-23-25", "original": "rūpasamudayo abhiññeyyo; ", "content": "色集應該被證知；"}
 {"id": "151-114-26-28", "original": "rūpanirodho abhiññeyyo; ", "content": "色滅應該被證知；"}
 {"id": "151-114-29-32", "original": "rūpanirodhagāminī paṭipadā abhiññeyyā. ", "content": "導向色滅道跡應該被證知。"}
-{"id": "151-114-33-50", "original": "Vedanā abhiññeyyā… pe… saññā abhiññeyyā… pe… saṅkhārā abhiññeyyā… pe… viññāṇaṃ abhiññeyyaṃ. ", "content": "受應該被證知……（中略）想應該被證知……（中略）諸行應該被證知……（中略）識應該被證知……（中略）眼應該被證知……（中略）老死應該被證知；"}
-{"id": "151-114-51-58", "original": "Cakkhu abhiññeyyaṃ… pe… jarāmaraṇaṃ abhiññeyyaṃ; ", "content": "老死集應該被證知；"}
-{"id": "151-114-59-61", "original": "jarāmaraṇasamudayo abhiññeyyo; ", "content": "老死滅應該被證知；"}
-{"id": "151-114-62-64", "original": "jarāmaraṇanirodho abhiññeyyo; ", "content": "導向老死滅道跡應該被證知。"}
-{"id": "151-114-65-68", "original": "jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā. ", "content": null}
+{"id": "151-114-33-50", "original": "Vedanā abhiññeyyā… pe… saññā abhiññeyyā… pe… saṅkhārā abhiññeyyā… pe… viññāṇaṃ abhiññeyyaṃ. ", "content": "受應該被證知……（中略）想應該被證知……（中略）諸行應該被證知……（中略）識應該被證知……（中略）"}
+{"id": "151-114-51-58", "original": "Cakkhu abhiññeyyaṃ… pe… jarāmaraṇaṃ abhiññeyyaṃ; ", "content": "眼應該被證知……（中略）老死應該被證知；"}
+{"id": "151-114-59-61", "original": "jarāmaraṇasamudayo abhiññeyyo; ", "content": "老死集應該被證知；"}
+{"id": "151-114-62-64", "original": "jarāmaraṇanirodho abhiññeyyo; ", "content": "老死滅應該被證知；"}
+{"id": "151-114-65-68", "original": "jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā. ", "content": "導向老死滅道跡應該被證知。"}
 {"id": "151-115-2-5", "original": "Dukkhassa pariññaṭṭho abhiññeyyo; ", "content": "苦的遍知義應該被證知；"}
 {"id": "151-115-6-10", "original": "dukkhasamudayassa pahānaṭṭho abhiññeyyo; ", "content": "苦集的捨斷義應該被證知；"}
 {"id": "151-115-11-14", "original": "dukkhanirodhassa sacchikiriyaṭṭho abhiññeyyo; ", "content": "苦滅的作證義應該被證知；"}
@@ -431,7 +431,7 @@
 {"id": "151-120-2-8", "original": "10. Uppādo abhiññeyyo; ", "content": "10.生起應該被證知；"}
 {"id": "151-120-9-11", "original": "pavattaṃ abhiññeyyaṃ; ", "content": "流轉[生死]應該被證知；"}
 {"id": "151-120-12-14", "original": "nimittaṃ abhiññeyyaṃ; ", "content": "相應該被證知；"}
-{"id": "151-120-15-25", "original": "āyūhanā[ āyuhanā( syā.) evamuparipi] abhiññeyyā; ", "content": "{{note|trigger=堆積|text=「堆積」(āyūhanā)，《顯揚正法》以「未來結生成因的業」(āyatiṃ paṭisandhihetubhūtaṃ kammaṃ)解說，並以「蘊的生出」(khandhānaṃ nibbattanaṃ)解說「生出」(nibbatti)，以「已進入或已往生；這樣被稱為果報的流轉」(samāpannassa vā upapannassa vā''ti (paṭi. ma. 1.72) evaṃ vuttā vipākapavatti)解說「再生」(upapatti)，這樣整段讀起來像說此生到來生，那麼前面的「相」(nimittaṃ)就比較像是指「趣相」(gatinimitta)，但《顯揚正法》卻以「一切行的相，因為像瑜伽行者(禪者)的行有形狀現起」(sabbampi saṅkhāranimittaṃ. Yogāvacarassa hi saṅkhārā sasaṇṭhānā viya upaṭṭhahanti)解說。}}應該被證知；"}
+{"id": "151-120-15-25", "original": "āyūhanā[ āyuhanā( syā.) evamuparipi] abhiññeyyā; ", "content": "{{note|trigger=堆積|text=「堆積」(āyūhanā)，《顯揚正法》以「未來結生成因的業」(āyatiṃ paṭisandhihetubhūtaṃ kammaṃ)解說，並以「蘊的生出」(khandhānaṃ nibbattanaṃ)解說「生出」(nibbatti)，以「已進入或已往生；這樣被稱為果報的流轉」(samāpannassa vā upapannassa vā’’ti (paṭi. ma. 1.72) evaṃ vuttā vipākapavatti)解說「再生」(upapatti)，這樣整段讀起來像說此生到來生，那麼前面的「相」(nimittaṃ)就比較像是指「趣相」(gatinimitta)，但《顯揚正法》卻以「一切行的相，因為像瑜伽行者(禪者)的行有形狀現起」(sabbampi saṅkhāranimittaṃ. Yogāvacarassa hi saṅkhārā sasaṇṭhānā viya upaṭṭhahanti)解說。}}應該被證知；"}
 {"id": "151-120-26-28", "original": "paṭisandhi abhiññeyyā; ", "content": "結生應該被證知；"}
 {"id": "151-120-29-31", "original": "gati abhiññeyyā; ", "content": "趣[處]應該被證知；"}
 {"id": "151-120-32-34", "original": "nibbatti abhiññeyyā; ", "content": "生出應該被證知；"}

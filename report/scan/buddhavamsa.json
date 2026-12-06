@@ -1,0 +1,626 @@
+[
+ {
+  "page": "1.html",
+  "han": 2780,
+  "zh_lines": 251,
+  "pa_lines": 251,
+  "pa_latin": 7159,
+  "head": [
+   "對那位世尊、阿羅漢、遍正覺者禮敬",
+   "小部",
+   "佛種姓經典",
+   "1.寶物經行處章"
+  ],
+  "br": 251,
+  "unused_defs": 1,
+  "terms": 5,
+  "locals": 0,
+  "zh_nums": 82,
+  "pa_nums": 82,
+  "paren_lines": 7,
+  "issues": {}
+ },
+ {
+  "page": "2.html",
+  "han": 5878,
+  "zh_lines": 574,
+  "pa_lines": 575,
+  "pa_latin": 15207,
+  "head": [
+   "2.蘇昧達的願求說",
+   "「1.",
+   "在四阿僧祇，又十萬劫時，",
+   "名為阿麼樂(不死的)城：被認為美麗的、悅意的。"
+  ],
+  "br": 574,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 188,
+  "pa_nums": 188,
+  "paren_lines": 24,
+  "issues": {}
+ },
+ {
+  "page": "3.html",
+  "han": 848,
+  "zh_lines": 95,
+  "pa_lines": 95,
+  "pa_latin": 2458,
+  "head": [
+   "3.燃燈佛種性",
+   "「1.",
+   "那時他們款待，包括僧團、世間的導師後，",
+   "歸依那位，燃燈大師。"
+  ],
+  "br": 95,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 32,
+  "pa_nums": 32,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "4.html",
+  "han": 1113,
+  "zh_lines": 119,
+  "pa_lines": 118,
+  "pa_latin": 2987,
+  "head": [
+   "4.憍陳如佛種姓",
+   "「1.",
+   "燃燈的隨後者，是名為憍陳如導師：",
+   "無邊威光者、無邊名聲者，不能被衡量的難接近者，"
+  ],
+  "br": 119,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 39,
+  "pa_nums": 39,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "5.html",
+  "han": 901,
+  "zh_lines": 98,
+  "pa_lines": 98,
+  "pa_latin": 2481,
+  "head": [
+   "5.吉祥佛種姓",
+   "「1.",
+   "憍陳如的隨後者，是名為吉祥導師，",
+   "在世間中破壞黑暗後，高舉法的火炬。"
+  ],
+  "br": 98,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 33,
+  "pa_nums": 33,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "6.html",
+  "han": 966,
+  "zh_lines": 103,
+  "pa_lines": 103,
+  "pa_latin": 2612,
+  "head": [
+   "6.善意佛種姓",
+   "「1.",
+   "吉祥的隨後者，是名為善意導師：",
+   "以一切法為無等同者，一切眾生最上者。"
+  ],
+  "br": 103,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 35,
+  "pa_nums": 35,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "7.html",
+  "han": 836,
+  "zh_lines": 89,
+  "pa_lines": 89,
+  "pa_latin": 2265,
+  "head": [
+   "7.雷瓦達佛種姓",
+   "「1.",
+   "善意的隨後者，是名為雷瓦達導師：",
+   "無類似的、無雙的，無可比的、最上的勝者。"
+  ],
+  "br": 89,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 30,
+  "pa_nums": 30,
+  "paren_lines": 7,
+  "issues": {}
+ },
+ {
+  "page": "8.html",
+  "han": 840,
+  "zh_lines": 91,
+  "pa_lines": 91,
+  "pa_latin": 2262,
+  "head": [
+   "8.輝耀佛種姓",
+   "「1.",
+   "雷瓦達的隨後者，是名為輝耀導師：",
+   "入定者、心寂靜者，無等同者、無與倫比者。"
+  ],
+  "br": 91,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 31,
+  "pa_nums": 31,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "9.html",
+  "han": 875,
+  "zh_lines": 88,
+  "pa_lines": 88,
+  "pa_latin": 2207,
+  "head": [
+   "9.阿諾瑪達辛佛種姓",
+   "「1.",
+   "輝耀的隨後者，正覺者、兩足最上者，",
+   "是阿諾瑪達辛(非最下的看見者)無量名聲者，強大的難超越者。"
+  ],
+  "br": 88,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 30,
+  "pa_nums": 30,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "10.html",
+  "han": 795,
+  "zh_lines": 88,
+  "pa_lines": 88,
+  "pa_latin": 2167,
+  "head": [
+   "10.帕度麼佛種姓",
+   "「1.",
+   "阿諾瑪達辛的隨後者，正覺者、兩足最上者，",
+   "是以帕度麼(紅蓮)名字為名的，無等同者、無與倫比者。"
+  ],
+  "br": 88,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 30,
+  "pa_nums": 30,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "11.html",
+  "han": 934,
+  "zh_lines": 101,
+  "pa_lines": 100,
+  "pa_latin": 2491,
+  "head": [
+   "11.那樂得佛種姓",
+   "「1.",
+   "帕度麼的隨後者，正覺者、兩足最上者，",
+   "是以那樂得名字為名的，無等同者、無與倫比者。"
+  ],
+  "br": 101,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 34,
+  "pa_nums": 34,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "12.html",
+  "han": 906,
+  "zh_lines": 94,
+  "pa_lines": 94,
+  "pa_latin": 2396,
+  "head": [
+   "12.帕度鬱多羅佛種姓",
+   "「1.",
+   "那樂得的隨後者，正覺者、兩足最上者，",
+   "是名為帕度鬱多羅(紅蓮更上者)勝者，不攪動者、如海洋者。"
+  ],
+  "br": 94,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 32,
+  "pa_nums": 32,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "13.html",
+  "han": 873,
+  "zh_lines": 95,
+  "pa_lines": 94,
+  "pa_latin": 2339,
+  "head": [
+   "13.蘇昧達佛種姓",
+   "「1.",
+   "帕度鬱多羅的隨後者，是名為蘇昧達(極聰明者)導師，",
+   "難接近者、猛烈威力者，一切世間最上的牟尼。"
+  ],
+  "br": 95,
+  "unused_defs": 1,
+  "terms": 2,
+  "locals": 0,
+  "zh_nums": 32,
+  "pa_nums": 32,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "14.html",
+  "han": 1029,
+  "zh_lines": 109,
+  "pa_lines": 109,
+  "pa_latin": 2830,
+  "head": [
+   "14.善生佛種姓",
+   "「1.",
+   "就在那裡在精好劫(醍醐劫)時，名為善生的導師，",
+   "有獅子顎、牛王肩，是不能被衡量者、難接近者。"
+  ],
+  "br": 109,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 37,
+  "pa_nums": 37,
+  "paren_lines": 5,
+  "issues": {}
+ },
+ {
+  "page": "15.html",
+  "han": 751,
+  "zh_lines": 83,
+  "pa_lines": 82,
+  "pa_latin": 2062,
+  "head": [
+   "15.皮亞達西佛種姓",
+   "「1.",
+   "善生的隨後者，正覺者、世間的導師，",
+   "是難接近的、無完全相等的，皮亞達西(可愛看見者)大仙。"
+  ],
+  "br": 83,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 28,
+  "pa_nums": 28,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "16.html",
+  "han": 752,
+  "zh_lines": 80,
+  "pa_lines": 79,
+  "pa_latin": 2002,
+  "head": [
+   "16.阿大達西佛種姓",
+   "「1.",
+   "就在那裡在精好劫(醍醐劫)時，阿大達西(義理看見者)大名聲者，",
+   "破壞大黑暗後，成為最上正覺到達者。"
+  ],
+  "br": 80,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 27,
+  "pa_nums": 27,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "17.html",
+  "han": 736,
+  "zh_lines": 77,
+  "pa_lines": 76,
+  "pa_latin": 1955,
+  "head": [
+   "17.達摩達西佛種姓",
+   "「1.",
+   "就在那裡在精好劫(醍醐劫)時，達摩達西(法看見者)大名聲者，",
+   "破壞闇、黑暗後，在包括天的[世間]中極照耀。"
+  ],
+  "br": 77,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 26,
+  "pa_nums": 26,
+  "paren_lines": 8,
+  "issues": {}
+ },
+ {
+  "page": "18.html",
+  "han": 703,
+  "zh_lines": 74,
+  "pa_lines": 73,
+  "pa_latin": 1858,
+  "head": [
+   "18.悉達多佛種姓",
+   "「1.",
+   "達摩達西的隨後者，是名為悉達多導師，",
+   "破壞一切黑暗後，如上升的太陽。"
+  ],
+  "br": 74,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "19.html",
+  "han": 813,
+  "zh_lines": 85,
+  "pa_lines": 85,
+  "pa_latin": 2133,
+  "head": [
+   "19.低舍佛種姓",
+   "「1.",
+   "悉達多的隨後者，無等同者、無與倫比者，",
+   "無邊威光者、無邊名聲者，是低舍世間最高的導師。"
+  ],
+  "br": 85,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 29,
+  "pa_nums": 29,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "20.html",
+  "han": 697,
+  "zh_lines": 77,
+  "pa_lines": 76,
+  "pa_latin": 1900,
+  "head": [
+   "20.弗沙佛種姓",
+   "「1.",
+   "就在那裡在精好劫(醍醐劫)時，有無上的大師，",
+   "無比的、無完全相等的，弗沙世間最高的導師。"
+  ],
+  "br": 77,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 26,
+  "pa_nums": 26,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "21.html",
+  "han": 1109,
+  "zh_lines": 116,
+  "pa_lines": 116,
+  "pa_latin": 2990,
+  "head": [
+   "21.毘婆尸佛種姓",
+   "「1.",
+   "而弗沙的隨後者，正覺者、兩足最上者，",
+   "以毘婆尸(有毘婆舍那者)名字為名，有眼者在世間出現。"
+  ],
+  "br": 116,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 38,
+  "pa_nums": 38,
+  "paren_lines": 7,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "一切行相說者的，近因施與者(佛?)的[法]聽聞後，"
+   ]
+  }
+ },
+ {
+  "page": "22.html",
+  "han": 792,
+  "zh_lines": 86,
+  "pa_lines": 85,
+  "pa_latin": 2195,
+  "head": [
+   "22.尸棄佛種姓",
+   "「1.",
+   "毘婆尸的隨後者，正覺者、兩足最上者，",
+   "是名為尸棄勝者，無等同者、無與倫比者。"
+  ],
+  "br": 86,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 29,
+  "pa_nums": 29,
+  "paren_lines": 6,
+  "issues": {}
+ },
+ {
+  "page": "23.html",
+  "han": 870,
+  "zh_lines": 93,
+  "pa_lines": 92,
+  "pa_latin": 2351,
+  "head": [
+   "23.毘舍浮佛種姓",
+   "「1.",
+   "就在那裡在精好劫(醍醐劫)時，無等同者、無與倫比者，",
+   "以毘舍浮名字為名，導師在世間出現。"
+  ],
+  "br": 93,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 31,
+  "pa_nums": 31,
+  "paren_lines": 5,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "名為有名聲(有雨?)者，是毘舍浮大仙的母親。"
+   ]
+  }
+ },
+ {
+  "page": "24.html",
+  "han": 776,
+  "zh_lines": 83,
+  "pa_lines": 82,
+  "pa_latin": 2104,
+  "head": [
+   "24.拘留孫佛種姓",
+   "「1.",
+   "毘舍浮的隨後者，正覺者、兩足最上者，",
+   "以拘留孫名字為名，不能被衡量的難接近者，"
+  ],
+  "br": 83,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 28,
+  "pa_nums": 28,
+  "paren_lines": 4,
+  "issues": {}
+ },
+ {
+  "page": "25.html",
+  "han": 825,
+  "zh_lines": 89,
+  "pa_lines": 88,
+  "pa_latin": 2236,
+  "head": [
+   "25.拘那含佛種姓",
+   "「1.",
+   "拘留孫的隨後者，正覺者、兩足最上者，",
+   "以拘留孫名字為名，世間最勝者、人中之牛王，"
+  ],
+  "br": 89,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 30,
+  "pa_nums": 30,
+  "paren_lines": 3,
+  "issues": {}
+ },
+ {
+  "page": "26.html",
+  "han": 1512,
+  "zh_lines": 160,
+  "pa_lines": 159,
+  "pa_latin": 4080,
+  "head": [
+   "26.迦葉佛種姓",
+   "「1.",
+   "拘那含的隨後者，正覺者、兩足最上者，",
+   "以迦葉姓為名，法王、帶來光明者。"
+  ],
+  "br": 160,
+  "unused_defs": 1,
+  "terms": 1,
+  "locals": 0,
+  "zh_nums": 52,
+  "pa_nums": 52,
+  "paren_lines": 4,
+  "issues": {
+   "punct": [
+    "1 行 {'?': 1}",
+    "給與念板，銳利的智戟(?)後，"
+   ]
+  }
+ },
+ {
+  "page": "27.html",
+  "han": 739,
+  "zh_lines": 77,
+  "pa_lines": 76,
+  "pa_latin": 1972,
+  "head": [
+   "27.喬達摩佛種姓",
+   "「1.",
+   "現在我是正覺者，釋迦族的增大者-喬達摩，",
+   "勤奮努力後，成為最上正覺到達者。"
+  ],
+  "br": 77,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 25,
+  "pa_nums": 25,
+  "paren_lines": 2,
+  "issues": {}
+ },
+ {
+  "page": "28.html",
+  "han": 617,
+  "zh_lines": 63,
+  "pa_lines": 63,
+  "pa_latin": 1558,
+  "head": [
+   "28.種種佛章",
+   "「1.",
+   "從此在不能被衡量的劫時，有四位指導者：",
+   "作渴愛者、作智慧者，還有作歸依者，"
+  ],
+  "br": 63,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 21,
+  "pa_nums": 21,
+  "paren_lines": 0,
+  "issues": {}
+ },
+ {
+  "page": "29.html",
+  "han": 566,
+  "zh_lines": 57,
+  "pa_lines": 57,
+  "pa_latin": 1407,
+  "head": [
+   "29.遺骨的分配說",
+   "「1.",
+   "大喬達摩勝者，在拘尸那羅被熄滅，",
+   "遺骨被廣傳：從各個地方。"
+  ],
+  "br": 57,
+  "unused_defs": 1,
+  "terms": 0,
+  "locals": 0,
+  "zh_nums": 19,
+  "pa_nums": 19,
+  "paren_lines": 4,
+  "issues": {}
+ }
+]

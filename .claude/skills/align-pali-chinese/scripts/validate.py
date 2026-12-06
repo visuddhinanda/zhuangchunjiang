@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Full 11-point validation for Pali-Chinese alignment output.
+Full 9-point validation for Pali-Chinese alignment output.
 
 Usage:
     python validate.py <pali_jsonl> <chinese_txt> <output_jsonl>
@@ -47,9 +47,9 @@ def main():
         try:
             o = json.loads(l)
             ids_out.append(o["id"])
-            if set(o.keys()) != {"id", "chinese"}:
+            if set(o.keys()) not in ({"id", "content"}, {"id", "original", "content"}):
                 extra_keys.append((i, o["id"]))
-            c = o.get("chinese")
+            c = o.get("content")
             if c is None:
                 nulls += 1
             elif c == "":
@@ -62,7 +62,7 @@ def main():
 
     # Concatenated Chinese text
     all_zh = "".join(
-        (json.loads(l).get("chinese") or "") for l in out_lines
+        (json.loads(l).get("content") or "") for l in out_lines
     )
 
     # Check 1: legal JSONL
@@ -85,7 +85,7 @@ def main():
 
     # Check 3: field schema
     if not extra_keys:
-        print(f"3. Field schema:     PASS  (only {{id, chinese}})")
+        print(f"3. Field schema:     PASS  (only {{id, content}} or {{id, original, content}})")
     else:
         print(f"3. Field schema:     FAIL  ({len(extra_keys)} entries with extra/missing keys)")
         for i, pid in extra_keys[:5]:
@@ -170,7 +170,7 @@ def main():
             o = json.loads(l)
         except Exception:
             continue
-        c = o.get("chinese", "") or ""
+        c = o.get("content", "") or ""
         if not c:
             continue
         if re.search(r"[一-鿿]:[一-鿿、-〿「『]", c):
