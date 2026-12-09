@@ -1,0 +1,6 @@
+句 1-18：错误 0 []
+  复查失败（第 1 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"2d49f965-4bb9-4
+  复查失败（第 2 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"606acd71-fb78-4
+  复查失败（第 3 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"72fc184b-5f94-4
+检查第 1 轮：0 处
+句 18 省略 [('171-1723-68-69', '經末序號無譯文')] 字符一致 True 待人工 0 未复查 ['1-18'] 用时 22s {'in': 9559, 'out': 849, 'usd': 0.0516672}

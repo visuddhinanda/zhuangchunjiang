@@ -112,6 +112,7 @@ id = `book-paragraph-word_begin-word_end`。数据库 PostgreSQL，用 `pali_tex
 - `/align-fix`：读 md 残差 → 用上下文定位 → 改 `align/` → 重跑该行 `-m`。
 - `/validate-alignment`：跑 validate.py。
 - `SKILL.md`：三步流程与约束；`settings.json`：改 .py 后自动 black。
+- **现行**：`scripts/cut_align.py`（切点方案：Python 切片、Opus 只出切点、校验回切、另起检查；拒答/异常重试 4 次，检查失败记 `unreviewed` 不判失败；报告 `upload/report/<书>_<名>.json`）。整书用 `scripts/run_book.py <书> --jobs 4`：`-sp` → `-ex` → 并行对齐（跳过已有 align）→ 按 para_map 行号逐个 `-m`；日志 `upload/log/`。
 
 ## 7. 合并 `-m`：`merge/__init__.py`
 
@@ -151,6 +152,8 @@ id = `book-paragraph-word_begin-word_end`。数据库 PostgreSQL，用 `pali_tex
 - 单文件最大：milinda/026 共 34,203 字；patisambhidamagga/05 共 758 句。
 - "字符一致"只证明没丢字，不证明语义对得准；四本均未做语义验收。
 
+- **2026-12-09**：第二批 18 部 5,065 文件、165,676 句全部对齐，字符一致 5,065/5,065；详见 plan.md 第 3 节。
+
 ## 11. 已知数据问题
 
 1. **dn2**：`chunk/dn2/para_map.jsonl` 第 10 行 `16_5` 应为 `16_6`（585–662）。16_6 未进总表，报告是旧格式；内容字符一致。[实测]
@@ -179,3 +182,7 @@ id = `book-paragraph-word_begin-word_end`。数据库 PostgreSQL，用 `pali_tex
 - 2026-12-02 对齐用切点方案，模型 Opus（Sonnet 试过，错误较多）；上传固定 Opus 署名（脚本自取身份，不写共用凭据）；已上传部分的署名不改。
 - 2026-12-03 Ps10 源 txt 末尾混入的巴利文经用户同意删去（汉文不动），已对齐上传。
 - 2026-12-03 汉文尾段「參考：」「摘記：」「附註：」（译者研读笔记，巴利无对应）及日期行直接删掉，在提取脚本里处理。
+- 2026-12-06 提取与映射改用共用解析器 `src/dahlia/htmltext.py`（只按 div 计深度；修 `<aonmouseover`；`<a>` 不配对不影响）。旧书 364 页回归：除删去的尾段外逐字相同；Ps10 旧解析器把两个术语并成一个（已上传版本的标记有误，汉字无误）。
+- 2026-12-06 `-ex` 不再覆盖 chunk 下已有的 txt/jsonl/para_map；`-sp` 去网站经题前缀、开头比对忽略数字、用下一页开头校正终点、跨卷（download 配置 book_ids）。
+- 2026-12-03 此后各书只对齐、不上传，全部做完再定；其余工作自主完成，难处理的跳过，最后统一报告。
+- 2026-12-09 第二批对齐完成（约 $570）。待定：是否上传、待人工 99 句、Ps10 标记、3 个方括号词头、原有 4 条术语。

@@ -1,0 +1,39 @@
+00:20:30 [I] extract: corpus=jataka start=None end=None
+00:20:30 [I] glossary 已加载，共 998 条
+00:20:30 [I] 待提取 11 个文件（start=None end=None）
+00:20:30 [I]   注释替换：note 6 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 1.jsonl（173 句）
+00:20:30 [I]   已写入 → 1.txt（2583 字符）
+00:20:30 [I]   注释替换：note 2 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 2.jsonl（168 句）
+00:20:30 [I]   已写入 → 2.txt（2436 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 3.jsonl（169 句）
+00:20:30 [I]   已写入 → 3.txt（2509 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 4.jsonl（168 句）
+00:20:30 [I]   已写入 → 4.txt（2515 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 5.jsonl（172 句）
+00:20:30 [I]   已写入 → 5.txt（2546 字符）
+00:20:30 [I]   注释替换：note 2 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 6.jsonl（180 句）
+00:20:30 [I]   已写入 → 6.txt（2832 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 7.jsonl（176 句）
+00:20:30 [I]   已写入 → 7.txt（2601 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 8.jsonl（181 句）
+00:20:30 [I]   已写入 → 8.txt（2722 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 9.jsonl（175 句）
+00:20:30 [I]   已写入 → 9.txt（2788 字符）
+00:20:30 [I]   注释替换：note 2 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 10.jsonl（179 句）
+00:20:30 [I]   已写入 → 10.txt（2842 字符）
+00:20:30 [I]   注释替换：note 1 处，local 0 处
+00:20:30 [I]   巴利文 chunk 已写入 → 11.jsonl（117 句）
+00:20:30 [I]   已写入 → 11.txt（1346 字符）
+00:20:30 [I] para_map.jsonl 补入 11 条 → /mnt/visuddhinanda/workspace/zhuangchunjiang/chunk/jataka/para_map.jsonl
+00:20:30 [I] 提取完成：写入 11，跳过（已有）0
+00:20:30 [I] done.

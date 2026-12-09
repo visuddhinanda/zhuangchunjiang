@@ -41,14 +41,22 @@ CORPUS_CONFIG = {
         "book_id": 93,
         "n_digits": 2,
     },
+    "dn3": {
+        # DN 第三卷 24–34 经，html/dn3 是从 html/dn 分出的
+        "url_template": "https://agama.buddhason.org/DN/DN{n}.htm",
+        "book_id": 95,
+        "n_digits": 2,
+    },
     "mn": {
         "url_template": "https://agama.buddhason.org/MN/MN{n}.htm",
         "book_id": 164,
+        "book_ids": [164, 165, 166],
         "n_digits": 3,
     },
     "sn": {
         "url_template": "https://agama.buddhason.org/SN/SN{n}.htm",
         "book_id": 167,
+        "book_ids": [167, 168, 169, 170, 171],
         "n_digits": 4,
     },
     "an": {
@@ -137,6 +145,7 @@ CORPUS_CONFIG = {
     "nidesa": {
         "url_template": "https://agama.buddhason.org/Ni/Ni{n}.htm",
         "book_id": 149,
+        "book_ids": [149, 150],
         "n_digits": 0,  # 不补零，原本就是 1, 2, 3...
     },
     "suttanipata": {

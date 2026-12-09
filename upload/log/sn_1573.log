@@ -1,0 +1,6 @@
+句 1-28：错误 0 []
+  复查失败（第 1 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"cbaa08b3-4430-4
+  复查失败（第 2 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"c7eeed93-97ce-4
+  复查失败（第 3 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"1cb7002d-394a-4
+检查第 1 轮：0 处
+句 28 省略 [('171-1727-59-60', '結句編號未譯')] 字符一致 True 待人工 0 未复查 ['1-28'] 用时 25s {'in': 9866, 'out': 1087, 'usd': 0.058883200000000004}

@@ -82,15 +82,24 @@ def prompt(pali, frags, errors=None, prev=None, last=True, after=(), note=""):
     return s
 
 
-def call(text, model):
-    r = subprocess.run(
-        ["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", "--no-session-persistence"],
-        input=text, capture_output=True, text=True, timeout=1500, cwd="/tmp",
-    )
-    if r.returncode:
-        raise RuntimeError((r.stderr or r.stdout)[:400])
-    d = json.loads(r.stdout)
-    return d["result"], d
+def call(text, model, tries=4):
+    """调模型；拒答（refusal）或出错时重试，拒答多为随机误判。"""
+    for k in range(tries):
+        r = subprocess.run(
+            ["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", "--no-session-persistence"],
+            input=text, capture_output=True, text=True, timeout=1500, cwd="/tmp",
+        )
+        if not r.returncode:
+            d = json.loads(r.stdout)
+            return d["result"], d
+        why = (r.stderr or r.stdout)[:400]
+        print(f"  模型调用失败（第 {k + 1} 次）：{'拒答' if 'refusal' in why else why[:120]}", flush=True)
+        try:
+            USAGE["usd"] += json.loads(r.stdout).get("total_cost_usd", 0)
+        except Exception:
+            pass
+        time.sleep(5)
+    raise RuntimeError(why)
 
 
 vis = lambda s: re.sub(r"\s+", "", s)
@@ -167,6 +176,7 @@ def apply(pali, frags, reply, last=True):
 
 
 USAGE = {"in": 0, "out": 0, "usd": 0.0}
+UNREVIEWED = []  # 复查失败、未复查的句段
 
 
 def solve(pali, text, model, retries, last=True, after=(), note=""):
@@ -203,7 +213,7 @@ def main():
     ap.add_argument("txt")
     ap.add_argument("out")
     ap.add_argument("--model", default="opus")
-    ap.add_argument("--retries", type=int, default=2)
+    ap.add_argument("--retries", type=int, default=3)
     ap.add_argument("--batch", type=int, default=100)
     ap.add_argument("--no-review", action="store_true")
     a = ap.parse_args()
@@ -237,7 +247,15 @@ def main():
             rows = [{"id": r["id"], "original": r["content"], "content": c} for r, c in zip(pali, contents)]
             found = {}
             for s in range(0, n, 150):
-                x, usd = check_align.check(rows[max(0, s - 2) : s + 152], a.model)
+                for k in range(3):
+                    try:
+                        x, usd = check_align.check(rows[max(0, s - 2) : s + 152], a.model)
+                        break
+                    except Exception as e:  # 复查输出无法解析或拒答：重试，仍失败则这段不复查
+                        print(f"  复查失败（第 {k + 1} 次）：{str(e)[:80]}", flush=True)
+                else:
+                    UNREVIEWED.append(f"{s + 1}-{min(n, s + 150)}")
+                    continue
                 USAGE["usd"] += usd
                 found.update({i["id"]: i for i in x})
             return found
@@ -276,8 +294,8 @@ def main():
         rep.mkdir(parents=True, exist_ok=True)
         name = "_".join(Path(a.out).with_suffix("").parts[-2:])
         with open(rep / f"{name}.json", "w", encoding="utf-8") as f:
-            json.dump({"omitted": omitted, "left": list(left.values()) if left else []}, f, ensure_ascii=False)
-    print(f"句 {n} 省略 {omitted} 字符一致 {ok} 待人工 {len(left)} 用时 {time.time() - t0:.0f}s {USAGE}")
+            json.dump({"omitted": omitted, "left": list(left.values()) if left else [], "unreviewed": UNREVIEWED}, f, ensure_ascii=False)
+    print(f"句 {n} 省略 {omitted} 字符一致 {ok} 待人工 {len(left)} 未复查 {UNREVIEWED} 用时 {time.time() - t0:.0f}s {USAGE}")
     return 0 if ok else 1
 
 

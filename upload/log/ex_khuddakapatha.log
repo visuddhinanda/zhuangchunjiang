@@ -1,0 +1,33 @@
+15:05:47 [I] extract: corpus=khuddakapatha start=None end=None
+15:05:47 [I] glossary 已加载，共 998 条
+15:05:47 [I] 待提取 9 个文件（start=None end=None）
+15:05:47 [I]   注释替换：note 3 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 1.jsonl（14 句）
+15:05:47 [I]   已写入 → 1.txt（168 字符）
+15:05:47 [I]   注释替换：note 5 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 2.jsonl（12 句）
+15:05:47 [I]   已写入 → 2.txt（285 字符）
+15:05:47 [I]   注释替换：note 0 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 3.jsonl（9 句）
+15:05:47 [I]   已写入 → 3.txt（122 字符）
+15:05:47 [I]   注释替换：note 3 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 4.jsonl（22 句）
+15:05:47 [I]   已写入 → 4.txt（199 字符）
+15:05:47 [I]   注释替换：note 5 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 5.jsonl（42 句）
+15:05:47 [I]   已写入 → 5.txt（650 字符）
+15:05:47 [I]   注释替换：note 6 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 6.jsonl（66 句）
+15:05:47 [I]   已写入 → 6.txt（1224 字符）
+15:05:47 [I]   注释替换：note 1 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 7.jsonl（40 句）
+15:05:47 [I]   已写入 → 7.txt（573 字符）
+15:05:47 [I]   注释替换：note 0 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 8.jsonl（51 句）
+15:05:47 [I]   已写入 → 8.txt（646 字符）
+15:05:47 [I]   注释替换：note 7 处，local 0 处
+15:05:47 [I]   巴利文 chunk 已写入 → 9.jsonl（33 句）
+15:05:47 [I]   已写入 → 9.txt（610 字符）
+15:05:47 [I] para_map.jsonl 补入 9 条 → /mnt/visuddhinanda/workspace/zhuangchunjiang/chunk/khuddakapatha/para_map.jsonl
+15:05:47 [I] 提取完成：写入 9，跳过（已有）0
+15:05:47 [I] done.

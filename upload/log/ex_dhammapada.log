@@ -1,0 +1,31 @@
+23:21:31 [I] extract: corpus=dhammapada start=None end=None
+23:21:31 [I] glossary 已加载，共 998 条
+23:21:31 [I] 待提取 26 个文件（start=None end=None）
+23:21:31 [I] dhammapada/1.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/2.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/3.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/4.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/5.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/6.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/7.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/8.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/9.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/10.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/11.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/12.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/13.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/14.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/15.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/16.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/17.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/18.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/19.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/20.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/21.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/22.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/23.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/24.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/25.html：chunk 已有，跳过
+23:21:31 [I] dhammapada/26.html：chunk 已有，跳过
+23:21:31 [I] 提取完成：写入 0，跳过（已有）26
+23:21:31 [I] done.

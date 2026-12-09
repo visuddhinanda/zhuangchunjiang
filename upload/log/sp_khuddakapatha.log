@@ -1,0 +1,41 @@
+15:06:48 [I] scan_paragraphs: corpus=khuddakapatha start=None end=None
+15:06:48 [I] 共 9 个 HTML 文件待扫描，卷 [154]
+15:06:48 [I] 游标：book 154 paragraph 1
+15:06:48 [I] ══════ 扫描 khuddakapatha/1.html ══════
+15:06:48 [I]   开头验证通过: namotassabhagavatoarahatosammā
+15:06:48 [I]   逼近完成 | 网站=400 累计=400 差异=0 | p1..p14
+15:06:48 [I]   已写入: 1.html → book 154 段落 1..14
+15:06:48 [I] ══════ 扫描 khuddakapatha/2.html ══════
+15:06:48 [I]   开头验证通过: dasasikkhāpadaṃ
+15:06:48 [I]   逼近完成 | 网站=646 累计=646 差异=0 | p15..p26
+15:06:48 [I]   已写入: 2.html → book 154 段落 15..26
+15:06:48 [I] ══════ 扫描 khuddakapatha/3.html ══════
+15:06:48 [I]   开头验证通过: dvattiṃsākāro
+15:06:48 [I]   逼近完成 | 网站=413 累计=413 差异=0 | p27..p35
+15:06:48 [I]   已写入: 3.html → book 154 段落 27..35
+15:06:48 [I] ══════ 扫描 khuddakapatha/4.html ══════
+15:06:48 [I]   开头验证通过: kumārapañhā
+15:06:48 [I]   逼近完成 | 网站=465 累计=465 差异=0 | p36..p47
+15:06:48 [I]   已写入: 4.html → book 154 段落 36..47
+15:06:48 [I] ══════ 扫描 khuddakapatha/5.html ══════
+15:06:48 [I]   开头验证通过: maṅgalasuttaṃ
+15:06:48 [I]   逼近完成 | 网站=1452 累计=1452 差异=0 | p48..p86
+15:06:48 [I]   已写入: 5.html → book 154 段落 48..86
+15:06:48 [I] ══════ 扫描 khuddakapatha/6.html ══════
+15:06:48 [I]   开头验证通过: ratanasuttaṃ
+15:06:48 [I]   逼近完成 | 网站=2769 累计=2769 差异=0 | p87..p152
+15:06:48 [I]   已写入: 6.html → book 154 段落 87..152
+15:06:48 [I] ══════ 扫描 khuddakapatha/7.html ══════
+15:06:48 [I]   开头验证通过: tirokuṭṭasuttaṃ
+15:06:48 [I]   逼近完成 | 网站=1214 累计=1214 差异=0 | p153..p192
+15:06:48 [I]   已写入: 7.html → book 154 段落 153..192
+15:06:48 [I] ══════ 扫描 khuddakapatha/8.html ══════
+15:06:48 [I]   开头验证通过: nidhikaṇḍasuttaṃ
+15:06:48 [I]   逼近完成 | 网站=1490 累计=1490 差异=0 | p193..p243
+15:06:48 [I]   已写入: 8.html → book 154 段落 193..243
+15:06:48 [I] ══════ 扫描 khuddakapatha/9.html ══════
+15:06:48 [I]   开头验证通过: mettasuttaṃ
+15:06:48 [I]   逼近完成 | 网站=1247 累计=1247 差异=0 | p244..p276
+15:06:48 [I]   已写入: 9.html → book 154 段落 244..276
+15:06:48 [I] 扫描完成 → /mnt/visuddhinanda/workspace/zhuangchunjiang/html/khuddakapatha/para_map.jsonl
+15:06:48 [I] done.

@@ -1,0 +1,40 @@
+01:32:58 [I] extract: corpus=cariyapitaka start=None end=None
+01:32:58 [I] glossary 已加载，共 998 条
+01:32:58 [I] 待提取 35 个文件（start=None end=None）
+01:32:58 [I] cariyapitaka/1.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/2.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/3.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/4.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/5.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/6.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/7.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/8.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/9.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/10.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/11.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/12.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/13.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/14.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/15.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/16.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/17.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/18.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/19.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/20.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/21.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/22.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/23.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/24.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/25.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/26.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/27.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/28.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/29.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/30.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/31.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/32.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/33.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/34.html：chunk 已有，跳过
+01:32:58 [I] cariyapitaka/35.html：chunk 已有，跳过
+01:32:58 [I] 提取完成：写入 0，跳过（已有）35
+01:32:58 [I] done.

@@ -1,0 +1,6 @@
+句 1-26：错误 0 []
+  复查失败（第 1 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"838e3049-9865-4
+  复查失败（第 2 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"30f226b2-8145-4
+  复查失败（第 3 次）：{"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"52586a2e-6b09-4
+检查第 1 轮：0 处
+句 26 省略 [('171-1735-2-5', '編號已含前句')] 字符一致 True 待人工 0 未复查 ['1-26'] 用时 25s {'in': 9127, 'out': 1108, 'usd': 0.0533912}

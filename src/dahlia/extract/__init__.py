@@ -12,9 +12,7 @@ extract.py
 import csv
 import json
 import logging
-import re
 import sys
-from html.parser import HTMLParser
 from pathlib import Path
 
 # ── 新增 ──────────────────────────────────────────────────────────────────
@@ -50,158 +48,16 @@ def load_glossary(root: Path) -> dict[int, str]:
     return glossary
 
 
-# ═════════════════════════════════════════════════════════════════════════════
-# 提取 local 注释表
-# ═════════════════════════════════════════════════════════════════════════════
-
-_LOCAL_SPAN_RE = re.compile(
-    r'<span\s+id="note(\d+)">(.*?)</span>',
-    re.IGNORECASE | re.DOTALL,
-)
-
-def extract_local_notes(html: str) -> dict[int, str]:
-    notes: dict[int, str] = {}
-    for m in _LOCAL_SPAN_RE.finditer(html):
-        nid  = int(m.group(1))
-        text = m.group(2).strip()
-        notes[nid] = text
-    return notes
+from ..htmltext import extract_local_notes, region_text, strip_tail  # noqa: E402
 
 
-# ═════════════════════════════════════════════════════════════════════════════
-# HTML 解析
-# ═════════════════════════════════════════════════════════════════════════════
-
-_NOTE_RE  = re.compile(r"note\(this\s*,\s*(\d+)\s*\)")
-_LOCAL_RE = re.compile(r"local\(this\s*,\s*(\d+)\s*\)")
-
-
-class DivExtractor(HTMLParser):
-
-    def __init__(
-        self,
-        target_id:   str,
-        glossary:    dict[int, str] | None = None,
-        local_notes: dict[int, str] | None = None,
-    ):
-        super().__init__()
-        self.target_id   = target_id
-        self.glossary    = glossary    or {}
-        self.local_notes = local_notes or {}
-        self.depth       = 0
-        self.in_target   = False
-        self.parts: list[str] = []
-
-        self._note_id:   int | None = None
-        self._in_note:   bool = False
-        self._note_text: list[str] = []
-
-        self._local_id:   int | None = None
-        self._in_local:   bool = False
-        self._local_text: list[str] = []
-
-        self._note_count  = 0
-        self._local_count = 0
-
-    def handle_starttag(self, tag: str, attrs):
-        if not self.in_target:
-            if dict(attrs).get("id") == self.target_id:
-                self.in_target = True
-                self.depth = 1
-            return
-
-        self.depth += 1
-
-        if tag == "br":
-            self.parts.append("\n")
-            return
-
-        if tag == "a" and not self._in_note and not self._in_local:
-            mouseover = (
-                dict(attrs).get("onmouseover")
-                or dict(attrs).get("onMouseover")
-                or ""
-            )
-
-            m = _NOTE_RE.search(mouseover)
-            if m:
-                self._note_id   = int(m.group(1))
-                self._in_note   = True
-                self._note_text = []
-                return
-
-            m = _LOCAL_RE.search(mouseover)
-            if m:
-                self._local_id   = int(m.group(1))
-                self._in_local   = True
-                self._local_text = []
-
-    def handle_endtag(self, tag: str):
-        if not self.in_target:
-            return
-
-        if tag == "a":
-            if self._in_note:
-                inner = "".join(self._note_text)
-                pali  = self.glossary.get(self._note_id)  # type: ignore[arg-type]
-                if pali:
-                    self.parts.append(f"[[{pali}#{inner}]]")
-                    self._note_count += 1
-                else:
-                    self.parts.append(inner)
-                    logger.debug(
-                        "glossary 无条目 id=%s，保留原文：%s", self._note_id, inner
-                    )
-                self._in_note   = False
-                self._note_id   = None
-                self._note_text = []
-
-            elif self._in_local:
-                trigger   = "".join(self._local_text)
-                note_text = self.local_notes.get(self._local_id)  # type: ignore[arg-type]
-                if note_text is not None:
-                    self.parts.append(
-                        f"{{{{note|trigger={trigger}|text={note_text}}}}}"
-                    )
-                    self._local_count += 1
-                else:
-                    self.parts.append(trigger)
-                    logger.warning(
-                        "local 注释未找到 id=%s，触发文字：%s", self._local_id, trigger
-                    )
-                self._in_local   = False
-                self._local_id   = None
-                self._local_text = []
-
-        self.depth -= 1
-        if self.depth == 0:
-            self.in_target = False
-
-    def handle_data(self, data: str):
-        if not self.in_target:
-            return
-        if self._in_note:
-            self._note_text.append(data)
-        elif self._in_local:
-            self._local_text.append(data)
-        else:
-            self.parts.append(data)
-
-    @property
-    def text(self) -> str:
-        return "".join(self.parts)
-
-
-def extract_text(
-    html:        str,
-    div_id:      str,
-    glossary:    dict[int, str] | None = None,
-    local_notes: dict[int, str] | None = None,
-) -> str:
-    p = DivExtractor(div_id, glossary=glossary, local_notes=local_notes)
-    p.feed(html)
-    logger.info("  注释替换：note %d 处，local %d 处", p._note_count, p._local_count)
-    return p.text
+def extract_text(html, div_id, glossary=None, local_notes=None):
+    """取 div 文字（术语、脚注已替换）。返回 (文字, Region)。"""
+    r = region_text(html, div_id, glossary=glossary, local_notes=local_notes)
+    logger.info("  注释替换：note %d 处，local %d 处", r.note_count, r.local_count)
+    for m in r.missing:
+        logger.warning("  %s 无定义，保留文字", m)
+    return r.text, r
 
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -256,114 +112,125 @@ def _write_pali_jsonl(
 # 入口
 # ═════════════════════════════════════════════════════════════════════════════
 
-def launch(db, corpus: str, start: int | None, end: int | None) -> None:  # ← 新增 db 参数
-    """提取译文入口。"""
+def launch(db, corpus: str, start: int | None, end: int | None) -> None:
+    """提取译文入口。
+
+    - chunk/ 下已有的 txt、jsonl、para_map.jsonl 一律不覆盖（手工切段要保住）；
+      要重提某页，先手工删掉对应 chunk 文件。
+    - para_map 记录可带 "book"（跨卷的书），没有就用 meta.json 的 book_id。
+    - 汉文删去尾段（參考/摘記/附註）与日期行。
+    """
     logger.info("extract: corpus=%s start=%s end=%s", corpus, start, end)
 
-    html_dir  = ROOT / "html"  / corpus
+    html_dir = ROOT / "html" / corpus
     meta_path = html_dir / "meta.json"
-    map_path  = html_dir / "para_map.jsonl"
+    map_path = html_dir / "para_map.jsonl"
     chunk_dir = ROOT / "chunk" / corpus
     chunk_dir.mkdir(parents=True, exist_ok=True)
 
     if not meta_path.exists():
         logger.error("找不到 %s，请先运行 download", meta_path)
         sys.exit(1)
-
     if not map_path.exists():
         logger.error("找不到 %s，请先运行 scan_paragraphs", map_path)
         sys.exit(1)
 
-    # ── 转换并写入 para_map.jsonl ──────────────────────────────────────────
-    dest_map = chunk_dir / "para_map.jsonl"
-    with map_path.open(encoding="utf-8") as src, \
-         dest_map.open("w", encoding="utf-8") as dst:
-        for line in src:
-            line = line.strip()
-            if line:
-                rec = json.loads(line)
-                txt_name = Path(rec.pop("html")).with_suffix(".txt").name
-                rec = {"text": txt_name, **rec}
-                dst.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    logger.info("para_map.jsonl 已转换写入 → %s", dest_map)
+    with meta_path.open(encoding="utf-8") as f:
+        book_id = json.load(f)["book_id"]
 
-    # ── 加载术语表 ─────────────────────────────────────────────────────────
+    # ── html 版 para_map → {txt 名: 记录} ─────────────────────────────────
+    html_map: dict[str, dict] = {}
+    with map_path.open(encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                rec = json.loads(line)
+                name = Path(rec.pop("html")).with_suffix(".txt").name
+                html_map[name] = {"text": name, **rec}
+
+    # ── chunk 版 para_map：已有就不动，只补上缺的页 ──────────────────────
+    dest_map = chunk_dir / "para_map.jsonl"
+    chunk_map: dict[str, dict] = {}
+    if dest_map.exists():
+        with dest_map.open(encoding="utf-8") as f:
+            for line in f:
+                if line.strip():
+                    rec = json.loads(line)
+                    chunk_map[rec["text"]] = rec
+
     glossary = load_glossary(ROOT)
 
-    # ── 读取 meta（取 book_id）及 para_map ────────────────────────────────
-    # ── 新增 ──────────────────────────────────────────────────────────────
-    with meta_path.open(encoding="utf-8") as f:
-        meta = json.load(f)
-    book_id = meta["book_id"]
-
-    para_map = load_para_map(dest_map)   # 读刚写好的 chunk 版 para_map
-    logger.info("para_map 已加载，共 %d 条", len(para_map))
-    # ─────────────────────────────────────────────────────────────────────
-
-    # ── 筛选文件 ───────────────────────────────────────────────────────────
-    html_files = sorted(html_dir.glob("*.html"))
+    html_files = sorted(html_dir.glob("*.html"), key=lambda p: (len(p.stem), p.stem))
     if not html_files:
         logger.error("html/%s/ 下没有 .html 文件", corpus)
         sys.exit(1)
-
     if start is not None or end is not None:
         def _no(p: Path) -> int:
             try:
                 return int(p.stem)
             except ValueError:
                 return -1
-        lo = start or 1
-        hi = end   or 999999
+        lo, hi = start or 1, end or 999999
         html_files = [p for p in html_files if lo <= _no(p) <= hi]
-
     logger.info("待提取 %d 个文件（start=%s end=%s）", len(html_files), start, end)
 
-    # ── 逐文件提取 ─────────────────────────────────────────────────────────
-    total_written = 0
-    with db.connect() as conn:                           # ← 新增：打开 DB 连接
+    written = skipped = 0
+    new_map: list[dict] = []
+    with db.connect() as conn:
         for html_path in html_files:
-            chapter_label = f"{corpus}/{html_path.name}"
-            logger.info("══════ 提取 %s ══════", chapter_label)
+            label = f"{corpus}/{html_path.name}"
+            txt_path = chunk_dir / html_path.with_suffix(".txt").name
+            jsonl_path = chunk_dir / html_path.with_suffix(".jsonl").name
+            name = txt_path.name
 
-            try:
-                html        = html_path.read_text(encoding="utf-8")
-                local_notes = extract_local_notes(html)
-                chinese     = extract_text(
-                    html, "center",
-                    glossary=glossary,
-                    local_notes=local_notes,
-                )
-            except Exception:
-                logger.exception("%s 提取失败，跳过", chapter_label)
+            # 手工切段后原名文件可能已不存在，但 para_map 里有它的子段（如 17_1.txt）
+            stem = html_path.stem
+            if txt_path.exists() or jsonl_path.exists() or any(
+                k == name or k.startswith(stem + "_") for k in chunk_map
+            ):
+                logger.info("%s：chunk 已有，跳过", label)
+                skipped += 1
                 continue
 
+            html = html_path.read_text(encoding="utf-8")
+            chinese, _ = extract_text(html, "center", glossary=glossary,
+                                      local_notes=extract_local_notes(html))
+            chinese, removed = strip_tail(chinese)
+            # 新页面 <br> 后还带换行：去行首尾空白（含全角缩进），删空行
+            chinese = "\n".join(x for ln in chinese.split("\n") if (x := ln.strip(" \t\r　"))) + "\n"
+            for r in removed:
+                logger.info("  删去 %s", r)
             if not chinese.strip():
-                logger.warning("%s: #center 为空，跳过", chapter_label)
+                logger.warning("%s: #center 为空，跳过", label)
                 continue
 
-            # ── 写中文 txt ────────────────────────────────────────────────
-            out_path = chunk_dir / html_path.with_suffix(".txt").name
-            out_path.write_text(chinese, encoding="utf-8")
-            total_written += 1
-            logger.info("  已写入 → %s（%d 字符）", out_path.name, len(chinese))
-
-            # ── 新增：写巴利文 JSONL ───────────────────────────────────────
-            txt_name   = out_path.name
-            paragraphs = para_map.get(txt_name)
-            if not paragraphs:
-                logger.warning("  para_map 中找不到 %s，跳过巴利文输出", txt_name)
+            rec = html_map.get(name)
+            if not rec:
+                logger.warning("%s：para_map 中没有，跳过", label)
                 continue
-
-            sentences = _load_pali_sentences(conn, book_id, paragraphs)
+            book = rec.get("book", book_id)
+            paragraphs = list(range(rec["para_start"], rec["para_end"] + 1))
+            sentences = _load_pali_sentences(conn, book, paragraphs)
             if not sentences:
-                logger.warning(
-                    "  pali_sentences 为空（book=%d paras=%s），跳过",
-                    book_id, paragraphs,
-                )
+                logger.warning("  pali_sentences 为空（book=%d paras=%s），跳过", book, paragraphs)
                 continue
 
-            pali_jsonl_path = chunk_dir / html_path.with_suffix(".jsonl").name
-            _write_pali_jsonl(pali_jsonl_path, book_id, sentences)
-            # ─────────────────────────────────────────────────────────────
+            txt_path.write_text(chinese, encoding="utf-8")
+            _write_pali_jsonl(jsonl_path, book, sentences)
+            new_map.append(rec)
+            written += 1
+            logger.info("  已写入 → %s（%d 字符）", name, len(chinese))
 
-    logger.info("完成，共写入 %d 个 txt 文件", total_written)
+    if new_map:
+        chunk_map.update({r["text"]: r for r in new_map})
+        order = {Path(r["text"]).stem: i for i, r in enumerate(html_map.values())}
+
+        def _key(r):
+            base = r["text"].split("_")[0].removesuffix(".txt")
+            return (order.get(base, 10**9), r["text"])
+
+        with dest_map.open("w", encoding="utf-8") as f:
+            for r in sorted(chunk_map.values(), key=_key):
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        logger.info("para_map.jsonl 补入 %d 条 → %s", len(new_map), dest_map)
+
+    logger.info("提取完成：写入 %d，跳过（已有）%d", written, skipped)
